@@ -37,11 +37,11 @@ Body: `# @handle — date`, post link, full post text (t.co links expanded), `##
 Topics (12): Free AI credits & promos; Muse skills & workflows; Coding agents, skills & dev tools; UI, design & motion; Model releases & AI news; Agent platforms: Grok Bot, Hermes, Gemini agents; AI image & video generation; Apps, devices & utilities; Earning & side income; Prompts, guides & AI usage tips; Account access, resale & anti-ban workarounds; Other / misc. Classification is rule-based (`scripts/analyze.py`) and reviewed by hand.
 
 ## Site (GitHub Pages)
-Live: https://vanta-jack.github.io/x-bookmarks/
+Live: https://vanta-jack.github.io/x-bookmarks/ (root redirects to `site/`)
 
 A static search frontend (plain HTML/CSS/JS in `site/`; vendored MiniSearch, marked, DOMPurify) that reads the vault's YAML frontmatter.
-- `scripts/build_site.py` parses every `bookmarks/*.md` (PyYAML frontmatter + body) into `site/data/bookmarks.json` (git-ignored, generated).
-- `.github/workflows/pages.yml` runs that build on every push that touches `bookmarks/`, `site/` or the script, then deploys `site/` with `actions/upload-pages-artifact` + `actions/deploy-pages`. Editing a bookmark file therefore updates the site.
+- `scripts/build_site.py` parses every `bookmarks/*.md` (PyYAML frontmatter + body) into `site/data/bookmarks.json`.
+- Pages source is branch `main`, folder `/` (`.nojekyll` set). `.github/workflows/pages.yml` re-runs the build whenever `bookmarks/` changes and commits the regenerated JSON back, so editing a bookmark file updates the site.
 - Features: full-text search (body, handle, topics, links, quoted post), filters (topics, type, time-sensitive / live / expired, has quote, `date_posted` range), sort by `date_posted` or `deadline`, detail view with the raw frontmatter table and rendered body, and a linkable URL hash (`#q=credits&offer=live`). The footer shows the commit and build time.
 - Local run: `pip install pyyaml && python scripts/build_site.py && python -m http.server -d site`.
 - `scripts/shoot.py <url> <dir>` captures the screenshots with Playwright.

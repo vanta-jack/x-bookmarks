@@ -1553,9 +1553,9 @@
  },
  "2117662278686499104": {
   "applied": 1,
-  "complete": false,
+  "complete": true,
   "en": "unslop any app.\n\nskill: https://github.com/Appllama/appllama-skills\nmcp: https://appllama.io\n\n> [video](https://video.twimg.com/amplify_video/2117662169546555392/vid/avc1/4096x2000/rsrjNvBZB7O_vjS6.mp4?tag=29)\n> ![video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2117662169546555392/img/3OZR49WhJayQFm_c.jpg)\n> Video: duration: 13550ms · 4096×2000\n> Variants: [application/vnd.apple.mpegurl](https://video.twimg.com/amplify_video/2117662169546555392/pl/s-pXHQO3yJ2y6M0Z.m3u8?tag=29) · [256000bps](https://video.twimg.com/amplify_video/2117662169546555392/vid/avc1/552x270/4iz7MYveQeoqznD9.mp4?tag=29) · [832000bps](https://video.twimg.com/amplify_video/2117662169546555392/vid/avc1/736x360/1NcGbOUrqXywmOzQ.mp4?tag=29) · [2176000bps](https://video.twimg.com/amplify_video/2117662169546555392/vid/avc1/1474x720/luLUZ-ftNjjg8QDr.mp4?tag=29) · [10368000bps](https://video.twimg.com/amplify_video/2117662169546555392/vid/avc1/2210x1080/R6hZ2XNeA-zZ8cWG.mp4?tag=29) · [25128000bps](https://video.twimg.com/amplify_video/2117662169546555392/vid/avc1/4096x2000/rsrjNvBZB7O_vjS6.mp4?tag=29)",
-  "left": true,
+  "left": false,
   "segments": 1,
   "src_sha": "66af59ccd281fe0154d885d7afe1794fe51b2aa5"
  },

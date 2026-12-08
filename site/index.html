@@ -44,6 +44,15 @@
           </select>
         </label>
         <label class="chk"><input type="checkbox" id="f-quote"> Has quoted post</label>
+        <label>Conversation
+          <select id="f-ctx">
+            <option value="">Any</option>
+            <option value="reply">Replies (with upstream)</option>
+            <option value="thread">Has thread continuation</option>
+            <option value="replies">Has replies shown</option>
+            <option value="any">Any conversation context</option>
+          </select>
+        </label>
         <div class="dates">
           <label>Posted from <input type="date" id="f-from"></label>
           <label>to <input type="date" id="f-to"></label>

@@ -2,7 +2,7 @@
 """Validate bookmarks/*.md frontmatter against the schema and data/bookmarks.json."""
 import glob, json, os, re, sys, yaml, datetime, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ALLOWED = {'id','url','author_handle','topics','date_posted','date_saved','links','type','quoted_url','quoted_author_handle','time_sensitive','deadline','offer_status','language','english_translated'}
+ALLOWED = {'id','url','author_handle','topics','date_posted','date_saved','links','type','quoted_url','quoted_author_handle','time_sensitive','deadline','offer_status','language','english_translated','is_reply','upstream_url','upstream_count_included','thread_count_included','reply_count_included'}
 REQ = {'id','url','author_handle','topics','date_posted','links','type','time_sensitive','language','english_translated'}
 n = len(json.load(open(os.path.join(ROOT,'data/bookmarks.json')))['bookmarks'])
 fs = glob.glob(os.path.join(ROOT,'bookmarks','*.md')); errs = []
@@ -20,9 +20,25 @@ for p in fs:
     lg = fm.get('language')
     if not (isinstance(lg, str) and (lg == 'und' or re.fullmatch(r'[a-z]{2,3}-[A-Z]{2}', lg))): errs.append((name, 'language', lg))
     body = t.split('---\n', 2)[2]
-    if fm.get('english_translated') is True and not ('## English translation' in body and re.search(r'\n## Original \(', body)): errs.append((name, 'translated flag without translation-first layout'))
-    if fm.get('english_translated') is False and '## English translation' in body: errs.append((name, 'translation layout without flag'))
-    if fm.get('english_translated') is True and body.index('## English translation') > body.index('\n## Original ('): errs.append((name, 'original before translation'))
+    TR_H = re.compile(r'^#{2,4} English translation\s*$', re.M); TR_MAIN = re.compile(r'^#{2,3} English translation\s*$', re.M); OR_H = re.compile(r'^#{2,4} Original \(', re.M); SEC_H = re.compile(r'^## ', re.M)
+    if fm.get('english_translated') is True and not (TR_H.search(body) and OR_H.search(body)): errs.append((name, 'translated flag without translation-first layout'))
+    if fm.get('english_translated') is False and TR_MAIN.search(body): errs.append((name, 'translation layout without flag'))
+    for om in OR_H.finditer(body):  # every Original heading must follow an English translation heading in the same section
+        sec_start = max([x.start() for x in SEC_H.finditer(body) if x.start() <= om.start()] or [0])
+        if not TR_H.search(body, sec_start, om.start()): errs.append((name, 'original before translation')); break
+    for k in ('upstream_count_included', 'thread_count_included', 'reply_count_included'):
+        if k in fm and not (isinstance(fm[k], int) and not isinstance(fm[k], bool) and fm[k] >= 0): errs.append((name, k))
+    if 'is_reply' in fm:
+        if not isinstance(fm['is_reply'], bool): errs.append((name, 'is_reply not bool'))
+        if fm['is_reply'] != ('upstream_url' in fm): errs.append((name, 'upstream_url must be present exactly when is_reply'))
+        if fm['is_reply'] and '\n## Upstream\n' not in body: errs.append((name, 'reply without Upstream section'))
+    if fm.get('upstream_count_included', 0) and '\n## Upstream\n' not in body: errs.append((name, 'upstream count without section'))
+    if fm.get('thread_count_included', 0) and '\n## Thread\n' not in body: errs.append((name, 'thread count without section'))
+    if fm.get('reply_count_included', 0) and '\n## Replies\n' not in body: errs.append((name, 'reply count without section'))
+    if '\n## Bookmarked post\n' not in body: errs.append((name, 'missing Bookmarked post section'))
+    for k in ('is_reply', 'upstream_count_included', 'thread_count_included', 'reply_count_included'): C['has:' + k] += k in fm
+    C['with_upstream'] += bool(fm.get('upstream_count_included')); C['with_thread'] += bool(fm.get('thread_count_included')); C['with_replies'] += bool(fm.get('reply_count_included')); C['is_reply'] += fm.get('is_reply') is True
+    C['with_quoted_section'] += '\n## Quoted\n' in body; C['with_reposted_section'] += '\n## Reposted\n' in body
     C['lang:' + str(lg)] += 1; C['translated'] += bool(fm.get('english_translated'))
     if fm['type'] not in ('post','long-post','article'): errs.append((name,'type'))
     if fm['time_sensitive'] and fm.get('offer_status') not in ('live','expired'): errs.append((name,'offer_status'))

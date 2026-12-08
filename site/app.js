@@ -4,7 +4,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PAGE = 50;
 let DATA, RECS, BY_ID = new Map(), MINI, shown = PAGE, lastResults = [], lastTerms = [];
-const state = { q:'', topics:[], type:'', lang:'', tr:false, offer:'', quote:false, from:'', to:'', sort:'rel', id:'' };
+const state = { q:'', topics:[], type:'', lang:'', tr:false, offer:'', quote:false, ctx:'', from:'', to:'', sort:'rel', id:'' };
 
 // ---------- hash state ----------
 function readHash() {
@@ -16,6 +16,7 @@ function readHash() {
   state.tr = p.get('tr') === '1';
   state.offer = p.get('offer') || '';
   state.quote = p.get('quote') === '1';
+  state.ctx = p.get('ctx') || '';
   state.from = p.get('from') || '';
   state.to = p.get('to') || '';
   state.sort = p.get('sort') || 'rel';
@@ -30,6 +31,7 @@ function writeHash() {
   if (state.tr) p.set('tr', '1');
   if (state.offer) p.set('offer', state.offer);
   if (state.quote) p.set('quote', '1');
+  if (state.ctx) p.set('ctx', state.ctx);
   if (state.from) p.set('from', state.from);
   if (state.to) p.set('to', state.to);
   if (state.sort !== 'rel') p.set('sort', state.sort);
@@ -39,13 +41,13 @@ function writeHash() {
 }
 function syncControls() {
   $('#q').value = state.q; $('#f-type').value = state.type; $('#f-lang').value = state.lang; $('#f-tr').checked = state.tr; $('#f-offer').value = state.offer;
-  $('#f-quote').checked = state.quote; $('#f-from').value = state.from; $('#f-to').value = state.to; $('#f-sort').value = state.sort;
+  $('#f-quote').checked = state.quote; $('#f-ctx').value = state.ctx; $('#f-from').value = state.from; $('#f-to').value = state.to; $('#f-sort').value = state.sort;
   document.querySelectorAll('#f-topics input').forEach(i => i.checked = state.topics.includes(i.value));
 }
 
 // ---------- text helpers ----------
 function plain(md) {
-  return md.replace(/^# .*\n/m, '').replace(/\[Post on X\]\([^)]*\)\n?/g, '').replace(/\[Quoted post on X\]\([^)]*\)\s*—?\s*/g, 'Quoted: ')
+  return md.replace(/^# .*\n/m, '').replace(/^> This is the post that was bookmarked.*$/gm, '').replace(/^> English translation not yet available.*$/gm, '').replace(/\[Post on X\]\([^)]*\)\n?/g, '').replace(/\[Quoted post on X\]\([^)]*\)\s*—?\s*/g, 'Quoted: ')
     .replace(/^## (.*)$/gm, '$1:').replace(/^>\s?/gm, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]*)\]\(([^)]*)\)/g, '$1').replace(/[*_`#]+/g, '').replace(/\s+/g, ' ').trim();
 }
@@ -54,10 +56,15 @@ function termRegex(terms) {
   return t.length ? new RegExp('(' + t.join('|') + ')', 'ig') : null;
 }
 function highlight(text, re) { return re ? esc(text).replace(re, '<mark>$1</mark>') : esc(text); }
+function mainText(body) {
+  const i = body.indexOf('\n## Bookmarked post\n');
+  if (i < 0) return plain(body);
+  const rest = body.slice(i + 1), j = rest.indexOf('\n## ', 4);
+  return plain((j < 0 ? rest : rest.slice(0, j)).replace(/^#{2,4} (English translation|Original \(.*\)|Bookmarked post)\s*$/gm, ''));
+}
 function snippet(r, re) {
-  const t = r._plain;
-  let start = 0;
-  if (re) { re.lastIndex = 0; const m = re.exec(t); if (m) start = Math.max(0, m.index - 80); }
+  let t = r._main, start = 0;
+  if (re) { re.lastIndex = 0; const m = re.exec(t); if (m) start = Math.max(0, m.index - 80); else { re.lastIndex = 0; const m2 = re.exec(r._plain); if (m2) { t = r._plain; start = Math.max(0, m2.index - 80); } } }
   let s = t.slice(start, start + 260);
   const out = (start > 0 ? '… ' : '') + s + (start + 260 < t.length ? ' …' : '');
   return highlight(out, re);
@@ -77,6 +84,10 @@ function passes(r) {
   if (state.offer === 'live' && !(r.time_sensitive && r.offer_status === 'live')) return false;
   if (state.offer === 'expired' && !(r.time_sensitive && r.offer_status === 'expired')) return false;
   if (state.quote && !r.quoted_url) return false;
+  if (state.ctx === 'reply' && !r.is_reply) return false;
+  if (state.ctx === 'thread' && !r.thread_count_included) return false;
+  if (state.ctx === 'replies' && !r.reply_count_included) return false;
+  if (state.ctx === 'any' && !(r.is_reply || r.thread_count_included || r.reply_count_included || r.upstream_count_included)) return false;
   if (state.from && (!r.date_posted || r.date_posted < state.from)) return false;
   if (state.to && (!r.date_posted || r.date_posted > state.to)) return false;
   return true;
@@ -101,6 +112,9 @@ function run() {
 function badges(r) {
   let h = `<span class="badge lang" title="${esc(langName(r.language))}">${esc(r.language)}</span>`;
   if (r.english_translated) h += '<span class="badge tr" title="English translation shown first, original below">translated</span>';
+  if (r.is_reply) h += '<span class="badge ctx" title="Reply: the upstream post is shown above it">reply</span>';
+  if (r.thread_count_included) h += `<span class="badge ctx" title="Author's continuation of the thread is included">thread +${r.thread_count_included}</span>`;
+  if (r.reply_count_included) h += `<span class="badge ctx" title="Sample of replies is included">${r.reply_count_included} replies</span>`;
   if (r.time_sensitive) {
     h += r.offer_status === 'expired' ? '<span class="badge expired">expired</span>' : r.offer_status === 'live' ? '<span class="badge live">live offer</span>' : '<span class="badge ts">time-sensitive</span>';
     h += r.deadline ? `<span class="badge ts">deadline ${esc(fmt(r.deadline))}</span>` : '<span class="badge type">no deadline stated</span>';
@@ -142,6 +156,11 @@ function renderDetail(r) {
       <details class="raw"><summary>Raw YAML</summary><pre class="yaml">---\n${esc(r.yaml)}\n---</pre></details></div>
     <div class="body">${html}</div>`;
   $('#detail').querySelectorAll('.body a').forEach(a => { a.target = '_blank'; a.rel = 'noopener noreferrer'; });
+  { let cur = ''; $('#detail').querySelectorAll('.body h2, .body h3').forEach(h => { if (h.tagName === 'H2') cur = h.textContent.trim().toLowerCase().replace(/[^a-z]+/g, '-'); else h.classList.add('in-' + cur); }); }
+  $('#detail').querySelectorAll('.body h2').forEach(h => {
+    const k = h.textContent.trim().toLowerCase().replace(/[^a-z]+/g, '-'); h.classList.add('sec', 'sec-' + k);
+    if (k === 'bookmarked-post') { const n = h.nextElementSibling; if (n && n.tagName === 'BLOCKQUOTE') n.classList.add('marker'); h.insertAdjacentHTML('afterbegin', '<span class="star">★</span> '); }
+  });
 }
 function showView() {
   const r = state.id && BY_ID.get(state.id);
@@ -168,11 +187,12 @@ function bind() {
   $('#f-tr').onchange = e => { state.tr = e.target.checked; changed(); };
   $('#f-offer').onchange = e => { state.offer = e.target.value; changed(); };
   $('#f-quote').onchange = e => { state.quote = e.target.checked; changed(); };
+  $('#f-ctx').onchange = e => { state.ctx = e.target.value; changed(); };
   $('#f-from').onchange = e => { state.from = e.target.value; changed(); };
   $('#f-to').onchange = e => { state.to = e.target.value; changed(); };
   $('#f-sort').onchange = e => { state.sort = e.target.value; changed(); };
   $('#f-topics').addEventListener('change', () => { state.topics = [...document.querySelectorAll('#f-topics input:checked')].map(i => i.value); changed(); });
-  $('#reset').onclick = () => { Object.assign(state, { q:'', topics:[], type:'', lang:'', tr:false, offer:'', quote:false, from:'', to:'', sort:'rel', id:'' }); syncControls(); changed(); showView(); };
+  $('#reset').onclick = () => { Object.assign(state, { q:'', topics:[], type:'', lang:'', tr:false, offer:'', quote:false, ctx:'', from:'', to:'', sort:'rel', id:'' }); syncControls(); changed(); showView(); };
   $('#more').onclick = () => { shown += PAGE; renderList(); };
   const open = el => { const c = el.closest('.card'); if (c) { state.id = c.dataset.id; writeHash(); showView(); } };
   $('#results').addEventListener('click', e => { if (!e.target.closest('a')) open(e.target); });
@@ -184,7 +204,7 @@ async function init() {
   const res = await fetch('data/bookmarks.json'); DATA = await res.json();
   DATA.repo = DATA.repo || 'https://github.com/vanta-jack/x-bookmarks';
   RECS = DATA.records;
-  RECS.forEach(r => { BY_ID.set(r.id, r); r._plain = plain(r.body); });
+  RECS.forEach(r => { BY_ID.set(r.id, r); r._plain = plain(r.body); r._main = mainText(r.body); });
   MINI = new MiniSearch({
     fields: ['handle', 'topics', 'links', 'quoted', 'lang', 'text'], storeFields: [],
     extractField: (d, f) => d[f],

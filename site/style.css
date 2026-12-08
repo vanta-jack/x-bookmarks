@@ -79,3 +79,13 @@ pre.yaml{background:var(--bg);border:1px solid var(--line);padding:12px;border-r
 .body h2{border-bottom:1px solid var(--line);padding-bottom:4px}
 .body img{max-width:100%;height:auto}
 .body hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+
+.badge.ctx{background:#1f3b4d;color:#8fd0ff;border:1px solid #2c5a78}
+.body h2.sec{display:flex;align-items:center;gap:8px}
+.body h2.sec-upstream,.body h2.sec-thread,.body h2.sec-replies,.body h2.sec-quoted,.body h2.sec-reposted{color:var(--muted);font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+.body h2.sec-bookmarked-post{color:#ffd166;border-top:2px solid #ffd166;font-size:18px}
+.body h2.sec-bookmarked-post .star{color:#ffd166}
+.body blockquote.marker{border-left-color:#ffd166;background:#2a2512;color:#e8d9a5;font-size:13px}
+.body h3{font-size:14px;margin:18px 0 4px}
+.body h4{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:12px 0 4px}
+.body h3.in-upstream,.body h3.in-replies,.body h3.in-thread{border-left:2px solid var(--line);padding-left:10px}

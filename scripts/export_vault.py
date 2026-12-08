@@ -23,7 +23,7 @@ Usage: python3 scripts/export_vault.py [--today YYYY-MM-DD] [--data data/bookmar
 import argparse, glob, hashlib, html, json, os, re, sys
 from datetime import date, datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import mdx
+import mdx, ctxrender
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INITIAL_PULL_END = '2026-11-29T21:35:00+08:00'
@@ -96,6 +96,7 @@ def bq(t): return '\n'.join('> ' + l if l else '>' for l in t.split('\n'))
 
 def sha1(t): return hashlib.sha1(t.encode()).hexdigest()
 
+TCTX = ctxrender.load_tctx()
 import build_translations as _bt
 def fallback_body(b): return _bt.xapi_body(b)
 
@@ -123,10 +124,74 @@ def render(b):
         content = fallback_body(b)
     tr = TRANS.get(b['id'])
     if tr and tr.get('src_sha') != sha1(content): tr = None  # stale cache for this content
-    translated = bool(tr and tr.get('complete'))
     li = LANGS.get(b['id'], {}); lang = li.get('language') or 'und'
+    lname = lambda c: LANG_NAMES.get((c or '').split('-')[0], c or 'original language')
+    main_c, quote_c = ctxrender.split_quote(content)
+    main_en, quote_en = ctxrender.split_quote(tr['en']) if (tr and tr.get('en')) else ('', '')
+    ctx = ctxrender.load_ctx(b['id'])
+    sec = ctxrender.sections(ctx) if ctx else None
+    def fmt(x):
+        from email.utils import parsedate_to_datetime
+        try: return fmt_date(parsedate_to_datetime(x).astimezone(timezone.utc).strftime('%Y-%m-%d'))
+        except Exception: return x or ''
+    # --- upstream / thread / replies
+    up = th = rp = ''
+    missing = 0
+    fm_extra = []
+    if sec:
+        m = sec['main'] or {}
+        rt = m.get('replying_to')
+        isr = bool(rt and rt.get('id'))
+        fm_extra.append(f'is_reply: {"true" if isr else "false"}')
+        if isr:
+            fm_extra.append(f'upstream_url: {q("https://x.com/" + (rt.get("handle") or "i") + "/status/" + rt["id"])}')
+        fm_extra += [f'upstream_count_included: {len(sec["upstream"])}', f'thread_count_included: {len(sec["thread"])}',
+                     f'reply_count_included: {len(sec["replies"])}']
+        if sec['upstream'] or sec['tomb_up'] or (isr and not sec['upstream']):
+            parts = ['## Upstream', '']
+            if sec['upstream']:
+                n = len(sec['upstream'])
+                parts += [f'*The post this bookmark replies to{"" if n == 1 else f", {n} posts, root first"}.*', '']
+            if sec['tomb_up'] or (isr and not sec['upstream']):
+                parts += ['> A post above this one in the conversation is unavailable (deleted, protected or gated).', '']
+            for p_ in sec['upstream']:
+                t_, ms = ctxrender.render_post(p_, '', fmt, TCTX, lname)
+                parts += [t_]; missing += ms
+            up = '\n'.join(parts).rstrip() + '\n'
+        if sec['thread'] or sec['tomb_thread']:
+            n = len(sec['thread'])
+            parts = ['## Thread', '', f'*The author\'s continuation: {n} post{"" if n == 1 else "s"} after the bookmarked post.*', '']
+            if sec['tomb_thread']:
+                parts += ['> A post in this thread is unavailable (deleted, protected or gated).', '']
+            for i, p_ in enumerate(sec['thread'], 1):
+                t_, ms = ctxrender.render_post(p_, f'{i}/{n}', fmt, TCTX, lname)
+                parts += [t_]; missing += ms
+            th = '\n'.join(parts).rstrip() + '\n'
+        if sec['replies']:
+            total = m.get('replies')
+            n = len(sec['replies'])
+            parts = ['## Replies', '', f'*{n} repl{"y" if n == 1 else "ies"} shown' + (f' of {total:,}' if isinstance(total, int) and total >= n else '') +
+                     ' (a sample of top replies from mdfromx.com), original language, not translated.*', '']
+            for p_ in sec['replies']:
+                t_, _ = ctxrender.render_post(p_, '', fmt, TCTX, lname, translate=False, tag_lang=True)
+                parts += [t_]
+            rp = '\n'.join(parts).rstrip() + '\n'
+        rb = m.get('reposted_by')
+        reposted = ''
+        if rb:
+            who = rb if isinstance(rb, str) else '@' + (rb.get('handle') or '')
+            reposted = f'## Reposted\n\nThis post reached the bookmarks as a repost by {who}.\n'
+    else:
+        reposted = ''
+    # --- translation state
+    q_translated = bool(quote_c and quote_en and quote_en.strip() != quote_c.strip())
+    m_translated = bool(main_en and main_en.strip() != main_c.strip())
+    any_ctx_tr = any(TCTX.get(x.get('id'), {}).get('sha') == ctxrender.sha1(x.get('text') or '') and TCTX[x['id']].get('en', '').strip() != (x.get('text') or '').strip()
+                     for x in (sec['upstream'] + sec['thread'] if sec else []))
+    translated = (bool(tr and tr.get('complete')) and (m_translated or q_translated) or any_ctx_tr) and missing == 0 and not (tr and not tr.get('complete'))
     fm.append(f'language: {lang}')
     fm.append(f'english_translated: {"true" if translated else "false"}')
+    fm += fm_extra
     qd = b.get('quoted')
     if qd:
         fm.append(f'quoted_url: {q(qd["url"])}')
@@ -139,15 +204,27 @@ def render(b):
     fm.append('---')
     body = [f'# @{h} — {fmt_date(b["created_at"])}', '', f'[Post on X]({b["url"]})', '']
     if notes: body += notes + ['']
-    if translated:
-        lname = LANG_NAMES.get(lang.split('-')[0], lang)
-        orig_label = f'Original ({lname})' if lang != 'en-US' else 'Original (English; quoted post in another language)'
-        body += ['## English translation', '', mdx.demote(tr['en'], 2), '', '---', '', f'## {orig_label}', '', mdx.demote(content, 2)]
+    if up: body += [up]
+    # bookmarked post
+    body += ['## Bookmarked post', '', f'> This is the post that was bookmarked: @{h}, {fmt_date(b["created_at"])}.', '']
+    if tr and tr.get('complete') and m_translated:
+        body += ['### English translation', '', mdx.demote(main_en, 3), '', '---', '', f'### Original ({lname(lang)})', '', mdx.demote(main_c, 3)]
     else:
-        if lang not in ('en-US', 'und') or (tr and not tr.get('complete')):
+        if (lang not in ('en-US', 'und') and not (tr and tr.get('complete'))) or (tr and not tr.get('complete')):
             body += ['> English translation not yet available for this post.', '']
-        body.append(mdx.demote(content, 1))
-    return f'{h.lower()}-{b["id"]}', '\n'.join(fm) + '\n\n' + '\n'.join(body) + '\n'
+        body.append(mdx.demote(main_c, 2))
+    body.append('')
+    if th: body += [th]
+    if quote_c:
+        body += ['## Quoted', '']
+        if tr and tr.get('complete') and q_translated:
+            body += ['### English translation', '', mdx.demote(quote_en, 3), '', '---', '', '### Original (quoted post)', '', mdx.demote(quote_c, 3)]
+        else:
+            body.append(mdx.demote(quote_c, 2))
+        body.append('')
+    if reposted: body += [reposted]
+    if rp: body += [rp]
+    return f'{h.lower()}-{b["id"]}', '\n'.join(fm) + '\n\n' + re.sub(r'\n{3,}', '\n\n', '\n'.join(body)).rstrip() + '\n'
 
 out = os.path.join(ROOT, 'bookmarks'); os.makedirs(out, exist_ok=True)
 names = set()

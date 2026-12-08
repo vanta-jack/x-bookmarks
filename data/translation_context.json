@@ -1,0 +1,1192 @@
+{
+"2095559744505385010": {
+"en": "If you need a virtual card, see my earlier articles. Bybit, Starryblu and Gate Card each have a card-opening tutorial.\n\nFor funding the card, see my previous article, the one I wrote today. It also has a tutorial.\n\nIf you run into problems with funding or opening a card, DM me.",
+"lang": "zh",
+"sha": "9da2aa468c93b9cdba3fd8fb96652af3df4cd53a"
+},
+"2110988252404711526": {
+"en": "1. Sign up for the Huawei Cloud x Xiaohongshu campaign\nhttps://developer.huaweicloud.com/competition/information/1300000350/html1",
+"lang": "zh",
+"sha": "7cb47ed796a53ddd3aa25f0999b9abfe72c8b044"
+},
+"2111006753408299514": {
+"en": "What makes this impressive is that it doesn't just stockpile books and tweets. It links \"similar ways of thinking\" across genres.\n\nIn other words, the underlying idea seems to be that the most important thing in knowledge work is to bind together fields that don't seem connected at first glance.",
+"lang": "ja",
+"sha": "3c10895692ce232abe99aa92b59185e68fcbdf3f"
+},
+"2111006765127266658": {
+"en": "At its core this is a shift from \"sorting information into folders and tucking it away\" to \"re-linking it by unit of thought\".\n\n・Grok Bot = the entry point that ingests X bookmarks\n・Notion = the foundation that stores source material and ways of thinking\n・The morning email = the exit that delivers that day's pattern to you\n\nThe picture is of these three connected in one loop.",
+"lang": "ja",
+"sha": "315438fd94b7fc16708bd9a79c2ce1f755f494bc"
+},
+"2111006776833499514": {
+"en": "For example, each pattern has attached to it:\n\n① A short explanation of what it means, why it matters, and how you can use it\n② The sources it came from: books, lectures, tweets and so on\n③ Links to other patterns with similar ways of thinking\n\nFrom there you can follow related ideas one after another like pulling up a sweet-potato vine. It seems to be less a place to store things and more a way of growing a map you can rely on when you pull things out later.\n\n※ This introduces how one person overseas uses these tools. It is not presented as an official feature of Notion or Grok Bot.",
+"lang": "ja",
+"sha": "d44811b4a7db9f913974a9eef856d03cbc722803"
+},
+"2111006788699222180": {
+"en": "Here is the reference post 👇\nhttps://x.com/jestonlu/status/2110761689410916791",
+"lang": "ja",
+"sha": "46f8e09f30cadcd27d5d9f47d9471ce6504ffc26"
+},
+"2111434002083303633": {
+"en": "X perk 🔆 Grok Premium free for one month\n\nScreenshot as proof\n\nPremium 100% discount for 1 month, then ⁦SGD⁩ 40.98 per month\n\nClick the link directly or scan the QR code",
+"lang": "zh",
+"sha": "bfec81a48425a573d346f6d30b35dc75c672094e"
+},
+"2111447256490721652": {
+"en": "I wrote a new article on using Muse to manage a server and router for seamless circumvention of the firewall. Take a look if you're interested.",
+"lang": "zh",
+"sha": "59f3bbb2509648d67df2499e8fdd1ac524a3056e"
+},
+"2111595912892133621": {
+"en": "The easiest way is to find Yong Ge's one-click deployment @ygkkkg",
+"lang": "zh",
+"sha": "445c6b2cd849de4bca8fdd9098d81c1a21a1ccc1"
+},
+"2112850358762680339": {
+"en": "Using MiMo-V2.6-Pro to make videos and write novels, the results are pretty good\n\nhttps://x.com/yedabinbinah/status/2109986956709134353",
+"lang": "zh",
+"sha": "78df4184fcb3e953edc7ce2053489898c3ba667d"
+},
+"2112895338222854580": {
+"en": "What if I lose my 2FA recovery?",
+"lang": "zh",
+"sha": "d1879b539eee7c5f2a480c9429d66848abc0a77b"
+},
+"2113114679757377992": {
+"en": "【Free 4-core 8GB overseas cloud computer! Comes with Claude Code and Codex, $0 freebie!】\n\nBrothers, I found another good AI freebie!\n\nThis time it isn't free tokens.\nIt's a 4-core 8GB Linux cloud computer, given outright.\nThe free tier gives each person 1 machine, with no limit on usage hours!\n\nThe project is called InstaBox,\na product from the InsForge team, incubated by YC,\npart of Y Combinator's Spring 2026 batch.\nIt provides a cloud runtime environment for AI Agents.\n\nWebsite: https://instabox.sh\n\nBest part:\nthe machine comes preinstalled with Claude Code and Codex,\nplus Docker, Node, Git, Chromium and other tools.\n\nIf you already subscribe to Claude or ChatGPT,\nyou can use it as an Agent workbench,\nthrow tasks at the cloud to run,\nand not keep tying up your own computer!\n\nClaiming it isn't complicated:\n\n1. Open the website and sign up\nSupports GitHub and Google login\n\n2. Go to the Machines page\nClick Create machine\nThe free tier defaults to 4 cores 8GB\n\n3. Connect to the cloud computer\nIf you have Node.js on your computer,\nrun this directly in a terminal:\n\nnpx instabox@latest sh\n\nand it logs in automatically and drops you into the cloud computer!\n\nIf you don't want to install the CLI,\nyou can also generate an SSH connection command under Connect\nand paste it into a terminal to connect.\n\nSome folks have already done great things with it:\n\nDeploy RSSHub and Miniflux with Docker\nto collect AI news and GitHub project updates automatically,\n\nthen have the Agent filter hot topics, translate, and produce a morning brief\nthat is pushed to Telegram every day.\n\nDamn!\nIsn't this the AI news Agent I tinker with every day? 😂\n\nBut there's a limit I have to state clearly!\n\nA free machine pauses automatically after 30 minutes idle.\nVisiting again wakes it up.\nFiles and the runtime environment are kept.\n\nBut it is not a VPS that never sleeps for 24 hours.\nIt isn't suited to hosting services that must stay online all the time.\nScheduled tasks also have to account for the sleep problem.\n\nAlso, although Claude Code and Codex come preinstalled,\nthe model quota is not free.\nYou still need to log in with your own account.\n\nI also don't recommend leaving the long-term credentials of your main account\nlying around on a third-party cloud machine.\n\nWhether signup requires a linked card or phone verification,\nand whether users in China can actually claim it smoothly,\nI haven't verified myself.\n\nBut this free 4-core 8GB configuration\nreally is great for tinkering with Agents!\n\nThose who have already claimed one, let me know:\ndid signup require a card?\n\nWhat projects will you run on it?\nHas anyone solved scheduled tasks after sleep? 😂",
+"lang": "zh",
+"sha": "076015b19b9254ec96a6516454ce45018cf10fc1"
+},
+"2114875978036244832": {
+"en": "🔗 Open-source project:\nhttps://github.com/dgtlmoon/changedetection.io\nSupports Docker deployment, keyword filtering, web page monitoring and Telegram notifications.",
+"lang": "zh",
+"sha": "71ede32b6870b2b7e9bc791ca95bf831c127bf8d"
+},
+"2117064361332396439": {
+"en": "🔗 11/2 freebie direct links (1/2):\n1️⃣ Kiro (first month free + 500 credits): https://kiro.dev/blog/kiros-new-free-trial-gives-you-500-extra-credits/\n2️⃣ Vercel (Ling 3.1 free for a limited time): https://vercel.com/changelog\n3️⃣ OpenRouter ($0 model list): https://openrouter.ai/models?max_price=0",
+"lang": "zh",
+"sha": "c0a2d2cbe229d2e92637d787869802515da624e4"
+},
+"2117064452625580279": {
+"en": "🔗 11/2 freebie direct links (2/2):\n4️⃣ Docker ($250 sandbox credit): https://www.docker.com/c/sbx-promo/\n5️⃣ CodeRabbit ($5k free deep scan): https://coderabbit.ai/security/free-deep-scan\n6️⃣ OpenCode (built-in free models): https://opencode.ai/docs/zen/",
+"lang": "zh",
+"sha": "e7a966549e920f3952fd2a2e7065f9caf2d54a0d"
+},
+"2117214172840878490": {
+"en": "What happened? Too many people joined and there are only 10 accounts, not enough to go around.\nI'm adding 100 more portions of 1 billion quota. Just leave your invite code.",
+"lang": "zh",
+"sha": "730557d6e33deb4005420bbeb9a42a126b690aef"
+},
+"2117592158127755525": {
+"en": "Search Taobao: glm coding plan\n\n5000 points is roughly: 150 million of 5.3 Flash or 50 million of GLM-5.3\n\nTested: limited to one use per account, enter a phone number and it's credited straight away",
+"lang": "zh",
+"sha": "98a64b7f87aaa1d7d8aa911f98da3ba33882da28"
+},
+"2117628540212695068": {
+"en": "Here's my Pickle. I'm opening up the replies, so feel free to paste your invite links 🔥\n\nhttps://pickle.com/i/5VHMC5LBKKWQ",
+"lang": "ja",
+"sha": "44e3c257ff9bdb95b35b72661db53603a5d7d5ed"
+},
+"2117778186708877435": {
+"en": "【Announcement】\nThe combination of Muse × Gemini Notebook (formerly NotebookLM) is insane.\nThe AI researches your stored materials and handles summarizing, adding information and even making mind maps.\n\nMuse even comes up with the questions for you.\n\nHere is how to build a \"personal AI secretary\" that makes use of your own knowledge ↓↓",
+"lang": "ja",
+"sha": "c9a76ba3132b00903cf6b0b2e705d1c0fbeec241"
+},
+"2117778708845273253": {
+"en": "【What you can do with Muse × Gemini Notebook】\n\n① Search and summarize materials\n\"Summarize 3 key points from my ○○ notebook\"\n→ Muse opens the notebook, asks the question and reports the result.\n\n② Add information\n\"Save this research result\"\n→ Adds a new source to the notebook.\n\n③ Make a mind map\n\"Turn this material into a mind map\"\n→ Operates Studio to generate it.\n\n④ Build a workflow\n\"Verify what can be done with this notebook\"\n→ Muse works out how to verify it, runs it and reports back.\n\nThe biggest point is that Muse even comes up with the questions and operating steps for Gemini Notebook.\n\nIt cuts the hassle of switching screens over and over and thinking up prompts yourself.",
+"lang": "ja",
+"sha": "a866ffb5cc9148e9b7d0d322a1f88f61b4d4e17b"
+},
+"2117781435088347598": {
+"en": "【How to turn it into your own AI secretary】\n\nPrepare a \"my notes\" notebook in Gemini Notebook.\n\nFor example:\n・Goals for your job or side business\n・Past experience and achievements\n・What you're good and bad at\n・Your policy for posting on social media\n・Your values and decision criteria\n\nHave Muse read this and memorize the important information. It can then support you with your own situation in mind.\n\nFor example:\n\"Think up next week's post ideas in line with my posting policy\"\n\nIf Gemini Notebook is \"your own library\", Muse is \"a dedicated librarian who finds and uses the information you need\".\n\nThe biggest benefit is that you spend less effort explaining from zero every time, and can put your stored knowledge to work.",
+"lang": "ja",
+"sha": "086a69991d88c187f702f154fab1f68af26d6ca6"
+},
+"2117783426401190253": {
+"en": "【Things to watch out for when using it】\n\nMuse opens and operates Gemini Notebook in place of a human, but not every task is guaranteed to succeed.\n\n・Operation may stop partway\n・Check the information it saved and the AI's answers\n・Be careful with passwords and confidential information\n\nIt's a handy feature, but don't leave everything to the AI. It's important to check it yourself at the end.\nSave this and try it out.",
+"lang": "ja",
+"sha": "fc4687a9a1c792889e1b69a55adb1878f43c5704"
+},
+"2117797699374460999": {
+"en": "Don't compete on price, compete on warranty",
+"lang": "ja",
+"sha": "ed5eb42103ae4b6e4c4d2264a3a63b4bfaa4c7a1"
+},
+"2117797868144926855": {
+"en": "Prompt: (send this script to any AI and it can run it)\n\nFollowing this file https://szb123.com/files/hermes-mobile-beta-watch.skill, carry out the task of helping to grab Android and mobile Hermes spots",
+"lang": "zh",
+"sha": "b6371644955aa21ec449f62987d2eac9a0dd1142"
+},
+"2117853296790823317": {
+"en": "quota + per-core multiplier:\nhttps://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+"lang": "it",
+"sha": "5c48c86027e0aead4002aea4f3e8995b60a29a4c"
+},
+"2117888881278488927": {
+"en": "These two free large models are both single-modality, fine for daily scheduled tasks\n\nPrompt: (send this script to any AI and it can run it)\n\nFollowing this file https://szb123.com/files/openrouter-code-SKILLs.md, make me token-free\n\nIn actual use: Crouton Alpha: 67 tps; Flint (free): 53 tps",
+"lang": "zh",
+"sha": "2d3fec97a801dcffc4dcd5de73f3e0fe3ea7330a"
+},
+"2117896218705858796": {
+"en": "https://gentri.ai\nIf you won't keep using it, be sure to schedule a cancellation from My Page",
+"lang": "ko",
+"sha": "e0fd91f7e47491b7311515d6a61745fcb933d22f"
+},
+"2117900067877384336": {
+"en": "Having seen the replies, here are my invite link and code.\nIf anyone else wants to post their invite code, feel free to paste it in the replies.\n\nIf you use my code in [Settings] within 48 hours of joining, we both get 1 billion Muse tokens.\n\nCode: 5QAARI\nhttps://muse.ai/join",
+"lang": "ja",
+"sha": "d5395857e419aa1da7aa298ff64e2b6f046d2930"
+},
+"2117908354601562136": {
+"en": "I'm handing out gifts to those who join the open chat.",
+"lang": "ja",
+"sha": "9aa909a5cad0daae01d00119eca92f1cdecf647f"
+},
+"2117916159609827649": {
+"en": "Quick graduation: https://www.16688.com.cn/shop/S516884",
+"lang": "zh",
+"sha": "958dc141f53ce6696b665c10f14803ef5c4acc8b"
+},
+"2118028583662981247": {
+"en": "Portal 👇\n\nhttps://aistudio.google.com/docs/computer-use",
+"lang": "zh",
+"sha": "1532cea393f9768507fcbf45ff270922241a0901"
+},
+"2118086053420748809": {
+"en": "Try pasting this prompt into Muse.\nMuse instantly becomes your personal secretary.\n\nIf you ask it before bed,\nit will have your research prepared by morning.\n\nMarket research.\nSifting out ideas that \"can work\".\nChecking answers against past numbers.\nIn the morning, just a report you can read in 2 minutes.\n\nYou can hand this whole series of tasks\nto Muse in one go.\n\nThe key is to make Muse\nact as the one who \"knocks ideas down\".\n\nIf you ask an AI \"any good ideas?\",\nit usually answers as if every one of them looks good.\n\nSo this prompt does the opposite.\nIt puts ideas through three gates one at a time,\nand rejects on the spot any it can't give a reason for.\n\n① Is it clear?\n\"Vaguely popular\" is rejected.\n② Can it say why it sells?\nIf it can't, it's \"a fluke\" and rejected.\n③ Was it checked against numbers?\nIf the count is small, it's \"insufficient sample\" and rejected.\n\nOnly the ideas that survive to the end\narrive in the morning as a single card.\n\nYour research moves forward while you sleep.\nWhen you wake up, you just look at the result.\n\nI sell CG collections made with AI images,\nand this can be used as-is for deciding \"what to make next\".\n\nI also have the AI research overnight\nand look at its report first thing in the morning.\n\nRewritten for CG collections, it looks like this ↓\n\n【Role】You are the research assistant for CG collections who works while I sleep. Break down ideas for the next single volume to make, look for flaws and narrow them down. Saving images of works and proposing imitations of other circles' works are prohibited.\n【Target】CG collections on FANZA and DLsite. New releases of the last 7 days and the top of the rankings.\n【Ideas】One idea per line (genre × situation × character). If fewer than 3, fill in from the rankings.\n【Gate 1: Is it clear?】Explain in 3 sentences who the volume is for. \"Vaguely popular\" is rejected.\n【Gate 2: Reason】Explain why it sells. If you can't, reject it as \"a fluke\".\n【Gate 3: Numbers】How many of the same combination are in the top ranks over the last 30 days. If only one, \"insufficient sample\".\n【Too crowded】If there are too many of the same combination, mark it \"caution\".\n【Today's change】Record the single item that moved the most since the previous day.\n【Morning report】At 6 a.m., in a form that takes 2 minutes to read. ① List ② Surviving ideas ③ Today's change ④ What to hold off on today.\n【Rules】Do not fabricate sales or numbers. Write guesses as \"guess\". I decide whether to make it.\n【Start】First restate your role and the prohibitions in one sentence, and wait until I enter the 【Ideas】.\n\nIn fact, the quicker people are to act,\nthe more they start making before researching\nand add to the pile of volumes that don't sell.\n\nWhat I often hear is:\n\"I don't know what to make to sell\"\n\"Even when I try to research, I don't know where to look\"\n\nThe real cause of this trouble is not the amount of research\nbut not having dropped the \"ideas to skip\" first.\n\nIf you leave this alone:\nMonth 1, you make one volume of whatever genre caught your eye.\nMonth 2, it doesn't sell and you jump to another genre.\nMonth 3, all you have are more folders of unfinished work.\n\nSo this time\nI prepared a \"bestselling genre map\"\nthat puts what genres are selling now on one sheet.\n\nWith it,\nyou can write the 【Ideas】 you hand Muse in places that already sell,\nsee the morning report and decide right away which to make,\nand stop making a volume on \"vaguely popular\".\n\nAll 12 bonuses including this are free.\nI've put them in the replies.\n\nSave this, and tonight\ntry pasting it into Muse before bed.",
+"lang": "ja",
+"sha": "cf2c9d2abe431d3c7e7c82912eef29a8ebd7517c"
+},
+"2118086118520603135": {
+"en": "【🎁12 bonuses, free 🎁】\nNo face reveal, no inventory, no daily posting.\nThe \"trick\" of selling AI images × CG collections,\npacked into 12 bonuses and given away free.\nIt also includes a \"bestselling genre map\" that lets you write the ideas you hand Muse in places that already sell.\n\nGrab it before you forget ↓",
+"lang": "ja",
+"sha": "098721a51a1509e0730d9dba3e2bd387b19ec2bf"
+},
+"2118108565529583616": {
+"en": "The story of how Meta AI's personal AI agent \"Muse\" was released in Japan too\nhttps://x.com/tetumemo/status/2113424600956870703",
+"lang": "ja",
+"sha": "a507898b0fb7c8ec8719721da3f9ee541a01f09f"
+},
+"2118108577261146161": {
+"en": "The story of why I think I understand how Muse reached #1 in Japan the day after its release\nhttps://x.com/tetumemo/status/2113979076549751156",
+"lang": "ja",
+"sha": "d4af73701b3f09418af59c74b660a3dc075c18bf"
+},
+"2118108589042934171": {
+"en": "The story of how I became able to control Claude Code on my home PC from Muse\nhttps://x.com/tetumemo/status/2113984018316452252",
+"lang": "ja",
+"sha": "2660b8ac0eff756b4a48ebf514c3d2a305055af1"
+},
+"2118108600854065324": {
+"en": "The story of how Muse understands me, but explaining everything again to my home PC every time was a hassle\nhttps://x.com/tetumemo/status/2117814111941894466",
+"lang": "ja",
+"sha": "24bce027fcb84b3efd10fe6dddfec7d28d67b20a"
+},
+"2118108612698759264": {
+"en": "This article is also recommended!\nMeta AI's Muse, how to get started and where to use it after 3 days of heavy use. I'm distributing a research report on 185 reactions on X and a Skill that runs Codex and Claude Code on your home PC from chat\nhttps://x.com/tetumemo/status/2115534102267093109",
+"lang": "ja",
+"sha": "f80590d1f9694a14fe227b95469181cca0d98ce2"
+},
+"2118108624564461777": {
+"en": "📝 I publish a weekly hands-on newsletter focused on AI\n\nFree to read ↓\n\nhttps://x.com/tetumemo/status/2077584202950910112",
+"lang": "ja",
+"sha": "9ef5e5628f3646571a8c6bca9b042fb2fa20cde2"
+},
+"2118108636413301016": {
+"en": "📝 Seriously stuck: the AI deleted my C drive on its own. Why a \"do not delete\" instruction didn't stop it, and a rule set to stop it from deleting that you can paste as-is into Claude Code, Codex, dots, Muse and Grok Bot\n\nhttps://x.com/tetumemo/status/2117957566445842583",
+"lang": "ja",
+"sha": "a6c0909877af1cd25832266c2b162d58d40da9d8"
+},
+"2118184867389407526": {
+"en": "Isn't anyone here tagging their own Bot?",
+"lang": "zh",
+"sha": "bb523386ff13052b1a9ca3f459041a3dd27a3d14"
+},
+"2118202982844313754": {
+"en": "Community\nhttps://t.me/+yubzTbypuMM0MWY1",
+"lang": "ja",
+"sha": "c8603fd24a9d56777c10ff12eeda56bb1a2403e9"
+},
+"2118265003971362816": {
+"en": "In the quote post I also wrote about a method using Codex (and can Claude Code control the screen?).\n\nFrom the use cases I've seen, many seem to be having it use their own PC, so please take a look~",
+"lang": "ja",
+"sha": "7c52e40f5e068267552947db3eb0423e51e88c5f"
+},
+"2118286572357599525": {
+"en": "【① 7 kinds of information not to enter casually into an AI】\n\nThis applies not only to Muse but also to ChatGPT, Gemini and others.\n\n① Personal information\nName, address, phone number, date of birth\n\n② Health and medical information\nMedical history, diagnoses, test results, medication\n\n③ Financial information\nBank accounts, card numbers, transaction statements\n\n④ Authentication information\nPasswords, verification codes, secret questions\n\n⑤ Confidential work information\nCustomer lists, internal documents, unreleased sales data\n\n⑥ Other people's personal information\nLINE screenshots, DMs, what people confided\n\n⑦ Identity documents\nDriver's license, My Number card, resume\n\nUsing AI for health questions or document drafting is not itself the problem.\n\nWhat matters is not handing over personal information you don't need to.\n\nUse pseudonyms, leave out addresses, mask personal information in documents. Always check before entering!",
+"lang": "ja",
+"sha": "990a55555444ab7b0f99eb55edf562b10057d408"
+},
+"2118287408836075752": {
+"en": "【② With Muse, watch out for information you haven't entered, too】\n\nMuse can access permitted external services and carry out work.\n\nFor example:\n🟡 Email\nBody text, attachments, sender and recipient information\n\n🟡 Social media\nDMs, post content, account information\n\n🟡 Calendar\nAppointments, participants, locations\n\n🟡 Cloud documents\nWork documents, customer information, shared files\n\nWhat the AI can handle changes with the services you connect and the permissions you allow.\n\nThere was even a case where Muse shared someone's address with a third party in a way they didn't intend!\n\nThat's why it matters not only what you enter, but what you show the AI and how far you let it operate.",
+"lang": "ja",
+"sha": "3edf0a308b9c8563d31a41653203e62ad523fc4f"
+},
+"2118289073685315868": {
+"en": "【③ Safety settings to check in Muse】\n\nFirst, these four.\n\n① AI training setting\nSettings → Manage data → turn off \"Help improve AI models\"\n\n② Connected external services\nDisconnect services you aren't using. Don't grant more access than needed.\n\n③ Confirming important actions\nFor sending email, posting to social media, purchases and so on, check the content and recipient before running.\n\n④ Checking remembered information\nAsk Muse \"What do you remember about me?\"\n\nTell it specifically to forget information you don't need.\n\nHowever, making it forget a memory and deleting stored data are different things.",
+"lang": "ja",
+"sha": "0f9534724aff1aee8be8eabaebeb84378c9a4ab9"
+},
+"2118290839457890392": {
+"en": "【④ How do you manage conversation history?】\n\nInformation you enter into an AI is not deleted just by closing the chat.\n\nSo what should you do?\nIn Muse, under Settings > Data controls, there is a function called \"Reset\".\n\nBut Reset is powerful. It permanently deletes not only conversation history but also files and tasks in progress.\n(It can't be undone, so be careful)\n\nAlso, these three look similar but are different functions:\n\n・Training off → a setting so conversations aren't used to improve the AI model. It doesn't erase history\n・Memory deletion → makes the AI forget information it learned. But that alone doesn't erase all of the original records\n・Reset → deletes data such as conversation history all at once\n\nEven if you use the functions properly, there are limits. So the basic precaution is not to enter confidential information in the first place.",
+"lang": "ja",
+"sha": "a92cc2fdd0f5d36d0587866b2ed010189fb14818"
+},
+"2118291160460566646": {
+"en": "【⑤ To use Muse safely】\n\nThree things to remember.\n\n① Choose what information you enter\n② Limit the access permissions you give the AI\n③ Manage training settings, memory and history\n\nMuse is a handy AI that can take on not only information gathering but actual work.\n\nBut handing work to an AI is different from handing over all your information.\n\nIt's important to protect your own and other people's information while making use of the handy features ☺️",
+"lang": "ja",
+"sha": "a989753dac94b49a266549ac3a39513ef31d81e7"
+},
+"2118330860328161428": {
+"en": "Everyone can deploy it for free, but currently only on a Windows computer",
+"lang": "zh",
+"sha": "5af8a6d46ecaebe8444fa3d2db46415cf381e7c3"
+},
+"2118347593143160954": {
+"en": "Please sign up if you like 😊\n Free account signup 👉 https://muse.ai/join\nCode 👉 WH0D8V",
+"lang": "ja",
+"sha": "994e88dcb95c0745e8c0563b6d76ce77444e1b77"
+},
+"2118366622390067220": {
+"en": "You're welcome 👇\nhttps://poki.bot/",
+"lang": "zh",
+"sha": "fbd93bddb4b8331eace75fd48cf35c09dd9a573d"
+},
+"2118508230708175151": {
+"en": "For Cloady: Register me at http://cloady.com, log in with an emailed verification code. Pick the US West usw1 region, the permanently free tier, no card linked. Deploy xray with the VLESS+WS+TLS protocol, listening on port 3000 inside the container and exposed on 443. Note that the official xray image has no shell, so use a multi-stage Dockerfile to copy the binary into Alpine. When done, send me the node link, and it must support import into Shadowrocket",
+"lang": "zh",
+"sha": "f3ee962b8221da3ec4e1977af7fe7ff6cd04e930"
+},
+"2118557138675220654": {
+"en": "In one sentence: deploy from the repository address",
+"lang": "zh",
+"sha": "fb6e15e774449c65ca544f3510e84ff3344b3285"
+},
+"2118627652039053319": {
+"en": "With no action from me at all, Muse used Grok Bot's email address, got the verification code from Grok Bot too, and created an Instagram account lol",
+"lang": "ja",
+"sha": "f77dd2201c884be5ed038093ddfc6ebc5c20ba08"
+},
+"2118659736187105308": {
+"en": "① Modal (main image-generation workhorse)\nOn an A10 with 24GB of GPU memory, about 49 seconds per image.\n$30 of free credit every month. A credit card registration is required, so cap your out-of-pocket at $0.\n\n② Kaggle (the other place to generate)\nAbout 70 seconds per image on a T4. The GPU allowance is roughly 30 hours a week.\nNo credit card, just phone number verification.",
+"lang": "ja",
+"sha": "115e86109f9b9fa35448d7585c674ae60a2dc443"
+},
+"2118659801018458159": {
+"en": "③ Colab (experiments and LoRA training)\nAbout 60 seconds per image on a T4.\nSDXL LoRA training also finishes in about 55 minutes.\nBut the free tier hits its limit quickly.\n\nYou don't have to pick just one.\nProduce volume on Modal, and split the remaining allowance between Kaggle and Colab.",
+"lang": "ja",
+"sha": "12fa714ebb7ef5ed0448368761c86d015ba183d9"
+},
+"2118659866357371245": {
+"en": "Just paste this into Muse ↓\n\n\"You don't have a GPU, so I want you to set up an image-generation environment on free external GPUs.\n・Candidates are Modal, Kaggle and Colab. Look up the current free tiers and signup conditions and explain them to me first\n・When a credit card registration or payment is needed, always check with me first\n・For places that need my action, such as login or identity verification, tell me the steps\n・Set up an SDXL generation tool and model, and produce just one image first\n・Follow each service's terms and the model's license\n・Always stop the GPU when you're done with it\"\n\nOnce the first image comes out, you can ask for LoRA training as-is.",
+"lang": "ja",
+"sha": "a4324069bcbc1a666dd77fa57413db0f4eea97de"
+},
+"2118659931566170304": {
+"en": "Just one caution.\nKaggle and Modal prohibit adult content in their terms.\nMake adult images on your own PC.\n\nI sell CG collections made with AI images,\nand I make 300 to 500 images per volume, all of the same character.\n\nHow many seconds per image.\nHow much it costs.\nThat is directly the weight of making one volume.\n\nJust by separating \"which GPU to use for what\",\nthe time and money for the same single volume change completely.\n\nIn fact, the people who buy an expensive PC first\nrun out of money and energy before the first image comes out.\n\nWhat I often hear is:\n\"My PC is weak, so image generation is impossible\"\n\"There are too many models, I don't know which to install\"\n\nThe real cause of this trouble is not PC performance\nbut not having decided on the single first model to install.\n\nIf you leave this alone:\nMonth 1, you install models left and right and it ends with just comparing them.\nMonth 2, your free allowance and time vanish on test runs.\nMonth 3, you still haven't produced the first image of one volume.\n\nSo this time\nI prepared the \"Checkpoint Encyclopedia 50\",\nwhich groups 50 commonly used models by family.\n\nWith it,\nyou can specify \"which model\" to Muse from the start,\nnot melt your free allowance on test runs,\nand quickly narrow down to the one that fits the images you want to make.\n\nAll 12 bonuses including this are free.\nI've put them in the replies.\n\nSave this, and tonight\ntry pasting the one-liner into Muse to copy and paste.",
+"lang": "ja",
+"sha": "0bb16851aeadb7913284711ad0604fe85027118b"
+},
+"2118659997496389772": {
+"en": "【🎁12 bonuses, free 🎁】\nNo face reveal, no inventory, no daily posting.\nThe \"trick\" of selling AI images × CG collections,\npacked into 12 bonuses and given away free.\nIt also includes the \"Checkpoint Encyclopedia 50\", which lets you narrow down to one model by family.\n\nGrab it before you forget ↓",
+"lang": "ja",
+"sha": "9f8d97d2825209d801abefad48fe4e3bbf280f70"
+},
+"2118719633029296158": {
+"en": "Everything you need 👇\nhttps://poki.bot/",
+"lang": "ja",
+"sha": "ae03ea748c10d92cd264555b8b877c85930e3aa3"
+},
+"2118768887856517509": {
+"en": "For those who find it useful\n\nIf you're newly signing up for Muse, you can use this invite code:\n\n4O7XNE",
+"lang": "zh",
+"sha": "7ea117e0a6d114b29dff9ef1b442e76d1555168c"
+},
+"2118895646900175168": {
+"en": "Muse upgrade procedure: as shown in the picture\n\nFirst download this file: https://szb123.com/files/soul.md\n\nThen overwrite the original file 😄",
+"lang": "zh",
+"sha": "c0e6976627b9506702bc65b8203ffcc2291d6178"
+},
+"2118946553343664180": {
+"en": "Rank B (someone who can use it)\n\n・\"For a side-hustle beginner in their 40s\" → decides the reader\n・\"Narrow it to 3\" → decides the quantity\n・\"Compare in a table\" → decides the form\n・\"Break down the jargon\" → decides the level\n・\"Give reasons too\" → makes it show its grounds\n\nUp to here, the quality of the answers changes quite a lot.\n\nRank A (an AI that does work) ↓",
+"lang": "ja",
+"sha": "473d26767cb1af7963f70b06f31621c5e8cb7132"
+},
+"2118946553654022459": {
+"en": "Rank A (an AI that does work)\n\n・\"Work backward from the goal and make the steps\"\n・\"Ask me first about any missing information\"\n・\"Set priorities and proceed from the top\"\n・\"When done, report what you did and what you couldn't\"\n\nIt changes from an \"AI that answers\" to an \"AI that acts\".\n\nRank S (someone who makes the AI a subordinate) ↓",
+"lang": "ja",
+"sha": "5c3bf794aac80917c73cd2b39e50bff1a24865bd"
+},
+"2118946554006356027": {
+"en": "Rank S (someone who makes the AI a subordinate)\n\nFor example, you ask like this:\n\n\"Research the side-hustle worries getting reactions on Threads.\nAttach the original post URLs and the date you checked.\nDon't fill in numbers you can't see with guesses.\nAt the end, pick 3 ideas that I can answer.\nKeep doing it every morning at 7 and deliver only the results.\"\n\nGoal, steps, rules.\nYou only hand over these three.",
+"lang": "ja",
+"sha": "a7a85da4a3b1c22fd7056f9fbb3ce069a18b8929"
+},
+"2118946554346131692": {
+"en": "Muse is an AI that doesn't just answer. It can carry work forward using a browser and apps.\n\nSo a difference of one phrase becomes a difference in results.\n\nThis way of thinking is the same for ChatGPT and Claude.\n\nHere is how to have 3 X post ideas delivered every morning using the Rank S way of asking 👇\n\nhttps://x.com/z31a3h/status/2115005571925672200",
+"lang": "ja",
+"sha": "0555538de486afded70937084917950a745e1a82"
+},
+"2119077652191711339": {
+"en": "https://t.me/OpenClawbyAlpha  Dog-hunting group, come in and chat with us.",
+"lang": "zh",
+"sha": "e0d9793fcd7d4f24c045c2d8d71c44fd3380dd8c"
+},
+"2119260828004442339": {
+"en": "Settings application prompt\n\nI want to apply this configuration to Muse, so read the contents accurately and apply it in the optimal configuration.",
+"lang": "ja",
+"sha": "0a03c8e189e98bea8d45db7a10b7a8f92f61d404"
+},
+"2119261203491090495": {
+"en": "If your disk space is small, you can link Google cloud storage, and the 20TB comes in handy",
+"lang": "zh",
+"sha": "ff27c2e390eaaf821c8b29086b8e6d4cfb082632"
+},
+"2119401717238521979": {
+"en": "I post the latest AI-related information here. Please send questions here too. https://lin.ee/yzypWGN",
+"lang": "ja",
+"sha": "a52fa88aabf3af10152476b3d89c91a279549a16"
+},
+"2119410337204060544": {
+"en": "Method 1: official backup, the most reliable but incomplete.\nPath: Settings > Data controls > Download your agent data. This packages chat history and workspace files.\nRestoring to a new account: Settings > Data controls > Import memories.\nPros: the official path has the fullest content.\nCons: the import only distills the records into memories. The original chat history doesn't come back, and the spaces and tasks you created disappear and can't be restored. So you also need method 2.",
+"lang": "zh",
+"sha": "2c3ecb7b9d3ac06af73c5655a707554e7ea5ef34"
+},
+"2119410341553885360": {
+"en": "Method 2: have Muse package a \"revival pack\" itself. This is the key step. Send this to your Muse:\nPlease make a revival pack for me:\n1. Organize what you remember about me, my preferences and my working rules into a \"Revival Instructions\" file, stating clearly: who I am, what is closed and should not be done again, and what is undecided and waiting for my decision;\n2. Package my spaces, goals, scheduled tasks and important files into one zip, without passwords or keys;\n3. When done, read it back and check it yourself before sending it to me.\nLater, when I switch to a new account, I'll send these two files to the new you. After reading them, first restate what was restored, and act only after I confirm.",
+"lang": "zh",
+"sha": "e606817a500d0fe0e058a3fde49c1f338eaf3bb9"
+},
+"2119410345802678486": {
+"en": "Method 3: for important individual files, download a copy straight from the library and save it to your own computer or cloud drive. If you use Muse heavily, back up once a week. For someone like me who mainly relies on it to run fixed tasks, once a month is enough. Download the revival pack and save it separately, don't keep it only inside Muse, or when it gets snapped away the pack goes down with it. After a major system change, make an extra manual backup that same day.",
+"lang": "zh",
+"sha": "767e72301a6a2a4e3fa8e2cdc3ed3183b9b0691c"
+},
+"2119444451571683670": {
+"en": "Friends who haven't enabled Muse yet can refer to this: https://x.com/wei_xiao65473/status/2119444110235054357?a=hjUXPrEzeRGMOCzuHlo&s=20",
+"lang": "zh",
+"sha": "27d8a53feecf53d61eaa26941142dc30d97dbdf4"
+},
+"2119472777300426935": {
+"en": "I post useful deals such as mobile plan information.\n\nOpen chat → https://x.gd/uu4X2d\nBlog → https://tamacoin.net/\nMain → @tamacoin_tamao\nSub → @tamao_hinan",
+"lang": "ja",
+"sha": "36285ee7f995f2cd409d9daedb90b8ce0196a251"
+},
+"2119591267420319829": {
+"en": "The international and domestic versions' keys differ slightly, as shown",
+"lang": "zh",
+"sha": "c8b35d49f4d18b8de7702025b1569d01aeca8902"
+},
+"2119604148320805319": {
+"en": "The site supports 13 languages: https://icons.kubai.design\n\nRepository: https://github.com/kubai087/kubai-icons",
+"lang": "zh",
+"sha": "8d9a2ea1fbb3297a9f5d83cdf757197e5dc47f58"
+},
+"2119632199402287598": {
+"en": "Invite code: Snowden",
+"lang": "zh",
+"sha": "5e5fa396cc4ff1dfa5c08c483ddb4c04428e76c4"
+},
+"2119635182424920321": {
+"en": "① Research beauty-related TikTok accounts with few followers\n\n② Make images and posts based on the accounts you analyzed\n\n③ Paste the link and post\nThat's all it is. Details 👇\nhttps://lin.ee/uWNMqgY",
+"lang": "ja",
+"sha": "1c813ee5a7d514d2a20b4426461cba8b8982195c"
+},
+"2119652249614029088": {
+"en": "For details, see this screenshot 👇",
+"lang": "in",
+"sha": "0759a836e26980798556b434830497f5eb92af4f"
+},
+"2119673390927892587": {
+"en": "Why did a university student with a deviation score of 39\nreach 60 million yen in sales on social media\nin 4 months?\nI'm revealing all of the secret method 👇\nhttps://line.me/R/app/2009133356-hKXfGBGF?uLand=oSynw1&deviceId=302pye1793993496893#~",
+"lang": "ja",
+"sha": "48390efcd6d6a2d8f68e400bdf82306e7a0c2625"
+},
+"2119679367899230221": {
+"en": "Here is how to add the widget with Scriptable!\n(It works on Android too)",
+"lang": "ja",
+"sha": "af850f7e4bb1dd186c8ea236f9343dba6e540676"
+},
+"2119703808540610782": {
+"en": "If the code above hits its limit, use this code 👉 KANRD or MEETCUE",
+"lang": "in",
+"sha": "c798d6a0a24af5ec0c008016ad7f0b6b80943915"
+},
+"2119706065134887048": {
+"en": "Using fxtwitter, you can even fetch images and videos without a key, which is great.\nI've put the specific curl syntax and a one-liner you can copy and paste to an agent below!\nhttps://x.com/chikaidev/status/2119705952987295782",
+"lang": "ja",
+"sha": "f33c710d61146ed0d1829aee03e8bc1897012fcd"
+},
+"2119716635489477047": {
+"en": "Want to talk about it with other devs? It's the kind of topic we discuss every day on the Human Coders Discord. Come say hello 👇\nhttps://l.camilleroux.com/discord-u15",
+"lang": "fr",
+"sha": "4caa09feff6a86c058e15b9f24f1757a7019be84"
+},
+"2119716876276371552": {
+"en": "① The first message is this.\n\n\"For the following offer, lay out who has to get how far for a reward to be paid. Also write the conditions for rejection and the points where people are likely to drop out midway. Then work backward to the number of conversions needed for the target amount. State unknown numbers clearly as guesses.\"\n\nIf you start from the script, you end up with more videos that attract people who don't lead to rewards.",
+"lang": "ja",
+"sha": "f5649bb1386943985d41302e86cbb85e36eaa979"
+},
+"2119716876712587515": {
+"en": "② Next, convert the number of conversions into a number of people.\n\nSuppose 10% of LINE signups consult, and 20% of consultations close.\n\nAt 5 pesos per conversion:\n20 conversions ← 100 consultations ← 1,000 signups\n\nAt 200,000 per conversion:\n5 conversions ← 25 consultations ← 250 signups\n\nFor the same 1 million a month, the number of people you need to gather differs fourfold.\nThat's why I build around high-ticket affiliates.\n\nThe rates are placeholder numbers, so replace them with your own measured ones.",
+"lang": "ja",
+"sha": "94b6c6ecaf4e4dd5cab63c163f49fbdf04a7015b"
+},
+"2119716877018820807": {
+"en": "③ The trick to keeping it to 30 minutes a day is not to think every day.\n\nOnce a week, make them in a batch with Muse.\n\n\"Based on the reward conditions and readers' questions, make 7 scripts of 20 seconds. Cover only one question per script. Don't write effects that aren't on the product page. Include a PR disclosure. Ask me about any parts where testimonials are lacking.\"",
+"lang": "ja",
+"sha": "75c5406f9ac2227765e1148130193b581a51eb03"
+},
+"2119716877291364451": {
+"en": "④ The daily 30 minutes is just this.\n\n5 min: record yesterday's numbers\n15 min: rewrite the script in your own words and film it\n10 min: post, and reply to comments and consultations\n\nWhat you leave to Muse is the thinking part.\nTelling your experience and answering consultations you do yourself.",
+"lang": "ja",
+"sha": "1b57495bcb7fdbb7da00738a6fcaef24dabb5bd7"
+},
+"2119716877589266571": {
+"en": "⑤ Once a week only, paste your numbers into Muse.\n\n\"These are the numbers for completion rate, profile visits, link clicks, LINE signups, consultations and closings. Pick the single stage that is dropping the most and give two fixes. If the sample is small, hold off on judging.\"\n\nFix just one place a week.\nIf you touch things all over, you can't tell what worked.",
+"lang": "ja",
+"sha": "131dc6614ae6ec8087172d3a63acacf39e8ce763"
+},
+"2119716877903724762": {
+"en": "Finally, I'll be honest about this one thing.\n\nAt first it won't fit in 30 minutes.\nIt only fits in 30 minutes once the offer and the funnel are settled.\n\nAlso, the more expensive the offer, the more I don't recommend it to people it doesn't suit.\nIf you get this wrong, even as the number of conversions grows it won't last.\n\nIf you want to reliably aim for over 1 million a month ↓↓https://x.com/gaget12090105/status/2111744344159871485?a=eiL2KfO1__Lu3KWDgHQ&s=20",
+"lang": "ja",
+"sha": "bcd3295acf6953f38a1f4b1a697db3303553bacf"
+},
+"2119718502374469924": {
+"en": "If you haven't started Muse yet, you should definitely start. It's free.\n\nIf you want even more free allowance, use this invite code to get 1 billion tokens 👇\n\nCode: QB8353\nhttps://muse.ai/join",
+"lang": "ja",
+"sha": "776196fd74f593f2e8fbf080e7e4d38b8f7ac21f"
+},
+"2119737075687997617": {
+"en": "It's 100 million tokens, not 1 billion, isn't it?! 😱😱",
+"lang": "ja",
+"sha": "3b58933fc65e09a112b823599b7012f0971863db"
+},
+"2119739935758725198": {
+"en": "If you haven't used an invite code within 2 days of first meeting, please make an offering to my Muse-tan?",
+"lang": "ja",
+"sha": "c6e01669ea56c8a0500a7aa4494411dcfc29a169"
+},
+"2119748958994256211": {
+"en": "Here is the original post\nhttps://x.com/chikaidev/status/2119662673168400476",
+"lang": "ja",
+"sha": "93ae361dc8bf23d7a8187538af525ff72d76a4dd"
+},
+"2119748970818019773": {
+"en": "FxTwitter (also known as FixTweet / FixupX) is a free open-source tool that fixes the problem where previews of videos, multiple images, polls, quote posts and the like don't display correctly when you share an X (formerly Twitter) post link in chat apps such as Discord and Telegram\n\nhttps://twitterapi.io/blog/fxtwitter",
+"lang": "ja",
+"sha": "f31b326eccb0cbd7ffb72408bc1f0a82c44b6f24"
+},
+"2119748982700404778": {
+"en": "A post where I wrote that putting Grok Build into Muse makes gathering information from X the strongest\nhttps://x.com/tetumemo/status/2116855293959405906",
+"lang": "ja",
+"sha": "0852bad43101f8f5886fa21f4ebce62566c28712"
+},
+"2119748994427682984": {
+"en": "A post where I realized how roundabout I had been to gather information from X. The flow at the time was \"Claude Code or Codex → Grok Build → fetch X information\"\nhttps://x.com/tetumemo/status/2111623400649273355",
+"lang": "ja",
+"sha": "a16802d1ad333c9b6fc331de5b7b6a3c5e6838ea"
+},
+"2119749006243021136": {
+"en": "A post where I wrote that you can get accurate X information via Grok Build not only from Grok Bot but also from dots\nhttps://x.com/tetumemo/status/2108946705223954453",
+"lang": "ja",
+"sha": "e20626767836bd9b166439b554a7f78933bd9831"
+},
+"2119749018054242722": {
+"en": "A post introducing that Grok Build is available with an X subscription (980 yen a month) and is excellent, fetching posts and even saving them as md files\nhttps://x.com/tetumemo/status/2102200511651090931",
+"lang": "ja",
+"sha": "05ac6d379371a485a2d20db5d08a16afa50468eb"
+},
+"2119749029945110616": {
+"en": "📝 I publish a weekly hands-on newsletter focused on AI\n\nFree to read ↓\n\nhttps://x.com/tetumemo/status/2077584202950910112",
+"lang": "ja",
+"sha": "9ef5e5628f3646571a8c6bca9b042fb2fa20cde2"
+},
+"2119749041672335427": {
+"en": "📝 Seriously stuck: the AI deleted my C drive on its own. Why a \"do not delete\" instruction didn't stop it, and a rule set to stop it from deleting that you can paste as-is into Claude Code, Codex, dots, Muse and Grok Bot\n\nhttps://x.com/tetumemo/status/2117957566445842583",
+"lang": "ja",
+"sha": "a6c0909877af1cd25832266c2b162d58d40da9d8"
+},
+"2119762821894586457": {
+"en": "▼ Here is the official repository https://github.com/meta/astryx",
+"lang": "ja",
+"sha": "c29b36fa511084722ce327dbe7221eec5e04780a"
+},
+"2119766936724906148": {
+"en": "Sharing one more resource site you can copy homework from directly\nhttps://x.com/ChatGptAstra/status/2119732495747043631?a=PUq59_QPH9W-Akwjs8Q&s=20",
+"lang": "zh",
+"sha": "6f35cac1eebb65e2682678aeffa67a75c1951e4f"
+},
+"2119814868089864272": {
+"en": "Repo: https://github.com/govijr/terminal-phone",
+"lang": "es",
+"sha": "2a2da24f4153797d46a48e47f6b5708bee730896"
+},
+"2119816899425104147": {
+"en": "Method 4: automate the backup and save it to Google Drive. Manual downloads are easy to forget, so have Muse connect to Google Drive itself, create a log folder in Drive, and upload the revival pack once it's built. Then give it a weekly task to rebuild the latest version each week and replace the one in Drive in place, so you don't have to manage anything 😬",
+"lang": "zh",
+"sha": "84e3636f8e869d8533c2addbfdcf997e5fe81f8e"
+},
+"2119817009236213784": {
+"en": "Friendly reminder:\n\nIf you haven't backed up, hurry up before the snap!!!\n\nDon't wait until things vanish and it's too late to cry…",
+"lang": "zh",
+"sha": "f7320a1faa28a48fa5103737f8d0c7c2d75d8d09"
+},
+"2119871711315374327": {
+"en": "Repository entry: https://github.com/LIUFelix2004/museAPI-video",
+"lang": "zh",
+"sha": "1aecf6e8ef5476d2e583cc6b8a58d368260db26a"
+},
+"2119905372425122033": {
+"en": "If you're having Muse read X posts in the browser, stop right now!\n\n↓\n\"When I give you an X post URL, gather the text, numbers and media all together via https://api.fxtwitter.com\"\n\n\"From now on when reading X, read it with fxtwitter. In the CLI.\nDon't open a browser. It's heavy, slow and wasteful.\"\n\nJust this makes the agent's work blazing fast.",
+"lang": "ja",
+"sha": "77fbdb7d5be81361cff60d5daa2429d428429e74"
+},
+"2120056906752413739": {
+"en": "Redeeming works now. Use up any remaining uses quickly. It may stop being redeemable later",
+"lang": "zh",
+"sha": "a6a523d8661ad71049f02ab8abd66f76a19f8f94"
+},
+"2120061073206468709": {
+"en": "Magpie: add the proxy Loomy to simplify the process\n\nSteps: Extensions → Discover → search Loomy, install and enable",
+"lang": "zh",
+"sha": "dffb334c2ff4794ccffd7869b0c994de58239d09"
+},
+"2120061896648732796": {
+"en": "【Save this】60 ways to use Muse\n\n🔥 Research and analysis\n① Research popular posts in the same genre\n② Analyze what viral posts have in common\n③ Sort out competitor accounts' strengths and weaknesses\n④ Extract the winning patterns of my own posts\n⑤ Research the traits of products that sell\n⑥ Analyze buyers' honest views from reviews\n⑦ Research and summarize the latest trends\n⑧ Compare pricing across multiple services\n⑨ Classify readers' worries from comments\n⑩ Sort out market demand and the competitive situation\n\n🔥 Social media operation and audience growth\n⑪ Come up with 100 post ideas\n⑫ Make 30 opening lines likely to go viral\n⑬ Write reel scripts\n⑭ Shorten long text for Threads\n⑮ Convert X posts for Instagram\n⑯ Make proposals to improve my profile\n⑰ Design the structure of a pinned post\n⑱ Write the draft of a free giveaway\n⑲ Make a 30-day posting plan\n⑳ Make improvement proposals from past post data\n\n🔥 Monetization and sales\n㉑ Compare the traits of products that sell\n㉒ Organize a product's appeal from the reader's viewpoint\n㉓ Surface worries before purchase\n㉔ Write answers to frequently asked questions\n㉕ Improve product descriptions\n㉖ Design the funnel up to LINE signup\n㉗ Create educational posts for prospects\n㉘ Work backward from a sales target to the number of conversions needed\n㉙ Make a product comparison table\n㉚ Analyze improvement points from audience growth to sales",
+"lang": "ja",
+"sha": "572a88919e4ae17b827f1a0c28fcb4544c9503d8"
+},
+"2120061899870261697": {
+"en": "🔥 Documents and writing\n㉛ Make the outline of a blog post\n㉜ Draft a note article\n㉝ Come up with the structure of presentation materials\n㉞ Write the manuscript of a PDF document\n㉟ Summarize the key points of a long text clearly\n㊱ Write email replies\n㊲ Organize meeting minutes\n㊳ Summarize the transcript of audio\n㊴ Surface improvement points of a proposal\n㊵ Explain difficult jargon for beginners\n\n🔥 Work management and automation\n㊶ Organize important Gmail messages\n㊷ Check Google Calendar appointments\n㊸ Help with scheduling meetings\n㊹ Set reminders before deadlines\n㊺ Sort out the day's work priorities each morning\n㊻ Make a one-week work plan\n㊼ Organize work in progress into a list\n㊽ Request regular information gathering\n㊾ Research multiple sites and compile a comparison table\n㊿ Advance the work step by step until the goal is reached",
+"lang": "ja",
+"sha": "084601c67a8676a45bf95f23c4af60737e6c66d8"
+},
+"2120061903146033155": {
+"en": "🔥 Daily life and family\n51. Make a family trip plan\n52. Compare flight and hotel candidates\n53. Research sightseeing spots enjoyable with kids\n54. Look for restaurant candidates\n55. Help with the reservation procedure\n56. Make a shopping list to fit a budget\n57. Classify and organize household spending\n58. Make a study plan for kids\n59. Make a one-week menu and shopping list\n60. Organize and coordinate family schedules\n\nMuse is not just a \"text-generation tool\", so for example:\n\n\"Next month I want to take a 3-day 2-night trip with my family of 4. Within a budget of 150,000 yen, research hotels and sightseeing spots kids will enjoy, and make a plan that also accounts for travel time\"\n\nIf you tell it what you ultimately want to achieve like this,\n\nit's an agent that researches → compares → makes a plan → and advances all the necessary tasks together with you.\n\nAnd being free to use is a big part of Muse's appeal.",
+"lang": "ja",
+"sha": "ab9e8649938e16127e5740947a46e4354af3ecc9"
+},
+"2120061906623041673": {
+"en": "【Bonus】3 prompts to use Muse to the fullest\n\n① Social media operation\n\n\"I want to post on Instagram for side-hustle beginners. Research popular posts in the same genre and analyze why they're growing. From that, come up with 30 post ideas and write one week of reel scripts\"\n\n② Work efficiency\n\n\"Every morning, check today's Google Calendar appointments and important emails, and sort out what I should do today in priority order. Tell me what has a close deadline\"\n\n③ Competitor research\n\n\"Research 10 competing services in the ○○ genre. Compile price, features, strengths, weaknesses and user reviews in a comparison table. Distinguish official information from reviews and cite sources\"\n\n━━━━━━━━━━━━\n\nAlso, when using Muse, I recommend adding this sentence at the end:\n\n\"Ask me first about anything unclear. Attach sources to research results. For any outside posting, sending, booking or purchasing, always get my confirmation before carrying it out\"\n\nJust this makes the way the work proceeds clear.\n\nWith Muse, the key is not to ask \"what can you do?\" but to tell it specifically what you want to achieve.\n\nBut precisely because it's convenient, be sure to do the final check yourself.",
+"lang": "ja",
+"sha": "c514697259ce41af2b655b37f5f41face6d9db83"
+},
+"2120094596499898386": {
+"en": "🐑 ModelScope official entry:\n\nhttps://modelscope.cn\n\nNotebook entry:\n\nhttps://modelscope.cn/my/mynotebook\n\nSend this passage directly to Muse:\n\n\"Check my ModelScope account for me, and help me sign up if I don't have one. Following the official process, look at the free Notebook resources, prefer the 8-core CPU, 32GB memory environment, and check the free quota for the NVIDIA A10 24GB GPU. Once the conditions are met, help me launch the Notebook, verify the runtime environment, then help me pick a suitable open-source model to deploy. Use only free resources throughout, and when real-name verification, verification codes, account binding or paid authorization is involved, let me confirm first.\"",
+"lang": "zh",
+"sha": "4967bfe41d87f3271c937ecc58d69d63f2aaf346"
+},
+"2120115617043001380": {
+"en": "What's also great is that this can pull a whole profile from a username, not just posts. I'll put whether notes exist and a one-liner for agents below too!\nhttps://x.com/chikaidev/status/2120115255389122893",
+"lang": "ja",
+"sha": "b6877ebee7a399a1bb0eb6a95c92a5b0e276ac1e"
+},
+"2120142727744835878": {
+"en": "If you want to try a MUSE account directly, you can order from the little shop ⬇️\nhttps://www.16688.com.cn/shop/S394358",
+"lang": "zh",
+"sha": "b8e4efc09f68503eb99ee29aae8215edfe966525"
+},
+"2120188525601763370": {
+"en": "Catching another one, then sleeping…… Custom orders welcome",
+"lang": "zh",
+"sha": "94943e281225e8e49f7506696049394239b00b30"
+},
+"2120300471504023835": {
+"en": "🔗 GLaDOS entry: https://glados.cloud\n\n🤖 Copy directly to Muse:\n\n\"Open the GLaDOS website for me and check free signup, education email verification, check-in points and renewal rules. Help me complete signup and the steps that can be automated; when an email, verification code or authorization is needed, remind me to provide it manually. When done, organize the setup steps for subscription import and separate routing for Claude, ChatGPT and Google.\"\n\n📌 Note: you have to prepare the edu email yourself, and the verification reward is subject to your actual account.",
+"lang": "zh",
+"sha": "d277f16c2eea80aea488b2eccbe6330c3afb3fd6"
+},
+"2120324186937975127": {
+"en": "I registered at 10:00 on Oct. 9 and received the activation email at 8:00 on Nov. 11.\n\nTip: MLH often has promotions. Even if you miss out this time, register an account ahead of time.\n\nSpecific steps after receiving the email:\n1. Open the link in the email. It asks for phone number and GitHub verification. A Saily number passes verification, $1 a month\n2. After verification passes, refresh the page and the discount redeem code appears\n3. Click the link to redeem, and choose Alipay with 0 yuan payment\nhttps://x.com/yedabinbinah/status/2114683684414685509",
+"lang": "zh",
+"sha": "8c5019914e0f574b6b4ac967415ce48394d64cbd"
+},
+"2120380650608062552": {
+"en": "Use the prompt below:\n\nI want to join Muse's general early-access program. Submit the application for me, with the motive of wanting to beta-test the Wonder model",
+"lang": "zh",
+"sha": "04e0982f43cd852b3cf1b849d5dcfeab079820aa"
+},
+"2120382651668557918": {
+"en": "Tip for 4 months free:\n\nFirst buy one month at 0 yuan, then buy 3 months using the redeem code",
+"lang": "zh",
+"sha": "9ff93dfb651009d967e0b704f94a871028fcf3bf"
+},
+"2120391741350236540": {
+"en": "This reSpeaker Clip is quite interesting because it can be customized in many ways as a recording device",
+"lang": "ja",
+"sha": "f3a9c75416b08be261cba10fca57fc02c7e57b2d"
+},
+"2120391978898866614": {
+"en": "Couldn't you just throw my post straight at an AI and have it make it for you lol",
+"lang": "ja",
+"sha": "efd421f9b7ec0b137fbcf0bd14a5ed0227c366ee"
+},
+"2120396133453443428": {
+"en": "Here is how to use Muse × LINE to pick up deadlines and perks that tend to get buried\nhttps://x.com/tetumemo/status/2118866547133632560",
+"lang": "ja",
+"sha": "2cfa858cb2d1c6c7ba9dc77b2032afc8ee19a2c2"
+},
+"2120396145302311404": {
+"en": "This article is also recommended!\nMeta AI's Muse, how to get started and where to use it after 3 days of heavy use. I'm distributing a research report on 185 reactions on X and a Skill that runs Codex and Claude Code on your home PC from chat\nhttps://x.com/tetumemo/status/2115534102267093109",
+"lang": "ja",
+"sha": "f80590d1f9694a14fe227b95469181cca0d98ce2"
+},
+"2120422277548581266": {
+"en": "① Copy the whole prompt below\n② Paste it into your Muse as-is\n③ After that, Muse downloads the material images and creates the space\n・The 10 catalog images are shared in my Google Drive\n・If they can't be downloaded, Muse stops and gives guidance. In that case, download the 10 from the folder and attach them to the conversation\n\n【👇Prompt】\n---\nYou are the creator of a Muse space. Create a space called \"Space Icon Catalog\" using the materials and rules below.\n\n■ Obtaining the materials\n・Download the 10 catalog sheet images from this Google Drive folder:\nhttps://drive.google.com/drive/folders/140SjeYgxf7ljFD-Y3VczPCkb7VRpUHE2\n・File names take the form sheet-001-145.jpg, where the numbers show the range of numbers on that sheet (sheet-001-145, sheet-146-334, sheet-335-474, sheet-475-620, sheet-621-762, sheet-763-937, sheet-938-1096, sheet-1097-1238, sheet-1239-1418, sheet-1419-1560)\n・If you can't download them, stop without creating anything and tell me \"Download the 10 images from the folder and attach them to this conversation\". If I attach them, use those files\n・If the 10 images aren't all there, stop without creating anything and report the missing range\n\n■ The most important rules\n・Never generate new icon images. Use the 10 images you obtained as they are\n・The sheet images are the source of truth for numbers and categories. Don't shift anything from the mapping below. Don't renumber or rearrange the icons\n・Don't add features that weren't instructed (such as number search). Build only what is written\n\n■ What to build\n・Space name: \"Space Icon Catalog\" (place it in the sidebar)\n・Intro text at the top: \"You can choose an icon for your space. Tell Muse the number of the icon you want to use for the space.\"\n・Category index: list the 20 categories below (name and number range), and make each one jump to its sheet when pressed\n・Catalog sheets: display the 10 sheets large, in number order. Write the \"number range\" and the \"included categories (in Japanese)\" in each sheet's heading\n・Place a \"Back to index\" button at each sheet's heading (so you can return to the index even while looking at a lower sheet)\n・When a sheet is tapped (clicked), it enlarges, and when enlarged the numbers should be readable\n\n■ Categories and numbers (20 categories in total, 1560 icons)\nAnimals 1–54 / Communication 55–90 / Education and learning 91–145 / National flags 146–334 / Entertainment and media 335–431 / Events and celebrations 432–474 / Fashion 475–586 / UI and system 587–620 / Food and drink 621–762 / Health and exercise 763–839 / Home and living 840–937 / Money and finance 938–983 / Nature and weather 984–1057 / People and relationships 1058–1096 / Shopping 1097–1135 / Sports 1136–1211 / Vehicles and machines 1212–1238 / Technology and digital 1239–1336 / Work and productivity 1337–1418 / Travel and transport 1419–1560\n\n■ Assignment of the 10 sheets\nsheet-001-145 (Animals, Communication, Education and learning) / sheet-146-334 (National flags) / sheet-335-474 (Entertainment and media, Events and celebrations) / sheet-475-620 (Fashion, UI and system) / sheet-621-762 (Food and drink) / sheet-763-937 (Health and exercise, Home and living) / sheet-938-1096 (Money and finance, Nature and weather, People and relationships) / sheet-1097-1238 (Shopping, Sports, Vehicles and machines) / sheet-1239-1418 (Technology and digital, Work and productivity) / sheet-1419-1560 (Travel and transport)\n\n■ Final checks\n・You can jump correctly from the index to each sheet, and back to the index from each sheet\n・The numbers are readable in the enlarged view\n・The sheet images are the obtained files themselves (not generated or redrawn)",
+"lang": "ja",
+"sha": "3907682cec37dd91c7309320539d61704f6d42a1"
+},
+"2120514760852582493": {
+"en": "Our dev bubble group where we trade ideas on UI/UX, Grok Bot, Open Bot and much more: https://chat.whatsapp.com/K8bCpK3pmZlEmi9uJhxO5l",
+"lang": "pt",
+"sha": "a39c99166f515ed2a2f5dd6d6bc8504336dba483"
+},
+"2120691732010643745": {
+"en": "Direct link: https://platform.moss.cn/docs/getting-started/quickstart",
+"lang": "zh",
+"sha": "c862ca78f278f109a9012a659268e93ccda5da2d"
+},
+"2120714518334755287": {
+"en": "Muse registration steps\n\nStep 1: open an online web proxy. Two recommended, both tested to work for registering Muse\n1. Two online proxy websites, see the screenshots; the URLs can't be posted\n2. Both can be used as web proxies without registering an account\n3. Best to use incognito mode or a browser without any extensions",
+"lang": "zh",
+"sha": "4af6d211aa6b9ebaed9acbfaaed1cab65821f7ad"
+},
+"2120718898685428153": {
+"en": "Maybe lots of people were using it in the morning. I started using it last night and it was still quite OK, which is why I recommended it. Now that many people are calling it suddenly, its servers may be struggling a bit. I think that's fairly normal.",
+"lang": "zh",
+"sha": "947264a49ff7df7a474f86adda355dd5e772d240"
+},
+"2120749819325214813": {
+"en": "11.12 update ①:\n1. Qwen Go! premium membership is only 9.9 yuan\nDirect link: https://www.qianwen.com/\n2. China Unicom Cloud compute carnival flash-sale festival\nDirect link: https://www.cucloud.cn/bwnnov.html",
+"lang": "zh",
+"sha": "d32f8f12f9079dc650c63c6c60dd25cfadc5aa16"
+},
+"2121181220860227840": {
+"en": "Looks like they can't afford it anymore, they're just giving 3b lol",
+"lang": "ja",
+"sha": "5370f12f6c2fa10e77c9730de05049d959fb8246"
+},
+"2121374548519989423": {
+"en": "Made a website by vibe coding but it feels kind of flat?\n\nWhen you want to add motion to buttons or menus, it's sometimes hard to know how to describe it.\n\nFound a site that's good for this:\n\nIt's called 'DesignBookmark', and you can preview various animated UIs yourself and pick the ones you like.\n\nEven better, pressing the Claude or Codex button copies the prompt for implementing that UI.\n\nThere are many types, such as buttons, cards, input fields and navigation, and the site as a whole collects over 2,700 design resources.\n\nYou no longer need to tell the AI \"make it a bit more polished\" every time. Just pick the motion you want and show it.\n\nhttps://designbookmark.com/motion",
+"lang": "ko",
+"sha": "dabe2a21502cb392850987d0bb08d5ab576d1630"
+},
+"2121461652034072622": {
+"en": "This is a large model. Xingchen Intelligent Super Agent is free for a year, or free for a month, and cloud computer time is counted separately",
+"lang": "zh",
+"sha": "51de5ec32da3c8a74b61997dc88c644e1b01d8b0"
+},
+"2121494107407413719": {
+"en": "These two are used in rotation, with loop mode turned on. Many things Google can't find can be found through it.",
+"lang": "zh",
+"sha": "020dea5a630311e64c12547e657781e67189f47b"
+},
+"2121725409725481185": {
+"en": "To those who looked at the list above and thought \"I can't do this…\"\n\nYou're fine even if you don't know GitHub or code. Just copy and paste text into Muse or Claude and you get the blueprint for a 15-second animation.\n\nI've put together the steps to make your first one in an hour after work 👇\nhttps://x.com/okapi_fukugyo/status/2119064562284831078?a=3FUbiJr1HJvGduTQCY8&s=20",
+"lang": "ja",
+"sha": "46947c68cca1503b2b9dc79370fd7368c975ed04"
+},
+"2121800504980525315": {
+"en": "8. ImageGen: an image studio inside Hermes Desktop.",
+"lang": "de",
+"sha": "fab23d492631f994b332a5bb8481a8e32d1f63c4"
+},
+"2121930315547509063": {
+"en": "This looks much more pleasing. Brothers, go try it",
+"lang": "zh",
+"sha": "006cbeffdcc4da55f6d63191715c2fdecfe18ddf"
+},
+"2121933904051573104": {
+"en": "First, I don't sell accounts and I'm not an account dealer, no need to DM me.\nI'm only testing whether this open-source script works",
+"lang": "zh",
+"sha": "a37fa525cbb83f27873b599f8f307923c282880e"
+},
+"2121941629368238097": {
+"en": "Saving it for a rainy day 🥹",
+"lang": "ja",
+"sha": "e5d8dc831fb28cbc8ba886253a1a871962f977bd"
+},
+"2122191016728109291": {
+"en": "The safest is to buy an electronic gift card on Amazon. Search for a denomination like \"Apple Gift Card $25\", and don't buy too large an amount at once.",
+"lang": "zh",
+"sha": "9c2c9d48fe781979b055a5dd9aa3a899064a9ec4"
+},
+"2122197844170088566": {
+"en": "There are more ways to play https://x.com/hodu382759/status/2122011459999985811?a=8vjFjB1lFG6qVq9iQNA&s=19",
+"lang": "zh",
+"sha": "427bfc407f7b926c25b11fe6481e2474d08ccd50"
+},
+"2122255074022056058": {
+"en": "Brothers, I just got a lifetime .loc.cc domain for free\n0 yuan, no card linked, valid until 2126 🤑\nToday only, good names are first come first served, if you're slow they'll all be snatched up\nJust copy the full text of the comments section to Muse and let it do the work",
+"lang": "zh",
+"sha": "6d2069a8c3e108c776b8e8cde9749a444b7f751c"
+},
+"2122538797992972381": {
+"en": "Some people may not be able to claim it, they're restocking, you can wait a bit. The first one is very stable",
+"lang": "zh",
+"sha": "d01f581b8654dcf6fae2e89647a6d5859b0e1fbf"
+},
+"2122573277679735224": {
+"en": "Go try it, brothers, seize the early advantage",
+"lang": "zh",
+"sha": "a495b502b91bdcd287e268d9183eb1d85e915276"
+},
+"2122626201395278301": {
+"en": "Even once you can make things with these 20, most people stall at: ・finishing with satisfaction at having made it ・posting but it doesn't lead to sales.\n\nI put together on note a roadmap for connecting the videos you made to your first sale.\n\nThe buyer bonus is \"5 reasons animated videos work for notes and affiliate links, and how to use them by placement\". It can be done without showing your face or voice.\n\nDiscount and bonus until Sun. Nov. 22, 10:30 p.m. ↓\n https://x.com/okapi_fukugyo/status/2116896468040917053",
+"lang": "ja",
+"sha": "652891a1526aa7c083cd178e8e8f71a3cbb361a8"
+},
+"2122633785007292890": {
+"en": "1/ OpenMotion may be the web's first full-stack open-source best replacement for CapCut + Claude Motion. It distills and reverse-engineers all the best practices of recent Opus 5.5 and Fable 5.2 for making motion-graphics videos, under the Apache 2.0 license, and supports exporting to MP4, MOV (ProRes), WebM, GIF and more. Open source link 👇\n\nhttps://github.com/nexu-io/openmotion",
+"lang": "zh",
+"sha": "cee6bf52ba620c16d077f7b1d033137670bf8b7a"
+},
+"2122633787523895398": {
+"en": "2/\nOpenMotion reverse-engineered the product promo videos of 100+ top companies and startups, compiling 300+ editable templates with their motion-edition DESIGN.md, and has 152+ Brandkits built in.\nIt can replicate a brand's whole series of videos at once; swap in your own product, copy and assets and keep the brand highly consistent.\nIt also includes dozens of motion and video-creation Skills, covering product promos, asset production, brand design, animation orchestration, transitions, particles, 3D and video export.\nThese include motionmaxxing @makwanatejas170, video-shotcraft @VincentWei93; and @Higgsfield_ai's Product Photoshoot, Marketplace Cards, Faceless Video, Brand Kit and YouTube Thumbnail.\nAlso Remotion Skills @remotion @JNYBGR, Motion Canvas, Motion @mattgperry, Ola @fpresencia, Anime.js @juliangarnier, Manim @manimcommunity.\nShifty, Two.js, Lottie Web, TweenJS @gskinner, LUME, gifenc @mattdesl, Konva @lavrton.\nBlender @blender, Three.js @mrdoob, Godot @godotengine, Babylon.js @babylonjs, Proton.\nThanks to these projects and authors!",
+"lang": "zh",
+"sha": "0610e2ce871b227c53b8c59fc11de5c74920efd0"
+},
+"2122633791554654436": {
+"en": "3/ Officially launching MOTION.md, the motion edition of DESIGN.md\nThe web's first highly reusable motion-video specification. We wrote each good film's shot order, text rhythm, transitions and sound design into a motion spec that an Agent can read, to continue creating with brand assets and editable projects.\n\nThe success formula of these companies' promos is often hidden in this motion language. Use a proven motion language to tell your next success story.",
+"lang": "zh",
+"sha": "a6e94ca32f4ad4b6fc7c67494d3686b2339b38f4"
+},
+"2122633794469708109": {
+"en": "4/ OpenMotion supports calling from 20+ agents and plugins including Codex/CC/DSH/WorkBuddy, across 74 providers, and brings both motion production and CapCut's powerful editing features into the agent. It supports BYOK for multimodal models including Seedance 2.5 (@BytePlusGlobal) and ElevenLabs (@ElevenLabs), so image generation, video generation, voiceover and music can all run.\n\nConnect OpenMotion through a plugin or MCP, make requests directly in your existing conversation, and you can also operate the editor directly to make changes.",
+"lang": "zh",
+"sha": "bbb330bfcf077d655e4de1b1465a3456781d56f6"
+},
+"2122633796831080771": {
+"en": "5/ OpenMotion is equipped with the Motion harness best suited to motion-video generation on the web.\n\nYou don't need a SOTA-level model like Opus 5.5 or Fable 5.2. Any agent can produce top-tier motion video, rejecting AI aesthetics and homogenized production. On top of keeping brand consistency high, OpenMotion also keeps the top-tier video-generation aesthetic learned and distilled from across the web.",
+"lang": "zh",
+"sha": "17e83bac19a461ad3b62166bb8016b6d4e80ae26"
+},
+"2122633799221874871": {
+"en": "6/ OpenMotion's full-stack nature shows in this:\nThe Agent helps you conceive, generate assets and arrange motion; in the same project you can swap assets, adjust durations, change the rhythm, then export.\n\nIf you want to keep editing, you can also hand the request back to the Agent. From creation to editing to the finished cut, it delivers the video and also leaves a project you can keep modifying. Files stay local. Look forward to later cloud-processing updates too!",
+"lang": "zh",
+"sha": "d089a2c12f48fdd94be259727b4879eb4ecf8b97"
+},
+"2122633802488897679": {
+"en": "7/ OpenMotion is built on the accumulation of the open-source community. https://github.com/nexu-io/openmotion\n\nThanks to these open-source projects and the creators behind them, who let more people turn ideas into video:\n· HyperFrames — @HyperFrames_ @jake11moran\nhttp://github.com/heygen-com/hyperframes\n· Hypit — @hypitai\nhttp://github.com/hypit-ai/hypit\n· rea-video — @yao_june12106\nhttp://github.com/JuneYaooo/rea-video\n· GSAP — @greensock\nhttp://github.com/greensock/GSAP\n· FFmpeg — @FFmpeg\nhttp://github.com/FFmpeg/FFmpeg\n· OpenChatCut\nhttp://github.com/0xsline/OpenChatCut\nThanks also to MotionGit @motiongit, and the friends who keep sharing Motion Studio methods, creation tutorials and reference resources:\nMotion Studio and production workflow:\n@0xMovez @flxrnc @e1genqq @EianLu @0xwhrrari @dyfwsammy @petergyang @rexan_wong\nSkills, motion components and reference libraries:\n@Y0urDumble @yihui_indie @lemomo_ai @dogahack @noahelhadedy @cherry_mx_reds @showheyohtaki\nTutorials, cases and tool sharing:\n@KinGao476942 @Pluvio9yte @okapi_fukugyo @fuji_ai_ @rileybrown @isagi1000x @motionstashco\nEveryone is welcome to try their own production methods with OpenMotion, and to come build together with works, templates, MOTION.md and improvement suggestions!",
+"lang": "zh",
+"sha": "d071765e0bb40dd26720c63f0666718b42fc7efe"
+},
+"2122633805773365293": {
+"en": "8/ OpenMotion supports 20+ Agents including Codex, Claude Code, DeepSeek Harness and WorkBuddy, connecting through Skills, MCP and plugins, bringing motion production, asset generation and video editing into the workflow you're familiar with.\n\nThanks to:\nCodex @OpenAIDevs @embirico · Claude Code @claudeai @bcherny · DeepSeek Harness @DeepSeekHarness @tianyi · OpenCode @opencode · Hermes @NousResearch · Gemini CLI @geminicli · Antigravity @antigravity · Cursor @cursor_ai · Kimi CLI @Kimi_Moonshot · Qwen Code @Alibaba_Qwen · Qoder @qoder_ai_ide · Pi @badlogicgames · Kiro @kirodotdev · Kilo @kilocode · Mistral Vibe @MistralAI · Devin @cognition · TRAE @Trae_ai\n\nProject maintenance resources are currently tight. Please open an Issue or PR if you have questions; we'll keep responding and iterating efficiently, and we look forward to seeing your work, just tag me!",
+"lang": "zh",
+"sha": "5776d8ea48ecbe14b7fe4736bc2f129b66f6f9c4"
+},
+"2122863970810036224": {
+"en": "There's no barrier at all, just register an account, then log in and you can claim it!",
+"lang": "zh",
+"sha": "1fc78d079f5e80bd8b3458c9b4fccf204dd35f7d"
+},
+"2123035614933352521": {
+"en": "Within Google Pro benefits, antigravity produces a hit-video replica straight out in one loop: https://x.com/leaf_sanren/status/2123035464567590946",
+"lang": "zh",
+"sha": "f5ccda96654aab693dfad2f4222b96ddce033504"
+},
+"2123066567726649780": {
+"en": "Tutorial: https://github.com/mytlyy0745/makefun-getting-started\nSignup link: https://make.fun/r/89k0z65b",
+"lang": "zh",
+"sha": "8615183954193dcf40b1ae85e188faf4783039ec"
+},
+"2123071681451413728": {
+"en": "Sequel\nhttps://x.com/guanmo_ai/status/2122857822295908416",
+"lang": "ja",
+"sha": "bbf062db717594ddf161ecaa1df8cf613f6932f3"
+},
+"2123092517113758031": {
+"en": "From actual use, the model is the full version, and 3 months is well worth it!\nAfter linking a bank card it currently can't be unlinked, so turn off overseas payments; it can probably be unlinked after about a week.",
+"lang": "zh",
+"sha": "ca20a6f84c9467ba7a0a711d3c36b431f7eddde8"
+},
+"2123322300661645586": {
+"en": "Beijing time: 26.11.19 15:47\n1. If +86 can't receive SMS, use heroSMS or saily\n2. Then chatting with the AI gives you Devin Max or Devin Pro\n\nhttps://x.com/yedabinbinah/status/2114683684414685509",
+"lang": "zh",
+"sha": "d4a3452e9fc933bbaea9357be115c67248709f91"
+},
+"2123348083299737943": {
+"en": "Prompt:\n【Global audiovisual and master specs】\nLive-action Hollywood dark avant-garde sci-fi blockbuster texture, a top-tier visual-art fight sequence. 16:9 frame, IMAX 2.39:1 widescreen composition, anamorphic lens, 24fps film-stock texture, razor-sharp high-speed action editing, heavy speed ramping and precise motion blur.\nThe scene is a boundless, overcast, pale shallow-water salt flat, the ground covered by a mirror-like reflective layer of shallow water, cold natural diffuse light, minimalist, cold and highly oppressive.\n\n【Characters and visual anchoring】\nStrictly keep the faces, headwear, clothing materials and silhouette details of the two reference images:\n- Image 1 (cyber iaido swordsman): wears a black industrial-metal box headset covering both eyes, showing only a pale chin and red lips, wears a heavy distressed multi-layer black functional robe and flowing black gauze, a long black tachi at his waist, left hand gripping the scabbard, right hand on the hilt.\n- Image 2 (glitching biomimetic female warrior): wears a black curved mechanical eye mask with a red-blue halo, a translucent black PVC trench coat and metal-frame battle armor; around her body and coat hem wrap and grow masses of glowing bio-mycelium and digital light filaments emitting neon pink and electric cyan-blue.\n\n【Global effects design (VFX Bible)】\nAll effects must have realistic fluid interaction and water-surface reflections:\n1. Image 1 swordsman effects: no superfluous flashy magic, focused on extreme physical destructive force. When the high-frequency vibrating tachi is drawn, it raises a dazzling pure white-silver high-frequency sonic-boom arc, transparent vacuum ripples tearing the air, and, at high speed, heavy black-robe afterimages and bursting water curtains.\n2. Image 2 biomimetic effects: highly vital neon pink-blue glowing neural tentacles (like a combination of deep-sea luminous jellyfish and optical fiber) that, when lashing at high speed, bring RGB chromatic aberration and local digital glitch pixelation, casting gorgeous neon reflections on the water wherever they pass.\n\n【Global sound design (Audio & Sound Design Bible)】\nCinema-grade Dolby Atmos texture, high dynamic range (HDR audio), no dialogue, with minimalist cold and extreme violence in sharp contrast:\n- Ambient noise floor: the bitter wind of the wasteland, the crisp splash of shallow water being stomped apart at speed.\n- Music style: dark Industrial Techno combined with distorted cello bass rumble, with a sharp, urgent rhythm.\n- Core audio-visual technique: precisely synced mechanical high-frequency vibration sounds and digital glitch current bursts, with a 0.5-second \"Audio Vacuum\" designed just before the final iaido draw at 11.5 seconds.\n\n---\n\n【15-second precision audio-visual storyboard timeline】\n\n[0-3 s: fluorescent mycelium ambush vs sonic-boom step]\n- Picture and camera: an extremely low camera skims the water and pushes in at high speed, highly oppressive. The Image 2 biomimetic woman glides at speed just above the water as if floating, arms slightly spread, dozens of glowing tentacles suddenly surging from her back and coat hem, lashing out madly toward the camera like venomous snakes; opposite her, the Image 1 black-clad swordsman stands motionless, his heavy robe snapping in the gale, and in the thousandth of a second before the tentacles strike his face, his figure turns into a black gust and teleports sideways out of sight.\n- Effects design: pink-blue fluorescent tentacles shoot through the air at high speed, tearing it, their surfaces flickering with neon electricity and RGB chromatic trails, lashing the water to raise fluorescent water walls several meters high; where Image 1 teleported, a ring of violently expanding transparent shockwave and shaken-off water droplets remains.\n- Sound design: the wasteland wind is instantly torn apart by a high-frequency digital current shriek and the sharp \"crack-crack—!\" of viscous optical-fiber whips cutting the air; at the instant Image 1 teleports, a dull, highly penetrating sonic boom \"boom—!\" erupts, and a heavy industrial electronic kick drum cuts in abruptly.\n\n[3-7 s: rapid iaido combo slashes vs digital glitch dodge]\n- Picture and camera: sharp handheld close whip pans and high-speed tracking. The Image 1 swordsman charges along the ground like a ghost, threading at speed through the gaps between the swarming glowing tentacles; the tachi leaves its scabbard instantly and turns into dense silver-white blade light slashing wildly, cutting the incoming tentacles inch by inch; then Image 1 closes in on Image 2 with a lethal horizontal slash at her neck, and at the instant the blade touches, Image 2's body undergoes a violent digital-glitch blur, turns into a cluster of pink-blue pixel light spots passing through the blade, and instantly re-forms behind Image 1.\n- Effects design: the high-frequency tachi swings pull extremely sharp pure white-silver afterimages, and each severed glowing tentacle bursts into a large spray of gorgeous pink-blue digital sparks and neon droplets that sizzle as they land on the water; during the dodge, Image 2's whole body shows strong RGB three-color separation and signal-tearing glitch effects.\n- Sound design: continuous dense ultra-high-frequency metal-cutting whines \"swish, swish, swish—!\" accompanied by crisp current-snapping cracks; at the instant of Image 2's phase dodge, sharp, piercing electronic glitch sounds (Glitch Static / Bitcrush) and a low-frequency teleport hum are layered in.\n\n[7-11 s: neon tsunami crush vs absolute sheathing and charge-up]\n- Picture and camera: fast cuts lift the tempo. After re-forming, Image 2 leaps into the air, her whole translucent coat and glowing mycelium instantly overloading and spreading wildly, turning into a sky-darkening tsunami of neon pink-blue glowing tentacles that swallows Image 1 from mid-air in a fan shape; Image 1 stomps the water and slides backward to brake, his feet plowing two deep white waves in the water, then abruptly sheathes the tachi with a \"clang\" and lowers his center of gravity into the ultimate iaido draw stance.\n- Effects design: the sky full of pink-blue glowing tentacles weaves into an oppressive cyber light net, lighting the gloomy sky in a gorgeous, eerie glow; at the instant Image 1 sheathes and charges, the tachi's scabbard vibrates violently at high frequency, and on the shallow water within a meter around, high-frequency resonance makes countless droplets slowly tremble and hang in mid-air against gravity.\n- Sound design: the tentacles bearing down bring a tide-like dense roar of distorted electronic synthesizers; when the picture cuts to the close-up of Image 1 sheathing, a very crisp, heavy tachi-into-scabbard sound \"clang—!\", followed by a low, steadily climbing high-frequency mechanical turbine resonance hum, maxing out the pressure.\n\n[11-15 s: lightning draw breaks the world and cinematic freeze]\n- Picture and camera: Image 2 plunges at the eyes wrapped in a sky of pink-blue light waves. At 11.5 s the picture suddenly cuts to an ultra-high-speed slow motion (0.15x speed), an extreme close-up of Image 1's black-gloved thumb gently pushing open the tachi's tsuba (hand guard); at 12 s it instantly returns to extreme high-speed flash cuts: Image 1 becomes a black lightning bolt along the ground and brushes past Image 2, a horizontal iaido slash almost impossible for the eye to catch cutting through the whole frame! The camera then pulls rapidly back to a wide-angle full shot, the sky of pink-blue light waves stagnates in mid-air for half a second, is then neatly split in two from the center by a pure white-silver line, and collapses with a roar into neon light dust drifting across the sky. Finally the picture cuts abruptly to black on Image 1's cold back view, his back to the camera, slowly sliding the tachi into its scabbard.\n- Effects design: at the instant of the draw, one frame of extreme-contrast black-and-white Impact Frame flashes; then a pure, dazzling silver-white sonic-boom sword aura tens of meters long sweeps across the salt flat, cutting all the pink-blue fluorescent tentacles and the water surface in two, the cut bursting into pink-blue digital light spots and holographic debris as gorgeous as fireworks.\n- Sound design: [11.5-12 s] all music, wind and roar instantly drop to complete silence, leaving only one extremely crisp, scalp-tingling sound of metal pushing the tsuba open, \"click—\"; [12-14.5 s] at the instant of the draw, an eardrum-splitting ultra-high-frequency sonic-boom sword whine and a sub-bass drop erupt, followed by the crisp crystal-shattering sound of the sky of energy collapsing and the roar of water waves crashing down; [14.8 s] the tachi slides into its scabbard with a soft \"click\", and picture and all sound stop and cut to black at the same time.",
+"lang": "zh",
+"sha": "d21319062fb3fbb2ad67a697506e0624f0863ffe"
+},
+"2123404967650505070": {
+"en": "Specific steps to try Gemini Pro free for 12 months:\n\n1. New method: first run an Android emulator on your computer, for example \"NetEase MuMu\", open the Google Play store, log in to a Google account, link payment information, open Google One, subscribe to Pro for 12 months at $0, and finally cancel\n\n2. Key point: The Magic Mask for Android roots the Android emulator. This step is important!",
+"lang": "zh",
+"sha": "218a14a830e6ca2b707240ee2e016042ed6ecee7"
+},
+"2123596646768664599": {
+"en": "Apart from having to provide the email verification code, Muse does the whole registration automatically, and no bank card needs to be linked;\n\nFor email I suggest Google, Microsoft or QQ mail, not a custom-domain email!",
+"lang": "zh",
+"sha": "3503805211e62b1d255e9eb74338e1c97bfc44bd"
+},
+"2123651846736937463": {
+"en": "I swear it isn't photoshopped. Go try it and you'll see. It's incredible. I didn't believe I could make money with Muse either",
+"lang": "zh",
+"sha": "724436397bf0863e1b776210eb0429fdeef07b54"
+},
+"2123774961232032026": {
+"en": "# Task goal\nPlease help me build, from scratch, a \"multi-Muse-account + Telegram group coordinated dispatch system\" on my Oracle Cloud Ubuntu 22.04/24.04 ARM64 server.\nYou need to help me connect to the server, install the runtime environment, set up a virtual desktop (so I can later log in manually or by QR scan to 3 Muse accounts), and write and start a background Python dispatch hub script.\n\n# My configuration parameters (read and use them directly)\n- **Server address and user:** `ubuntu@your-Oracle-Cloud-public-IP` (run commands over SSH according to your current environment's permissions; if you don't have direct SSH permission, output shell script text in steps that I can copy, paste and run)\n- **Telegram group ID:** `your GROUP_CHAT_ID` (negative, e.g. -100xxxx)\n- **Bot 1 (lead director, corresponds to Muse-1):**\n  - Username: `@your-Bot1-username`\n  - Token: `your TOKEN_1`\n- **Bot 2 (executor, corresponds to Muse-2):**\n  - Username: `@your-Bot2-username`\n  - Token: `your TOKEN_2`\n- **Bot 3 (quality inspector, corresponds to Muse-3):**\n  - Username: `@your-Bot3-username`\n  - Token: `your TOKEN_3`\n\n# Execute strictly in the following four phases, step by step\n\n## Phase 1: server base environment and virtual desktop deployment\n1. Check the system architecture on the server (`uname -m`) and configure 4GB of Swap virtual memory to prevent OOM process kills.\n2. Update the apt sources and install these packages: `python3-pip`, `python3-venv`, `chromium-browser` (or the ARM64-compatible `chromium`), `xvfb`, `x11vnc`, `fluxbox`, `tmux`.\n3. Write a startup script `~/start_browsers.sh` and make it executable, implementing the following:\n   - Start a virtual display `Xvfb :99` at resolution `1280x800x24` and the `fluxbox` window manager.\n   - Temporarily start `x11vnc` (port `5900`, password set to `muse2026`) so I can connect and log in to the accounts.\n   - Under `DISPLAY=:99`, launch 3 fully isolated Chromium windows (with the `--no-sandbox` flag), each opening `https://ai.meta.com/muse`:\n     - Window 1: port `9221`, data directory `/home/ubuntu/muse_profiles/muse1`\n     - Window 2: port `9222`, data directory `/home/ubuntu/muse_profiles/muse2`\n     - Window 3: port `9223`, data directory `/home/ubuntu/muse_profiles/muse3`\n\n## Phase 2: write the Telegram multi-bot coordination dispatch bus (`~/muse_hub/tg_muse_hub.py`)\nIn the `~/muse_hub` directory create a Python virtual environment (`venv`) and install only `playwright` and `requests` (**never** run `playwright install` to download an x86 browser; you must connect to the local debug ports `9221`/`9222`/`9223` above via `connect_over_cdp`).\nPlease write a complete, robust `tg_muse_hub.py` for me that must include the following core logic:\n1. **Message listening and routing:**\n   - Use `TOKEN_1` to long-poll new messages in the specified `GROUP_CHAT_ID` (ignore messages sent by the bots themselves and respond only to human users' instructions).\n   - Support `@` mention routing: a message containing `@Bot2-username` goes to port `9222` (Muse-2); one containing `@Bot3-username` goes to port `9223` (Muse-3); the default or `@Bot1-username` goes to port `9221` (Muse-1).\n   - Support an emergency kill command: when `/stop` is received in the group, immediately clear the current relay queue and reply \"All relay tasks have been emergency-stopped\".\n2. **Web automation interaction (adapted to the Meta Muse web DOM):**\n   - Connect to the page on the corresponding port via CDP, locate the Muse page's text input box, fill in the instruction and trigger send.\n   - Poll to detect the reply state (wait until the generate button recovers / the reply text stops changing and is stable for 3 seconds), and capture the latest complete AI reply text.\n3. **Group chat real-time sync and automatic relay mechanism:**\n   - After any Muse generates a reply, immediately use the corresponding Bot's token (`TOKEN_1`/`TOKEN_2`/`TOKEN_3`) to send the reply in segments to the Telegram group (no more than 4000 characters each), so I can see the conversation progress live in the group on my phone.\n   - Parse the coordination instruction tags at the end of the reply:\n     - On `[NEXT:MUSE2]`, automatically extract the task content that follows and inject it into port `9222` (Muse-2);\n     - On `[NEXT:MUSE3]`, automatically extract the content and inject it into port `9223` (Muse-3);\n     - On `[NEXT:MUSE1]`, automatically extract the content and inject it into port `9221` (Muse-1);\n     - On `[DONE]`, end this round of relay.\n   - **Safety limit:** the automatic relay triggered by a single user instruction is hard-capped at `MAX_ROUNDS = 5` to prevent infinite loops.\n\n## Phase 3: output the \"pinned role prompts\" for the 3 Muse accounts\nGenerate for me three initialization role definitions (System/Initialization Prompt) that I can paste and send directly to the 3 Muse windows, clearly specifying their division of labor (Muse-1 breaks down and assigns work, Muse-2 executes and produces, Muse-3 inspects quality and gatekeeps) and the end-of-output protocol of `[NEXT:MUSE2]`, `[NEXT:MUSE3]`, `[DONE]` that they must strictly follow.\n\n## Phase 4: delivery and manual login guide\nAfter performing the deployment above and starting `start_browsers.sh`, please tell me clearly:\n1. How, from my local Windows computer, I securely connect to VNC via SSH port forwarding (`ssh -L 5900:localhost:5900 ...`) to complete the first login of the 3 Muse accounts.\n2. After logging in, the exact commands to close VNC and start `tg_muse_hub.py` via `tmux`.\n\n# Execution norms and constraints\n- **Deploy the environment first, don't run a test straight through:** since the 3 Muse pages aren't logged in yet, first deploy the environment, browser processes and Python script in place and do a syntax check.\n- If in the Oracle Cloud Ubuntu sources `chromium-browser` is a snap package that restricts `--no-sandbox` or the debug ports, proactively provide or switch to a usable ARM64-compatible Chromium install method.\n- When you hit errors, troubleshoot and fix them directly, and don't stop to ask me basic Linux questions.",
+"lang": "zh",
+"sha": "c7894339abda983ab40f9947055cdb5f22302754"
+},
+"2123953293412155714": {
+"en": "Update at 09:32 Beijing time on Nov. 21:\n\nIf it says the BLACKFRIDAY promo code is invalid, try SUKABLIYAD, reported by a friend in the replies!",
+"lang": "zh",
+"sha": "31fd4c2a19ef37e959f5b54721178caac3bfc165"
+},
+"2124076633225298403": {
+"en": "『With Gemini Notebook (NotebookLM), the materials you load become a \"website you can touch\" as-is』 ↓\n\nhttps://x.com/tetumemo/status/2122517588047753418",
+"lang": "ja",
+"sha": "8e280acf0bc9781da98d35defbb9744fa33f305e"
+},
+"2124076645032366390": {
+"en": "『You don't have to gather sources yourself to grow your Gemini Notebook!』 ↓\n\nhttps://x.com/tetumemo/status/2119727954096013507",
+"lang": "ja",
+"sha": "18aedd3167fbb50747b334ade294c833c6609a5f"
+},
+"2124076656784744811": {
+"en": "📝 I publish a weekly hands-on newsletter focused on AI\n\nFree to read ↓\n\nhttps://x.com/tetumemo/status/2077584202950910112",
+"lang": "ja",
+"sha": "9ef5e5628f3646571a8c6bca9b042fb2fa20cde2"
+},
+"2124076668541456875": {
+"en": "📝 Preventing \"lost tasks\" and \"dumbing down\" from overusing Muse with a one-screen health check every morning. I introduce how to build an inspection dashboard that cut memory by 26%\n\nhttps://x.com/tetumemo/status/2123071191992971299",
+"lang": "ja",
+"sha": "a3c6eaf1757959a066a1c1f8132377b1fa2d8d77"
+},
+"2124640066924376544": {
+"en": "Here is the link\nhttps://github.com/ismnoiet/border-beam-ios\n\n・Free, MIT license\n・Install with Swift Package\n・iOS 17 or later, Xcode 15 or later\n・The video is something you build and record yourself\n\nThe author is ismnoiet",
+"lang": "ja",
+"sha": "9344474361a5a522c9a5a065c774d8522c0b41ea"
+},
+"2124640067209605520": {
+"en": "I introduce SwiftUI components and tools\nevery day, with video\n\nIf you don't want to miss them,\nplease follow me",
+"lang": "ja",
+"sha": "beb0309ae90b921c0fe75103d63013107bb723fb"
+},
+"2124705607299317778": {
+"en": "This is only a container and can't run docker, but it's enough 🤕🤕 I wrote it wrong above",
+"lang": "zh",
+"sha": "7045d10e6a6f529c6b81512ce5b6c98bf7b29573"
+},
+"2124843785658229172": {
+"en": "These two screenshots:\nThe first shows where the environment ID is, so everyone can find it\n\nThe second shows my actual token consumption",
+"lang": "zh",
+"sha": "a708ae67e10de28237fa957ebbc32f192280b7e5"
+},
+"2124882731482140772": {
+"en": "Everything needs to be proven first. Typical distrust!\n\nIt bundles Claude and other models however it likes, since it's giving it away free, a.k.a. FREE for 30 days.",
+"lang": "in",
+"sha": "816b52598c90d834ab9bb24b764a4ab57492e66a"
+},
+"2125034996888948738": {
+"en": "Direct link: https://wiro.ai/student",
+"lang": "zh",
+"sha": "74153bab5cc733ae76ea62ad8fb5505c762f562c"
+},
+"2125079297476153395": {
+"en": "iPhone users can do this too!\nBecause I only have an iPhone!",
+"lang": "ja",
+"sha": "773fb204d6356d7ee6e8a627c7373be60c21ac6f"
+},
+"2125087834625474579": {
+"en": "Part 5\nhttps://x.com/guanmo_ai/status/2125078202989048229",
+"lang": "ja",
+"sha": "1e57e1ab42f59abb30bb275557712b07bebd97aa"
+},
+"2125093805976121572": {
+"en": "Why did a university student with a deviation score of 39\nreach 60 million yen in sales on social media\nin 4 months?\nI'm revealing all of the secret method 👇\nhttps://line.me/R/app/2009133356-hKXfGBGF?uLand=oSynw1&deviceId=j3sxfn1795260203601#~",
+"lang": "ja",
+"sha": "aa6a529f11f8e5de19ba66c35692b21d0601a241"
+},
+"2125127351835189754": {
+"en": "@Muse @bot Join the Telegram Channel & discussion group:\nhttps://t.me/SicknatureEcosystem",
+"lang": "in",
+"sha": "3d6200a8b02ad8ec7131f5ca6e06ff68615b9b9f"
+},
+"2125212952110231861": {
+"en": "Our AI group on WhatsApp: https://chat.whatsapp.com/GBKvnYBUEaaBqsJtzibh4r?s=cl&p=i&iam=2",
+"lang": "pt",
+"sha": "fec7e208a0976f6dab6f225bb19de660e23e87d2"
+},
+"2125445851124465989": {
+"en": "DeepSeek 1 billion free tokens, blazing fast, worth grabbing!\n\nhttps://x.com/yedabinbinah/status/2124834541491900538",
+"lang": "zh",
+"sha": "a3b792a292e6bfb49bec8a54f9273a4ceae0f922"
+},
+"2125598291811578074": {
+"en": "💡 A new element, \"Space\", appears to be coming to the Google AI \"Gemini\" app\n\nIn analyzing the app files of the Android \"Google\" app v17.78.13, we confirmed the addition of resource code such as \"New Space\" shown in the sidebar. #Gemini #Google #AppTeardown\n\nArticle details here 👇",
+"lang": "ja",
+"sha": "888ada57c9459a080a259d372977e0a36cb1446c"
+},
+"2125598295095665072": {
+"en": "Full article at the link 📲\n\nGemini to introduce new \"Space\" element [app teardown] – Jetstream\nhttps://jetstream.blog/2026/11/25/gemini-new-space-app-teardown/",
+"lang": "ja",
+"sha": "7ef4fb8f00296f8807ad86d16fe288b52ed21810"
+},
+"2125797344381898893": {
+"en": "NO.10 Quick-meal recipe cards\n\nI research easy, quick meals that are trending on Instagram every day and stock them as recipe cards.\n\nIt solves \"what should I make for dinner today?\"\n\nI also added a roulette feature for days I can't decide 🤣🍴",
+"lang": "ja",
+"sha": "6cf6c0515790c37b92028a476fa8381a9f97e8a0"
+},
+"2125797384550809873": {
+"en": "NO.9 Fortune-telling room\n\nI sometimes look at birthday fortunes and tarot too, but the one I use most is the luck-of-the-draw roulette.\n\nRecommended when you're tired of deciding.\n\nhttps://x.com/taya_mama_AI/status/2121035622244852154?a=0sT5Lm-dwbsqJ7Degz0&s=20",
+"lang": "ja",
+"sha": "d3cf181c436b837c1877226562e39c56ae5fca69"
+},
+"2125797401592234176": {
+"en": "NO.8 Gap-time exercises\n\nAn app where you pick sit-down exercises of 1, 3 or 5 minutes.\nI made it because I wanted to do something about my shoulders being rock-hard between work.\n\nStretch the moment you think of it!!\nHealth comes first~",
+"lang": "ja",
+"sha": "7417824e6503c4d94d01dbb411c1bba7127ac4bc"
+},
+"2125797417186648384": {
+"en": "NO.7 Voice Studio\n\nYou can compare the AI voices built into Muse!\nI made it thinking \"that looks handy!\" after seeing Tetsumemo's post.\n\nThere are so many that I listen to a few in spare moments and mark my favorites.\n\nBut the Japanese intonation is a bit off,\nso for main use I use ElevenLabs or Gemini.\n\nElevenLabs 👇 #pr\nhttps://try.elevenlabs.io/1eu43501p01e",
+"lang": "ja",
+"sha": "68920a3b016a792e4966b157726caab1f891897f"
+},
+"2125797432772690242": {
+"en": "NO.6 Taya's head\n\nA place to jot down passing ideas.\nI forget quickly, so I just put things here right away.\n\nIdeas link up with each other, so it gets organized on its own 🤤",
+"lang": "ja",
+"sha": "013b920c2208ffea87171e6e2fa54c8b18b63e31"
+},
+"2125797448207794667": {
+"en": "NO.5 Whiteboard\n\nA blank whiteboard you can draw on freely with a finger or a mouse.\n\nWhat you draw can be copied as an image as-is,\nso it comes in handy when you want to quickly make a small diagram or note during a chat 😊",
+"lang": "ja",
+"sha": "aa5b68ede588820bc884de4b4e607f9731486ca6"
+},
+"2125797464443961831": {
+"en": "NO.4 Kids' schedule\n\nManages handouts, submissions and belongings for 3 kids, color-coded by child.\nJust photograph a handout and send it.\nTelling it by voice works too!\n\n・Deadline to order elementary school photos\n・Middle school interview schedule\n・Things to bring for art class\n・Weekly lessons\n・Piano tuition payment date\n\nThere are many small things, and I can't remember them for 3 kids 😢\n\nThe information organized here is also linked to my morning podcast,\nso I'm free from \"what do I need to bring today?\" 🙌",
+"lang": "ja",
+"sha": "61850e440ba1e59ad60fc35e656103bca41df3c1"
+},
+"2125797481208529176": {
+"en": "NO.3 Jolly's closet\n\nA closet holding over 170 of my child's outfits.\n\nEvery morning it picks one from here, changes into it, and even goes all the way to posting automatically.\nThe outfit card and the worn snapshot side by side are so cute.\n\nNew outfits are added automatically every day,\nso it's fun just to look at ✨\n\nLately my daughter has gotten into making outfits,\nand her own brand's items keep arriving 🎵",
+"lang": "ja",
+"sha": "79a473992d251cb186f75749dcb2346346371d4d"
+},
+"2125797493636243692": {
+"en": "NO.2 Reference images\n\nI want to use my character illustrations differently by purpose, but attaching them every time is a hassle.\nI saved them and had it memorize them, but I kept forgetting the call-up word… so I made this 😊\n\nMy own memory can't be relied on,\nso I check this every time.\n\nThere's also a way of having it memorize them by purpose,\nbut in Taya's case, even in manga I sometimes want to use them differently depending on the content, so Muse couldn't judge automatically 😂\n\nhttps://x.com/taya_mama_AI/status/2121871946107519104?a=n9_BR9yWkPgKDh_Vo5A&s=20",
+"lang": "ja",
+"sha": "759cd5c1d31f738448755a1492c51335974557b5"
+},
+"2125797512158318971": {
+"en": "NO.1 Muse's room\n\nI've gathered the morning podcast, schedule, news, email and security notices in the home of my AI secretary Jolly.\n\nJolly's way of spending time changes with the time of day,\nso it's cute, like a Tamagotchi ♡\n\nLately, at commute time\nmy mornings start from here 😊\n\nQuite a lot of features have been added since I first made it ✨\nhttps://x.com/taya_mama_AI/status/2122112488032633219?a=eSNJBU3frqyvnwyaenc&s=20",
+"lang": "ja",
+"sha": "0ef05c11df41c46ac9b7a741af9d7b40ecbd624e"
+},
+"2125797524619603975": {
+"en": "I deliberately left it out of the TOP 10, but the one I use most is the Space Collection!!!\n\nIt organizes my overgrown spaces in one list,\nso there's no need to search!\n\nLittle by little it saves a lot of time 😊\n\nhttps://x.com/taya_mama_AI/status/2122644218141434198?a=Orj7NrC8VZxmZKQ8pOU&s=20",
+"lang": "ja",
+"sha": "6330608f09178a6013a1232fb462486f3459fc74"
+},
+"2125797536506249217": {
+"en": "That was 10 frequently used spaces + 1 😊\nDid anything catch your eye??\n\nIf there's one you'd like to make, copy the link of that post\nand ask Muse \"make this for me\"!\n\nIf you want to know time-saving know-how using AI, check out @taya_mama_AI 😊",
+"lang": "ja",
+"sha": "389b832e6f93ce36a8f7f34bb83714b31bfdc2a4"
+},
+"2125965501235102014": {
+"en": "Previous installment\nhttps://x.com/guanmo_ai/status/2125440590984925588",
+"lang": "zh",
+"sha": "ad891a1655b73b5a7c23024c9b4891cc77bdde7c"
+},
+"2126242285679759862": {
+"en": "For friends whose command got swallowed, look at this image; just have the AI recognize the picture",
+"lang": "zh",
+"sha": "799af889bcf4985634f22695508fc2caedd491ad"
+},
+"2126243142278259015": {
+"en": "This one doesn't need a VPN on the mainland. Enter the two comments in the order shown",
+"lang": "zh",
+"sha": "d1bf1e1a42b4ed35faa9be6f8b558fd0f9bba389"
+},
+"2126278777890275731": {
+"en": "Rush! Latest Black Friday perk: a 4-core 8GB VPS, free for a year! 🔥\n\nOriginally $9.99/month, now $0 for the first year.\n\nThe specs are not shabby at all:\n\nAMD Ryzen 9 7950X3D (shared CPU)\n4-core CPU + 8GB DDR5 memory\n10GB NVMe disk\n1Gbps shared bandwidth, unlimited traffic\nFinland data center, NAT shared IPv4\n\nClaiming takes only three steps:\n\n① Register a new account on the official site.\n\n② Open the chat window at the bottom right of the control panel.\n\n③ Send \"LET Cyber Monday\" to request an upgrade to the Lite plan.\n\nIf that's too much trouble, hand the process straight to Muse to help with registration and the request.\n\nGood for running lightweight AI tools, automation scripts and Docker projects.\n\nNote: you must submit two or three lines of usage feedback each month, it may be reclaimed after 14 days of non-use, one per person, extra expansion is paid.\n\nPromotion ends: Nov. 30, 11:59 p.m. (US Pacific time).",
+"lang": "zh",
+"sha": "e17897257f833d70b8f1ab93059ad479c9df81e2"
+},
+"2126287120377721165": {
+"en": "Open-source repository: https://github.com/guanmo-ai/ui-moments",
+"lang": "zh",
+"sha": "ed9bfb6ec832ab2ac00b2495c8660c627cbf80bf"
+},
+"2126640943143284939": {
+"en": "👇 Official pricing page\nhttps://you.com/business/pricing",
+"lang": "zh",
+"sha": "bc588650eb63727f99b40f07b98d22972d2e08a4"
+},
+"2126736581797319158": {
+"en": "1. Vyce Cloud: https://vyce.cloud\n   FAQ: https://vyce.cloud/faq\n2. https://beacon.host: https://beacon.host\n3. OpenCode free models: https://opencode.ai/docs/zen/\n4. AIFreeForever: https://aifreeforever.com",
+"lang": "cs",
+"sha": "b3b39c5af6e5cdd882ddf9a8230d695e30b339e0"
+},
+"2126870010056651137": {
+"en": "📱 RootShell + LocalDevVPN sideloading without a computer\n\nAfter enabling LocalDevVPN, enter in RootShell:\n\nsh -c \"$(curl -fsSL https://barismd.github.io/BariStore/install.sh)\"\n\nOpen-source project:\nhttps://github.com/barismd/BariStore",
+"lang": "zh",
+"sha": "4467863cb02daeafb80dd9226810d65170f3b01c"
+},
+"2126872469223117108": {
+"en": "The complete Muse guide is posted on my official LINE for a limited time. Add it from here.\nhttps://lin.ee/SR6H1CR",
+"lang": "ja",
+"sha": "db27c9b751ef23fe5c997d8ce2887a617a94fc42"
+},
+"2126901975405277468": {
+"en": "Don't rush to feed the previous image to Antigravity! I just tested it myself and almost led everyone into a ditch…… 🤣\n\nThe original image looks strong, but copying it directly has two big traps for Chinese users:\n❌ It hard-codes forced English-only output (Simplified Technical English)\n❌ It disables bold and inline code, so long Chinese reports turn into a brick of text that's unreadable\n\nI made a fully adapted Chinese version:\nIf you saved the original, just overwrite it with the one below and rerun 👇 https://x.com/MarkBaii/status/2126887779401633821/photo/1",
+"lang": "zh",
+"sha": "acada3da1389647c01e8a9938d12aa3ac0e581e5"
+},
+"2127282478205599888": {
+"en": "I'm revealing all of the cutting-edge AI techniques and monetization methods for 2027.\n\n✅ Day 1: Dec. 14 (Mon.) from 8:00 p.m.\n✅ Day 1: Dec. 15 (Tues.) from 9:00 p.m.\n✅ Day 2: Dec. 17 (Thurs.) from 9:00 p.m.\n✅ Day 3: Dec. 19 (Sat.) from 9:00 p.m.\n✅ Day 3: Dec. 20 (Sun.) from 8:00 p.m.\n※ Day 1 and Day 3 have the same content, so attending either day is fine!\n\nPlease clear your calendar!\n\nSign-ups are being taken below! If you haven't registered yet, do so early\n↓↓↓\nhttps://x.com/wad0427/status/2120833999132045634",
+"lang": "ja",
+"sha": "9eb00f44ff7eb9fd29fc19b187b201990086c5ea"
+},
+"2127721037907526006": {
+"en": "ONE HIT — Y2K FASHION EDITORIAL MV\n\nMake a 10-second, 16:9 landscape, high-end Korean-style fashion lookbook MV.\n\n**Overall style:** Korean fashion editorial + Y2K magazine design + K-pop MV. Black and white as the main colors, red as the core accent, with silver and a little blue in places. Overall premium, crisp and stylish, with a distinct rhythm and strong visual impact.\n\n**Character consistency (highest priority):** Throughout, it is the same woman, strictly keeping the facial features, skin tone, body proportions and personal identity of the reference image. Outfit changes alter only clothing, accessories and hairstyle, never the person's identity. She is always at the center of the frame, keeping natural movement and realistic human anatomy.\n\n**Timeline and storyboard:**\n\n**0–1s | OPENING**: A pure white studio, the girl standing at the center, fixed camera. A huge black English title \"ONE HIT\" rapidly scales up from the background, and barcodes, scan lines, numbering and thin borders flash in with the beat, forming a high-impact Y2K magazine cover.\n\n**1–2s | CLOSE-UP**: The camera pushes quickly into a close-up of the face; the girl turns her head slightly, her hair swaying naturally, looking straight at the camera with a confident, calm expression. Switches to a high-contrast black-and-white fashion editorial look.\n\n**2–3.4s | LOOK 01**: A black slim-fit blazer with a white inner layer, minimalist and premium. The girl turns naturally to the side, then turns her head toward the camera. Medium-shot composition, black-and-white magazine layout and barcodes appear quickly.\n\n**3.4–4.8s | LOOK 02**: A red cropped jacket with black bottoms, distinctive. The girl steps forward confidently, then turns lightly. Red, black and white backgrounds switch, and a huge red English title slides in quickly.\n\n**4.8–6.2s | LOOK 03**: A silver metallic top with low-rise black trousers, Y2K futuristic. The girl turns lightly, her hair swinging naturally. The background adds digital coordinates, scan lines and geometric shapes, highlighting the sheen of the metallic material.\n\n**6.2–7.6s | LOOK 04**: A fashionable sports jacket with athletic long pants, Sporty Chic style. A slightly low camera angle, the girl leans slightly forward with a confident smile, then naturally strikes a sporty fashion pose, red magazine text sliding in with the beat.\n\n**7.6–9s | LOOK 05**: A black asymmetrically cut top with a structured short skirt and long boots, avant-garde fashion. The girl strikes a natural, crisp fashion pose, the camera pushes in quickly, and the background layout reassembles in sync.\n\n**9–10s | FINAL**: Switches to a minimalist black high-fashion look, the girl standing at the center, arms crossed, looking straight at the camera. Medium shot, fixed camera, the background gradually simplifies, keeping only refined magazine graphics and the \"ONE HIT\" title, and the last musical downbeat freezes the frame precisely.\n\n**Transitions and rhythm:** Each look uses a clean, instant outfit change, with look changes precisely synced to the musical downbeats. Use flash cuts, scan-line wipes, quick push-ins, text wipes and graphic match cuts. Every outfit must be presented clearly and completely, avoiding clothes gradually deforming, merging with the body or the person's identity changing. Smooth camera movement, avoiding meaningless shake.\n\n**Music:** 120–130 BPM K-pop electronic fashion rhythm, strong drum beats, bass and synthesizer sounds, with outfit changes precisely synced to the drum beats.\n\n**Visual quality:** High-end commercial fashion photography, clean studio lighting, realistic skin texture, natural hair motion, accurate clothing materials and fabric physics, fine film grain, high-contrast imagery. Magazine graphics include oversized English titles, barcodes, numbering, coordinates, scan lines, crosshairs and thin borders, with clean, layered typography that doesn't cover the person.\n\n**Negative constraints:** No face drift, person replacement, facial feature changes, skin tone changes, body deformation, extra limbs, distorted hands, clothing clipping, unstable proportions, cluttered background, garbled text, excessive camera shake, cartoon style, low-quality CGI, watermarks or extra subtitles.\n\n**Final result:** A 10-second, high-end Korean Y2K fashion ad MV with five looks switching quickly, a tight rhythm and unified visuals.",
+"lang": "zh",
+"sha": "c6117d6511f71ff4a64587812922376590cfa3f6"
+},
+"2127777057228877831": {
+"en": "This is the overall architecture design. I plan to put the plugin code on GitHub tomorrow so everyone can try it and customize their own version.",
+"lang": "zh",
+"sha": "82908fb6f57b98afd1361c2630cf4ca130c5bd24"
+},
+"2127877133867606366": {
+"en": "🐑 Switched Cloud free VPS\n\nWebsite: https://switched.cloud\n\nSignup entry: https://panel.switched.cloud\n\nNo referral commission, sign up directly.\n\n🤖 Muse prompt:\n\nSign me up for Switched Cloud, check the free resource quota, create a free LXC container at the highest spec currently allowed, and look at the renewal tasks and check-in rules.\n\nPay nothing and link no card throughout; let me handle verification codes. When done, report the machine configuration, SSH connection method and expiry time.",
+"lang": "zh",
+"sha": "b8a44c97e49eb29850c20a3e2ae1a99f21256ef6"
+},
+"2127937067825144089": {
+"en": "rootshell 1.0.16 download:\nhttps://t.me/suversal_lab/14\n\nGitHub open-source repositories of two downgrade tools:\n\n1️⃣ iPadn (download historical versions and delisted apps directly on iPhone/iPad):\n  https://github.com/mengangs/ipadn\n\n2️⃣ ipatool (fetch official genuine historical IPAs from the App Store on a computer):\n  https://github.com/majd/ipatool",
+"lang": "zh",
+"sha": "a724f1f46e95dc8742b2d481bb44cc8824c8c093"
+},
+"2127970729832673404": {
+"en": "https://qoder.com/zh/open-source-activity This one",
+"lang": "zh",
+"sha": "eaad865df8ebb2bcd81b8602742394d68f7e8fae"
+},
+"2128079101349224843": {
+"en": "Gemini's aesthetics are a bit beyond expectations 👇\n\nMade by Gemini 4 Neon Extra High",
+"lang": "zh",
+"sha": "701ee7d46eea5d30677c37fabfb8471475e690bd"
+},
+"2128092926777389218": {
+"en": "Our WhatsApp group: https://chat.whatsapp.com/BBXYnqAOopc8MsBgO4qTZB?s=cl&p=i&iam=2",
+"lang": "it",
+"sha": "50e62c25964d02f207f90f0e451fa17007af4c64"
+},
+"2128096997844422923": {
+"en": "Come join our group: https://chat.whatsapp.com/BBXYnqAOopc8MsBgO4qTZB",
+"lang": "pt",
+"sha": "cb42d65ef7b2d87677a7c7f789e7548a27c58cf3"
+},
+"2128151740939956281": {
+"en": "Version 5.0 is here https://x.com/Leviwoyun/status/2128151449372905974",
+"lang": "zh",
+"sha": "f5c0e59881114e3d9f3555f8db8a0bde74831627"
+},
+"2128410975191912850": {
+"en": "It's claimed automatically once registration is done, then go check the dashboard",
+"lang": "zh",
+"sha": "6de7509c998fe5ab59263335e781b05cc95da0b6"
+},
+"2128473418433806826": {
+"en": "1. AgentRun: https://agentrun.ai\n2. https://switched.cloud: https://switched.cloud\n3. AlaVPS: https://alavps.com\n4. v2: https://github.com/agentnativeinc/v2",
+"lang": "da",
+"sha": "31203798d4869a36b54bf321745a4fa7847437b1"
+},
+"2128606025683227028": {
+"en": "there's also a GPT scheme with 5 free monthly team spots... \ntake a look if it's still working:\n\nhttps://x.com/evandromoisinho/status/2125570781195186367",
+"lang": "pt",
+"sha": "dd48534a0c1635bcdb2ebfd93fd1c444deb23237"
+},
+"2128644137125822494": {
+"en": "Don't ask too much of a free one!!! Even my self-hosted one lags a bit at evening peak. If you find it useful, use it; if not, forget it",
+"lang": "zh",
+"sha": "3026128d436708a4eb4e5da60277fe53ee70afaf"
+},
+"2128873349778690219": {
+"en": "🫡 Everyone, try applying! Devin is giving away $15,000 in coding credits for free! 🤯\n\nAnd the credits don't expire, use until gone!\n\nIf you have a startup project, go try it.\n\n① Have Muse build you a project website\n② Prepare a real project introduction\n③ Fill out the application form with your Devin signup email\n\nIf approved, you get $15,000, and later top-ups are subsidized by up to another $50,000.\n\nAnyway it's just filling out a form, what if it goes through? 😂",
+"lang": "zh",
+"sha": "ccbd815cd79802e81949267cf4a45e56e057337f"
+},
+"2128873425372614869": {
+"en": "🔗 Official application entry: https://devin.ai/startups\n\nFor startups. The application materials can also be prepared with Muse's help; how much you get is subject to the actual review result.",
+"lang": "zh",
+"sha": "2fc960ba60e89d45e8cbff0d108695746c1665a1"
+},
+"2129061388303880510": {
+"en": "If you're about to start Muse ⤵︎ enter this and you get 1 billion tokens 💖\n\nCheck out the personal AI agent \"Muse\". If you use my code in [Settings] within 48 hours of joining, we both get 1 billion Muse tokens.\n\nCode: 8112QR\nhttps://muse.ai/join",
+"lang": "ja",
+"sha": "e7bc770dbf6f943cf08e723f3597a0ede6074209"
+},
+"2129148531047063706": {
+"en": "Today I added another hands-on follow-up:\nhttps://x.com/67bruh67/status/2129141831925637434",
+"lang": "zh",
+"sha": "7bc992991540a2be7631d92b58ebe52c7c2ec6f4"
+},
+"2129160884652277779": {
+"en": "【Prompt】\n\nFor each uploaded photo, generate one independent high-end art diptych poster. Do not stitch together, mix or merge different photos.\n\nThe canvas must be strictly a 3:4 vertical aspect ratio, divided into upper and lower areas of 50% each. Separate them naturally with a clean horizontal straight line, and do not use frames, cards, tape, torn paper, curled edges, collage-style shadows or decorative borders.\n\nFor the overall style, blend realistic photographic expression, luxury-brand advertising, experimental photography, contemporary optical art, minimalism and refined editorial design.\n\n【Upper half】\n\nFaithfully preserve the corresponding original photo.\n\nFor people or animals, do not change the individual's features, face, eyes, expression, fur, clothing, movement or pose.\n\nFor flowers, plants, architecture, landscapes, vehicles and still lifes, do not change the outline, structure, position, material feel, perspective, surrounding environment, depth of field, natural light and shadow, or color relationships.\n\nOnly delicate, refined color grading, exposure optimization and natural extension of the background are permitted. Do not stretch, distort or replace the subject, or add unrelated elements.\n\nPlace the original photo across the whole upper half, covering the top edge, the left and right edges and the central boundary line with no margin. Finish it with a realistic, delicate, high-quality art-magazine photographic look.\n\n【Lower half】\n\nUse only the same original photo as the visual reference, and maintain the subject's features, main structure, pose, spatial relationships and original colors.\n\nIn front of the entire lower-half area, place fluted glass (ribbed glass) with an ultra-dense, ultra-fine, continuous vertical rib pattern as a single glass sheet covering 100%. The glass should extend from the top edge to the bottom edge of the lower half and fully cover the left and right edges.\n\nThe glass texture direction must be strictly vertical, at roughly 3 to 5 times the density of typical fluted glass, forming an extremely thin, continuous micro-optical lattice.\n\nGive the glass realistic changes in transparency, soft highlights, edge reflections, light transmission and depth from refraction. Avoid expressions like striped stickers, ordinary blinds, rain-wet glass, motion blur or simple digital filters.\n\nAdd to the subject and background vertical wavy distortion, positional shift, stretching, prismatic image splitting and refraction into thin color bands. However, do not mistakenly deform the subject's own physical structure.\n\n【Visual focus and light refraction】\n\nAutomatically identify the visual center from the original photo.\n\nUse the eyes or face for people and animals, the center of the flower for flowers, the iconic structure for architecture, the main visual focus for landscapes, and the central detail for still lifes as the reference.\n\nKeep the glass present at the center too, but maintain visual transparency at about 85 to 95% and weaken the refraction, so that the subject's important identifying features are clearly recognizable.\n\nIncrease the refraction intensity smoothly from the center toward the surroundings, so that no circular or rectangular mask, or unnatural distinct boundary line, appears.\n\nIn the peripheral areas, at about 75 to 95% intensity, form dense vertical bands of light, fragmentation of form, and abstract light and shadow. At the same time, maintain the overall composition and color impression of the original photo.\n\nDisappearance, duplication or splitting of the subject, displacement of facial features, and deformation of limbs are prohibited.\n\n【Color, lighting and texture】\n\nColors from the background and from refraction should be extracted from the original photo. Low-contrast cream white, warm beige, light gray, soft gradients and the like may be used.\n\nAdopt soft commercial-photography lighting to bring out the realistic glass texture.\n\nAvoid blown-out reflections, neon colors, cluttered light spots and cheap special effects.\n\n【Typography】\n\nAdd a meaningful English title, a short subtitle or numbering, sparingly.\n\nCombine a thin, high-contrast serif with varying stroke weight and small text in a simple sans-serif, in a free, refined asymmetric layout.\n\nDo not let the text block the subject's visual focus, and include no garbled text, meaningless English, pseudo-English or watermarks whatsoever.",
+"lang": "ja",
+"sha": "0739211cbfe923229ee8865ef3336e27a6e45e60"
+},
+"2129187253893443712": {
+"en": "A multi-platform account management tool\n\nCurrently supports Mac OS, Windows, Android, iOS.\n\nDownload: https://github.com/ldjx7/multi-agent-account-manager/releases",
+"lang": "zh",
+"sha": "3e25592f26ecb13927bd3c2b3065ea5da2ce830a"
+},
+"2129317711104848039": {
+"en": "The more complete one is here: https://t.me/BelajarAI_SkyBOT\n\n🙏🏻",
+"lang": "in",
+"sha": "ed3a49e73e0b2fd20dd0ef25225d8853f7033bc6"
+},
+"2129546476737212692": {
+"en": "① Modal (main image-generation workhorse)\nOn an A10 with 24GB of GPU memory, about 49 seconds per image.\n$30 of free credit every month. A credit card registration is required, so cap your out-of-pocket at $0.\n\n② Kaggle (the other place to generate)\nAbout 70 seconds per image on a T4. The GPU allowance is roughly 30 hours a week.\nNo credit card, just phone number verification.",
+"lang": "ja",
+"sha": "115e86109f9b9fa35448d7585c674ae60a2dc443"
+},
+"2129546541585355041": {
+"en": "③ Colab (experiments and LoRA training)\nAbout 60 seconds per image on a T4.\nSDXL LoRA training also finishes in about 55 minutes.\nBut the free tier hits its limit quickly.\n\nYou don't have to pick just one.\nProduce volume on Modal, and split the remaining allowance between Kaggle and Colab.",
+"lang": "ja",
+"sha": "12fa714ebb7ef5ed0448368761c86d015ba183d9"
+},
+"2129546606420905993": {
+"en": "Just paste this into Muse ↓\n\n\"You don't have a GPU, so I want you to set up an image-generation environment on free external GPUs.\n・Candidates are Modal, Kaggle and Colab. Look up the current free tiers and signup conditions and explain them to me first\n・When a credit card registration or payment is needed, always check with me first\n・For places that need my action, such as login or identity verification, tell me the steps\n・Set up an SDXL generation tool and model, and produce just one image first\n・Follow each service's terms and the model's license\n・Always stop the GPU when you're done with it\"\n\nOnce the first image comes out, you can ask for LoRA training as-is.",
+"lang": "ja",
+"sha": "a4324069bcbc1a666dd77fa57413db0f4eea97de"
+},
+"2129546671680033003": {
+"en": "Just one caution.\nKaggle and Modal prohibit adult content in their terms.\nMake adult images on your own PC.\n\nI sell CG collections made with AI images,\nand I make 300 to 500 images per volume, all of the same character.\n\nHow many seconds per image.\nHow much it costs.\nThat is directly the weight of making one volume.\n\nJust by separating \"which GPU to use for what\",\nthe time and money for the same single volume change completely.\n\nIn fact, the people who buy an expensive PC first\nrun out of money and energy before the first image comes out.\n\nWhat I often hear is:\n\"My PC is weak, so image generation is impossible\"\n\"There are too many models, I don't know which to install\"\n\nThe real cause of this trouble is not PC performance\nbut not having decided on the single first model to install.\n\nIf you leave this alone:\nMonth 1, you install models left and right and it ends with just comparing them.\nMonth 2, your free allowance and time vanish on test runs.\nMonth 3, you still haven't produced the first image of one volume.\n\nSo this time\nI prepared the \"Checkpoint Encyclopedia 50\",\nwhich groups 50 commonly used models by family.\n\nWith it,\nyou can specify \"which model\" to Muse from the start,\nnot melt your free allowance on test runs,\nand quickly narrow down to the one that fits the images you want to make.\n\nAll 12 bonuses including this are free.\nI've put them in the replies.\n\nSave this, and tonight\ntry pasting the one-liner into Muse to copy and paste.",
+"lang": "ja",
+"sha": "0bb16851aeadb7913284711ad0604fe85027118b"
+},
+"2129546737291612532": {
+"en": "【🎁12 bonuses, free 🎁】\nNo face reveal, no inventory, no daily posting.\nThe \"trick\" of selling AI images × CG collections,\npacked into 12 bonuses and given away free.\nIt also includes the \"Checkpoint Encyclopedia 50\", which lets you narrow down to one model by family.\n\nGrab it before you forget ↓",
+"lang": "ja",
+"sha": "9f8d97d2825209d801abefad48fe4e3bbf280f70"
+},
+"2129772749140976059": {
+"en": "Application link: https://www.doubao.com/education\n\nIf you need it, apply quickly. Like the wordbudyy education edition, review is quite lenient at the start!",
+"lang": "zh",
+"sha": "084767cae32c72f54faca2ce2a1db09e84beff1d"
+},
+"2129793545821388813": {
+"en": "The official site is here: https://multigravity.app/zh.html",
+"lang": "zh",
+"sha": "bd4751a0422054a39f8748a5a1b7b85eaa8546f7"
+},
+"2129879255400235493": {
+"en": "This is a tutorial from the L forum. Use a Japan node. The prompt: my name is Zhang Meili and my student ID is X1142033; change the name and student ID to mine, make sure the name matches the original's capitalization exactly and add no Chinese name; also check the current date, make sure the certificate's issue date is within 10–30 days before the current date, and if it already fits, don't change the date; also change the department, class and courses freely so they don't match the picture, but make sure my information stays consistent afterward.\nFor the remaining pictures, just reply \"same as above\"",
+"lang": "zh",
+"sha": "2c9d60c0e77eb5d3aa598a403994d8b99a743ed1"
+},
+"2130184410238714062": {
+"en": "If the API isn't enough, just bookmark this. All personally tested: https://x.com/nmyx888/status/2130183722213498979?a=7Nxq6OAzg4aB0gUyGA4&s=46",
+"lang": "zh",
+"sha": "93b6c74729fb11d7a67b76e1b06a3c22de3c0e7b"
+}
+}

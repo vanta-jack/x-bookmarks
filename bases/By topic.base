@@ -1,0 +1,289 @@
+filters:
+  and:
+    - file.inFolder("bookmarks")
+formulas:
+  primary_topic: topics[0]
+properties:
+  file.name:
+    displayName: "Post"
+  author_handle:
+    displayName: "Author"
+  topics:
+    displayName: "Topics"
+  date_posted:
+    displayName: "Posted"
+  date_saved:
+    displayName: "Saved"
+  type:
+    displayName: "Type"
+  time_sensitive:
+    displayName: "Time-sensitive"
+  deadline:
+    displayName: "Deadline"
+  offer_status:
+    displayName: "Offer status"
+  quoted_author_handle:
+    displayName: "Quotes"
+  url:
+    displayName: "Link"
+views:
+  - type: table
+    name: "Grouped by primary topic"
+    groupBy:
+      property: formula.primary_topic
+      direction: ASC
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "AI image & video generation"
+    filters:
+      and:
+        - "topics.contains(\"AI image & video generation\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Account access, resale & anti-ban workarounds"
+    filters:
+      and:
+        - "topics.contains(\"Account access, resale & anti-ban workarounds\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Agent platforms: Grok Bot, Hermes, Gemini agents"
+    filters:
+      and:
+        - "topics.contains(\"Agent platforms: Grok Bot, Hermes, Gemini agents\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Apps, devices & utilities"
+    filters:
+      and:
+        - "topics.contains(\"Apps, devices & utilities\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Coding agents, skills & dev tools"
+    filters:
+      and:
+        - "topics.contains(\"Coding agents, skills & dev tools\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Earning & side income"
+    filters:
+      and:
+        - "topics.contains(\"Earning & side income\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Free AI credits & promos"
+    filters:
+      and:
+        - "topics.contains(\"Free AI credits & promos\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Model releases & AI news"
+    filters:
+      and:
+        - "topics.contains(\"Model releases & AI news\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Muse skills & workflows"
+    filters:
+      and:
+        - "topics.contains(\"Muse skills & workflows\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Other / misc"
+    filters:
+      and:
+        - "topics.contains(\"Other / misc\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "Prompts, guides & AI usage tips"
+    filters:
+      and:
+        - "topics.contains(\"Prompts, guides & AI usage tips\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC
+  - type: table
+    name: "UI, design & motion"
+    filters:
+      and:
+        - "topics.contains(\"UI, design & motion\")"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_posted
+        direction: DESC

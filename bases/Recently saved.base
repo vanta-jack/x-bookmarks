@@ -1,0 +1,49 @@
+filters:
+  and:
+    - file.inFolder("bookmarks")
+properties:
+  file.name:
+    displayName: "Post"
+  author_handle:
+    displayName: "Author"
+  topics:
+    displayName: "Topics"
+  date_posted:
+    displayName: "Posted"
+  date_saved:
+    displayName: "Saved"
+  type:
+    displayName: "Type"
+  time_sensitive:
+    displayName: "Time-sensitive"
+  deadline:
+    displayName: "Deadline"
+  offer_status:
+    displayName: "Offer status"
+  quoted_author_handle:
+    displayName: "Quotes"
+  url:
+    displayName: "Link"
+views:
+  - type: table
+    name: "Recently saved"
+    filters:
+      and:
+        - "date_saved"
+    order:
+      - file.name
+      - author_handle
+      - topics
+      - date_posted
+      - date_saved
+      - type
+      - time_sensitive
+      - deadline
+      - offer_status
+      - quoted_author_handle
+      - url
+    sort:
+      - property: date_saved
+        direction: DESC
+      - property: date_posted
+        direction: DESC

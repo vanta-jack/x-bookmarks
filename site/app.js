@@ -4,7 +4,7 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PAGE = 50;
 let DATA, RECS, BY_ID = new Map(), MINI, shown = PAGE, lastResults = [], lastTerms = [];
-const state = { q:'', topics:[], type:'', offer:'', quote:false, from:'', to:'', sort:'rel', id:'' };
+const state = { q:'', topics:[], type:'', lang:'', tr:false, offer:'', quote:false, from:'', to:'', sort:'rel', id:'' };
 
 // ---------- hash state ----------
 function readHash() {
@@ -12,6 +12,8 @@ function readHash() {
   state.q = p.get('q') || '';
   state.topics = p.get('topics') ? p.get('topics').split('|') : [];
   state.type = p.get('type') || '';
+  state.lang = p.get('lang') || '';
+  state.tr = p.get('tr') === '1';
   state.offer = p.get('offer') || '';
   state.quote = p.get('quote') === '1';
   state.from = p.get('from') || '';
@@ -24,6 +26,8 @@ function writeHash() {
   if (state.q) p.set('q', state.q);
   if (state.topics.length) p.set('topics', state.topics.join('|'));
   if (state.type) p.set('type', state.type);
+  if (state.lang) p.set('lang', state.lang);
+  if (state.tr) p.set('tr', '1');
   if (state.offer) p.set('offer', state.offer);
   if (state.quote) p.set('quote', '1');
   if (state.from) p.set('from', state.from);
@@ -34,7 +38,7 @@ function writeHash() {
   history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
 }
 function syncControls() {
-  $('#q').value = state.q; $('#f-type').value = state.type; $('#f-offer').value = state.offer;
+  $('#q').value = state.q; $('#f-type').value = state.type; $('#f-lang').value = state.lang; $('#f-tr').checked = state.tr; $('#f-offer').value = state.offer;
   $('#f-quote').checked = state.quote; $('#f-from').value = state.from; $('#f-to').value = state.to; $('#f-sort').value = state.sort;
   document.querySelectorAll('#f-topics input').forEach(i => i.checked = state.topics.includes(i.value));
 }
@@ -58,12 +62,17 @@ function snippet(r, re) {
   const out = (start > 0 ? '… ' : '') + s + (start + 260 < t.length ? ' …' : '');
   return highlight(out, re);
 }
-const fmt = d => d || '—';
+const AP = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'];
+const fmt = d => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ''); return m ? `${AP[+m[2] - 1]} ${+m[3]}, ${m[1]}` : (d || '—'); };
+const LANG_NAME = { en: 'English', zh: 'Chinese', ja: 'Japanese', ko: 'Korean', es: 'Spanish', pt: 'Portuguese', fr: 'French', id: 'Indonesian', vi: 'Vietnamese', fa: 'Persian', tr: 'Turkish', ar: 'Arabic', und: 'Undetermined' };
+const langName = c => LANG_NAME[(c || 'und').split('-')[0]] || c;
 
 // ---------- search + filters ----------
 function passes(r) {
   if (state.topics.length && !r.topics.some(t => state.topics.includes(t))) return false;
   if (state.type && r.type !== state.type) return false;
+  if (state.lang && r.language !== state.lang) return false;
+  if (state.tr && !r.english_translated) return false;
   if (state.offer === 'ts' && !r.time_sensitive) return false;
   if (state.offer === 'live' && !(r.time_sensitive && r.offer_status === 'live')) return false;
   if (state.offer === 'expired' && !(r.time_sensitive && r.offer_status === 'expired')) return false;
@@ -90,10 +99,11 @@ function run() {
   renderList();
 }
 function badges(r) {
-  let h = '';
+  let h = `<span class="badge lang" title="${esc(langName(r.language))}">${esc(r.language)}</span>`;
+  if (r.english_translated) h += '<span class="badge tr" title="English translation shown first, original below">translated</span>';
   if (r.time_sensitive) {
     h += r.offer_status === 'expired' ? '<span class="badge expired">expired</span>' : r.offer_status === 'live' ? '<span class="badge live">live offer</span>' : '<span class="badge ts">time-sensitive</span>';
-    h += r.deadline ? `<span class="badge ts">deadline ${esc(r.deadline)}</span>` : '<span class="badge type">no deadline stated</span>';
+    h += r.deadline ? `<span class="badge ts">deadline ${esc(fmt(r.deadline))}</span>` : '<span class="badge type">no deadline stated</span>';
   }
   return h;
 }
@@ -118,7 +128,7 @@ function renderList() {
 function linkify(v) { return /^https?:\/\//.test(v) ? `<a href="${esc(v)}" target="_blank" rel="noopener noreferrer">${esc(v)}</a>` : esc(v); }
 function renderDetail(r) {
   const keys = [...r.yaml.matchAll(/^([A-Za-z_]+):/gm)].map(m => m[1]);
-  const val = k => { const v = r[k]; if (Array.isArray(v)) return v.length ? '<ul>' + v.map(x => `<li>${linkify(x)}</li>`).join('') + '</ul>' : '<span style="color:var(--muted)">[ ] (none)</span>'; if (typeof v === 'boolean') return String(v); return linkify(v); };
+  const val = k => { const v = r[k]; if (Array.isArray(v)) return v.length ? '<ul>' + v.map(x => `<li>${linkify(x)}</li>`).join('') + '</ul>' : '<span style="color:var(--muted)">[ ] (none)</span>'; if (typeof v === 'boolean') return String(v); if (/^date_|^deadline$/.test(k)) return `${esc(fmt(v))} <span style="color:var(--muted)">(${esc(v)})</span>`; return linkify(v); };
   const dirty = marked.parse(r.body, { mangle: false, headerIds: false, breaks: true });
   const html = DOMPurify.sanitize(dirty, { ADD_ATTR: ['target'] });
   $('#detail').innerHTML = `
@@ -146,17 +156,23 @@ function buildTopics() {
   $('#f-topics').innerHTML = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([t, n]) =>
     `<label class="topic"><input type="checkbox" value="${esc(t)}"> <span>${esc(t)}</span><span class="n">${n}</span></label>`).join('');
 }
+function buildLangs() {
+  const c = {}; RECS.forEach(r => c[r.language] = (c[r.language] || 0) + 1);
+  $('#f-lang').innerHTML = '<option value="">All languages</option>' + Object.entries(c).sort((a, b) => b[1] - a[1]).map(([l, n]) => `<option value="${esc(l)}">${esc(l)} · ${esc(langName(l))} (${n})</option>`).join('');
+}
 function changed() { shown = PAGE; writeHash(); run(); }
 function bind() {
   let timer; $('#q').addEventListener('input', e => { state.q = e.target.value; clearTimeout(timer); timer = setTimeout(changed, 120); });
   $('#f-type').onchange = e => { state.type = e.target.value; changed(); };
+  $('#f-lang').onchange = e => { state.lang = e.target.value; changed(); };
+  $('#f-tr').onchange = e => { state.tr = e.target.checked; changed(); };
   $('#f-offer').onchange = e => { state.offer = e.target.value; changed(); };
   $('#f-quote').onchange = e => { state.quote = e.target.checked; changed(); };
   $('#f-from').onchange = e => { state.from = e.target.value; changed(); };
   $('#f-to').onchange = e => { state.to = e.target.value; changed(); };
   $('#f-sort').onchange = e => { state.sort = e.target.value; changed(); };
   $('#f-topics').addEventListener('change', () => { state.topics = [...document.querySelectorAll('#f-topics input:checked')].map(i => i.value); changed(); });
-  $('#reset').onclick = () => { Object.assign(state, { q:'', topics:[], type:'', offer:'', quote:false, from:'', to:'', sort:'rel', id:'' }); syncControls(); changed(); showView(); };
+  $('#reset').onclick = () => { Object.assign(state, { q:'', topics:[], type:'', lang:'', tr:false, offer:'', quote:false, from:'', to:'', sort:'rel', id:'' }); syncControls(); changed(); showView(); };
   $('#more').onclick = () => { shown += PAGE; renderList(); };
   const open = el => { const c = el.closest('.card'); if (c) { state.id = c.dataset.id; writeHash(); showView(); } };
   $('#results').addEventListener('click', e => { if (!e.target.closest('a')) open(e.target); });
@@ -170,16 +186,16 @@ async function init() {
   RECS = DATA.records;
   RECS.forEach(r => { BY_ID.set(r.id, r); r._plain = plain(r.body); });
   MINI = new MiniSearch({
-    fields: ['handle', 'topics', 'links', 'quoted', 'text'], storeFields: [],
+    fields: ['handle', 'topics', 'links', 'quoted', 'lang', 'text'], storeFields: [],
     extractField: (d, f) => d[f],
   });
   MINI.addAll(RECS.map(r => ({ id: r.id, handle: r.author_handle, topics: r.topics.join(' '), links: r.links.join(' '),
-    quoted: [r.quoted_author_handle, r.quoted_url].filter(Boolean).join(' '), text: r._plain })));
+    quoted: [r.quoted_author_handle, r.quoted_url].filter(Boolean).join(' '), lang: [r.language, langName(r.language), r.english_translated ? 'translated' : ''].join(' '), text: r._plain })));
   $('#s-total').textContent = DATA.count.toLocaleString(); $('#s-live').textContent = DATA.live_offers.toLocaleString();
-  buildTopics(); bind(); readHash(); syncControls(); run(); showView();
+  buildTopics(); buildLangs(); bind(); readHash(); syncControls(); run(); showView();
   if (matchMedia('(max-width:860px)').matches) { $('#fwrap').open = false; document.querySelector('details.fgroup').open = false; }
   const sha = DATA.commit || 'unknown', short = sha.slice(0, 7);
-  $('#foot').innerHTML = `Generated from commit ${sha !== 'unknown' ? `<a href="${esc(DATA.repo)}/commit/${esc(sha)}"><code>${esc(short)}</code></a>` : '<code>unknown</code>'} · built ${esc(DATA.generated_at.replace('T', ' ').replace(/\+00:00$/, ' UTC'))} · ${DATA.count.toLocaleString()} records parsed from YAML frontmatter · <a href="${esc(DATA.repo)}">repo</a>`;
+  $('#foot').innerHTML = `Generated from commit ${sha !== 'unknown' ? `<a href="${esc(DATA.repo)}/commit/${esc(sha)}"><code>${esc(short)}</code></a>` : '<code>unknown</code>'} · built ${esc(fmt(DATA.generated_at))} ${esc(DATA.generated_at.slice(11, 16))} UTC · ${DATA.count.toLocaleString()} records parsed from YAML frontmatter · <a href="${esc(DATA.repo)}">repo</a>`;
 }
 init().catch(e => { document.body.insertAdjacentHTML('afterbegin', `<pre style="color:#ff7a7a;padding:20px">Failed to load data: ${esc(e)}</pre>`); });
 })();

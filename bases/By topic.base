@@ -16,6 +16,10 @@ properties:
     displayName: "Saved"
   type:
     displayName: "Type"
+  language:
+    displayName: "Language"
+  english_translated:
+    displayName: "English translated"
   time_sensitive:
     displayName: "Time-sensitive"
   deadline:
@@ -39,6 +43,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -59,6 +65,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -79,6 +87,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -99,6 +109,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -119,6 +131,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -139,6 +153,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -159,6 +175,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -179,6 +197,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -199,6 +219,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -219,6 +241,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -239,6 +263,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -259,6 +285,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status
@@ -279,6 +307,8 @@ views:
       - date_posted
       - date_saved
       - type
+      - language
+      - english_translated
       - time_sensitive
       - deadline
       - offer_status

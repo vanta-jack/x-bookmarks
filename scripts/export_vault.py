@@ -12,9 +12,18 @@ Usage: python3 scripts/export_vault.py [--today YYYY-MM-DD] [--data data/bookmar
 - date_posted is the UTC calendar date of created_at. date_saved is first_seen's date, only for bookmarks first
   captured after the initial pull (2026-11-29T21:35+08:00); X does not expose the real save time.
 - Files in bookmarks/ that no longer correspond to a record are removed.
+- Body: the post as Markdown from mdfromx.com (data/mdfromx/<id>.md, fetched by scripts/fetch_mdfromx.py), cleaned of mdfromx
+  chrome. If mdfromx returned nothing, the body falls back to the X-API text with a note.
+- language (BCP 47, data/languages.json) and english_translated (true when the file carries a complete English translation,
+  data/translations.json built by scripts/build_translations.py). When translated, the body shows the English translation
+  first, then the original, separated by a rule.
+- Display dates in the body use "Dec. 8, 2026" (AP-style month: Jan. Feb. March April May June July Aug. Sept. Oct. Nov. Dec.);
+  frontmatter dates stay ISO.
 """
-import argparse, glob, html, json, os, re, sys
+import argparse, glob, hashlib, html, json, os, re, sys
 from datetime import date, datetime, timezone, timedelta
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mdx
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INITIAL_PULL_END = '2026-11-29T21:35:00+08:00'
@@ -33,6 +42,21 @@ CLUSTERS = {'credits': 'Free AI credits & promos', 'muse': 'Muse skills & workfl
             'media': 'AI image & video generation', 'apps': 'Apps, devices & utilities', 'earn': 'Earning & side income',
             'guides': 'Prompts, guides & AI usage tips', 'accounts': 'Account access, resale & anti-ban workarounds', 'other': 'Other / misc'}
 
+LANGS = json.load(open(os.path.join(ROOT, 'data/languages.json'))) if os.path.exists(os.path.join(ROOT, 'data/languages.json')) else {}
+TRANS = json.load(open(os.path.join(ROOT, 'data/translations.json'))) if os.path.exists(os.path.join(ROOT, 'data/translations.json')) else {}
+FAILS = {}
+_fl = os.path.join(mdx.CACHE, 'failures.log')
+if os.path.exists(_fl):
+    for _l in open(_fl, encoding='utf-8'):
+        _p = _l.rstrip('\n').split('\t')
+        if len(_p) >= 3: FAILS[_p[1]] = _p[2]
+LANG_NAMES = {'en': 'English', 'ja': 'Japanese', 'zh': 'Chinese', 'ko': 'Korean', 'es': 'Spanish', 'pt': 'Portuguese', 'fr': 'French',
+              'de': 'German', 'id': 'Indonesian', 'vi': 'Vietnamese', 'th': 'Thai', 'ru': 'Russian', 'ar': 'Arabic', 'hi': 'Hindi',
+              'fa': 'Persian', 'tr': 'Turkish', 'ro': 'Romanian', 'tl': 'Filipino'}
+AP_MONTHS = ['Jan.', 'Feb.', 'March', 'April', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+def fmt_date(iso_s):
+    y, m, d = (int(x) for x in iso_s[:10].split('-'))
+    return f'{AP_MONTHS[m - 1]} {d}, {y}'
 def q(s): return json.dumps(s, ensure_ascii=False)
 def clean(t):
     t = html.unescape(t or '')
@@ -70,6 +94,11 @@ def topics_for(b):
 
 def bq(t): return '\n'.join('> ' + l if l else '>' for l in t.split('\n'))
 
+def sha1(t): return hashlib.sha1(t.encode()).hexdigest()
+
+import build_translations as _bt
+def fallback_body(b): return _bt.xapi_body(b)
+
 def render(b):
     h = b['author_handle']; ts = bool(b.get('time_sensitive'))
     typ = 'article' if (b.get('article_title') or b.get('article_body')) else ('long-post' if b.get('is_long_post') else 'post')
@@ -83,6 +112,21 @@ def render(b):
         fm.append(f'date_saved: {iso(b["first_seen"])}')
     fm += ['links:' if links else 'links: []'] + [f'  - {q(u)}' for u in links]
     fm.append(f'type: {typ}')
+    notes = []
+    raw = mdx.load_raw(b['id'])
+    content = mdx.clean_mdfromx(raw) if raw else ''
+    if not content:
+        why = FAILS.get(b['id'], 'no cached response')
+        why = re.sub(r'\s+', ' ', why); m = re.search(r'"detail":\s*"([^"]+)"', why)
+        why = (re.match(r'HTTP \d+', why).group(0) + (f': {m.group(1)}' if m else '')) if re.match(r'HTTP \d+', why) else why[:80]
+        notes.append(f'> Note: mdfromx.com returned no content for this post ({why}). The text below is the X API capture.')
+        content = fallback_body(b)
+    tr = TRANS.get(b['id'])
+    if tr and tr.get('src_sha') != sha1(content): tr = None  # stale cache for this content
+    translated = bool(tr and tr.get('complete'))
+    li = LANGS.get(b['id'], {}); lang = li.get('language') or 'und'
+    fm.append(f'language: {lang}')
+    fm.append(f'english_translated: {"true" if translated else "false"}')
     qd = b.get('quoted')
     if qd:
         fm.append(f'quoted_url: {q(qd["url"])}')
@@ -93,19 +137,16 @@ def render(b):
         if dl: fm.append(f'deadline: {dl.isoformat()}')
         fm.append(f'offer_status: {"expired" if dl and dl < today else "live"}')
     fm.append('---')
-    body = [f'# @{h} — {iso(b["created_at"])}', '', f'[Post on X]({b["url"]})', '', clean(b.get('text')) or '(no text)']
-    if qd:
-        body += ['', '## Quoted post', '']
-        if qd.get('fetched'):
-            body += [f'[Quoted post on X]({qd["url"]}) — @{qd.get("author_handle", "")}, {iso(qd["created_at"]) if qd.get("created_at") else ""}', '']
-            qt = clean(qd.get('text')) or '(no text)'
-            if qd.get('article_title') or qd.get('article_body'):
-                qt += f'\n\nArticle: {qd.get("article_title") or ""}\n\n{clean(qd.get("article_body"))}'
-            body.append(bq(qt))
-        else:
-            body.append(f'Could not be fetched: {qd.get("reason") or "unavailable"}. [{qd["url"]}]({qd["url"]})')
-    if typ == 'article':
-        body += ['', '## Article', '', f'**{b.get("article_title") or "(untitled)"}**', '', clean(b.get('article_body')) or '(article body not available)']
+    body = [f'# @{h} — {fmt_date(b["created_at"])}', '', f'[Post on X]({b["url"]})', '']
+    if notes: body += notes + ['']
+    if translated:
+        lname = LANG_NAMES.get(lang.split('-')[0], lang)
+        orig_label = f'Original ({lname})' if lang != 'en-US' else 'Original (English; quoted post in another language)'
+        body += ['## English translation', '', mdx.demote(tr['en'], 2), '', '---', '', f'## {orig_label}', '', mdx.demote(content, 2)]
+    else:
+        if lang not in ('en-US', 'und') or (tr and not tr.get('complete')):
+            body += ['> English translation not yet available for this post.', '']
+        body.append(mdx.demote(content, 1))
     return f'{h.lower()}-{b["id"]}', '\n'.join(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 out = os.path.join(ROOT, 'bookmarks'); os.makedirs(out, exist_ok=True)
@@ -121,8 +162,8 @@ for p in glob.glob(os.path.join(out, '*.md')):
     if os.path.basename(p) not in names: os.remove(p)
 
 # ---- Obsidian Bases ----
-COLS = ['file.name', 'author_handle', 'topics', 'date_posted', 'date_saved', 'type', 'time_sensitive', 'deadline', 'offer_status', 'quoted_author_handle', 'url']
-PROPS = {'file.name': 'Post', 'author_handle': 'Author', 'topics': 'Topics', 'date_posted': 'Posted', 'date_saved': 'Saved', 'type': 'Type',
+COLS = ['file.name', 'author_handle', 'topics', 'date_posted', 'date_saved', 'type', 'language', 'english_translated', 'time_sensitive', 'deadline', 'offer_status', 'quoted_author_handle', 'url']
+PROPS = {'file.name': 'Post', 'author_handle': 'Author', 'topics': 'Topics', 'date_posted': 'Posted', 'date_saved': 'Saved', 'type': 'Type', 'language': 'Language', 'english_translated': 'English translated',
          'time_sensitive': 'Time-sensitive', 'deadline': 'Deadline', 'offer_status': 'Offer status', 'quoted_author_handle': 'Quotes', 'url': 'Link'}
 def base(views, extra_filters=None):
     L = ['filters:', '  and:', '    - file.inFolder("bookmarks")'] + [f'    - {x}' for x in (extra_filters or [])]
@@ -138,7 +179,7 @@ POSTED = [('date_posted', 'DESC')]
 bd = os.path.join(ROOT, 'bases'); os.makedirs(bd, exist_ok=True)
 topics = sorted({t for b in recs for t in topics_for(b)})
 files = {
- 'All bookmarks.base': base([('All bookmarks', None, POSTED, None)]),
+ 'All bookmarks.base': base([('All bookmarks', None, POSTED, None), ('Translated', ['english_translated == true'], POSTED, None)]),
  'Live offers.base': base([('Live offers', ['time_sensitive == true', 'offer_status == "live"'], [('deadline', 'ASC')], None)]),
  'Expired offers.base': base([('Expired offers', ['time_sensitive == true', 'offer_status == "expired"'], [('deadline', 'DESC')], None)]),
  'Recently saved.base': base([('Recently saved', ['date_saved'], [('date_saved', 'DESC'), ('date_posted', 'DESC')], None)]),

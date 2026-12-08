@@ -44,6 +44,8 @@ def main():
             "date_saved": iso(fm.get("date_saved")),
             "links": fm.get("links") or [],
             "type": fm.get("type"),
+            "language": fm.get("language"),
+            "english_translated": bool(fm.get("english_translated")),
             "quoted_url": fm.get("quoted_url"),
             "quoted_author_handle": fm.get("quoted_author_handle"),
             "time_sensitive": bool(fm.get("time_sensitive")),

@@ -74,3 +74,8 @@ pre.yaml{background:var(--bg);border:1px solid var(--line);padding:12px;border-r
 .fgroup label.topic{display:flex}
 .fsum{display:none;cursor:pointer;font-weight:700;padding:2px 0 8px}
 @media (max-width:860px){.fsum{display:block}#fwrap:not([open]) .fsum{padding-bottom:0}}
+.badge.lang{color:#9ec5ff;border-color:#2b4a7a;background:#101b2e;font-weight:500}
+.badge.tr{color:#c9a8ff;border-color:#5a3d8a;background:#1c1230}
+.body h2{border-bottom:1px solid var(--line);padding-bottom:4px}
+.body img{max-width:100%;height:auto}
+.body hr{border:0;border-top:1px solid var(--line);margin:22px 0}

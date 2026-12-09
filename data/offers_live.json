@@ -1,5 +1,5 @@
 {
- "note": "Rebuilt 2026-12-08 from the Page OFFERS list. Status computed against 2026-12-08 08:46 Asia/Manila. Deadlines as stated in posts, unverified.",
+ "note": "Updated 2026-12-09 from the Page OFFERS list. Status computed against 2026-12-09 08:33 Asia/Manila. Deadlines as stated in posts, unverified.",
  "items": [
   {
    "deadline": "Nov 30 (passed)",
@@ -219,11 +219,11 @@
    "status": "expired"
   },
   {
-   "deadline": "Dec 8",
+   "deadline": "Dec 8 (passed)",
    "offer": "Hetzner Inference API free until Dec 8 (OpenAI-compatible); Kimi for Science up to $20K API credits for researchers, apply by Dec 8 (both from the quoted free-API roundup).",
    "author": "calbuldelis69",
    "url": "https://x.com/calbuldelis69/status/2126736456232387030",
-   "status": "live"
+   "status": "expired"
   },
   {
    "deadline": "Dec 8",
@@ -233,24 +233,38 @@
    "status": "live"
   },
   {
-   "deadline": "Dec 8, 12:00",
+   "deadline": "Dec 8, 12:00 (passed)",
    "offer": "MiniMax M4 feedback call: 10 quality feedback posts each win one M Plan Build monthly card (469 yuan a month); share your use experience in the post; deadline Dec 8 12:00 (item 3 of a daily roundup).",
    "author": "fanfankp",
    "url": "https://x.com/fanfankp/status/2129127418363293725",
-   "status": "live"
+   "status": "expired"
   },
   {
-   "deadline": "Dec 8, 13:00",
+   "deadline": "Dec 8, 13:00 (passed)",
    "offer": "Stepfun Step Code desktop: Step 5 free for a limited time, closes Dec 8 13:00.",
    "author": "jackluos3lpo",
    "url": "https://x.com/jackluos3lpo/status/2127823456146432236",
-   "status": "live"
+   "status": "expired"
   },
   {
    "deadline": "Dec 10",
    "offer": "Built for ChatGPT hackathon in San Francisco on Dec 10: build a plugin or plugin extension, compete for $100K in OpenAI API credits.",
    "author": "OpenAIDevs",
    "url": "https://x.com/OpenAIDevs/status/2128613836022526291",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 10",
+   "offer": "Manus December Hong Kong event: 100,000 free credits for new and existing users, claimed with a Hong Kong IP; activity runs through 2026-12-10.",
+   "author": "yedabinbinah",
+   "url": "https://x.com/yedabinbinah/status/2130253987148636216",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 10",
+   "offer": "X Premium via MLH, stated as about $0.05 (MLH listed at $30/month). Post states a Dec 10 cutoff and that the code pool closes early on Dec 11. An earlier roundup lists the MLH event until 02:00 on Dec 11.",
+   "author": "jackluos3lpo",
+   "url": "https://x.com/jackluos3lpo/status/2129980769229812217",
    "status": "live"
   },
   {
@@ -268,10 +282,31 @@
    "status": "live"
   },
   {
+   "deadline": "Dec 11",
+   "offer": "Zhipu v1 legacy plan expires Dec 11 (no weekly limit, resets daily). Renewing to v2 Pro adds a weekly limit: 6kw tokens per 5 hours and 300M per week, with 3x consumption at peak; annual price about 1,500 yuan. From the Dec 7 morning roundup.",
+   "author": "fanfankp",
+   "url": "https://x.com/fanfankp/status/2129738038142026118",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 11, 02:00",
+   "offer": "MLH: one free month of Grok membership (X Premium for one month, including Grok, Grok Bot and Cursor Pro). Phone verification required; MLH and GitHub accounts must meet activity, check-in and participation-history conditions. The event runs until 02:00 on Dec 11; the redemption code must be used before 01:00 on Dec 17. It renews at $30/month unless cancelled. From the Dec 7 morning roundup; the post does not name a time zone.",
+   "author": "fanfankp",
+   "url": "https://x.com/fanfankp/status/2129738038142026118",
+   "status": "live"
+  },
+  {
    "deadline": "Dec 14",
    "offer": "Tencent WorkBuddy: DeepSeek V4.1 Flash free Dec 1 to Dec 14, no credits deducted.",
    "author": "jackluos3lpo",
    "url": "https://x.com/jackluos3lpo/status/2127823456146432236",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 14",
+   "offer": "Claude Pro: first month 50% off, $20 to $10; upgrade before Dec 14; monthly renewal, cancel anytime. Discount varies by account (some 25%); the amount shown on the account page applies.",
+   "author": "fanfankp",
+   "url": "https://x.com/fanfankp/status/2130306314949538177",
    "status": "live"
   },
   {
@@ -286,6 +321,13 @@
    "offer": "Perplexity API: DeepSeek V4.1 Flash and GLM 5.3 Flash at $0 per million tokens, ends Dec 15 (item 3 of a daily roundup).",
    "author": "ShuaiMilo",
    "url": "https://x.com/ShuaiMilo/status/2128849228206424127",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 15",
+   "offer": "Factory Guildmas holiday challenge: $50 in credits after the first stamp (about 2.5 months of Pro at $20/month), no card to redeem; redeem by Dec 15. Tasks stay open till Dec 12; the Dec 12 finale is when stamps earn advantages; the last stamp opens Dec 10.",
+   "author": "StudentOffersHQ",
+   "url": "https://x.com/StudentOffersHQ/status/2130442197799747964",
    "status": "live"
   },
   {
@@ -317,6 +359,13 @@
    "status": "live"
   },
   {
+   "deadline": "Dec 24",
+   "offer": "Tencent Cloud server: 120 days free (2-core 4 GB; 0 yuan for 1 month, then 3 more months after data migration, plus 1,000 AI credits). Limited daily quantity; runs to Dec 24.",
+   "author": "jackluos3lpo",
+   "url": "https://x.com/jackluos3lpo/status/2129980769229812217",
+   "status": "live"
+  },
+  {
    "deadline": "Dec 29",
    "offer": "Zhipu new users: 20M tokens (15M GLM-5.3-Flash to Dec 29; 2M general pack to Feb 28, 2027); phone sign-up.",
    "author": "ShuaiMilo",
@@ -328,6 +377,13 @@
    "offer": "Team-trial double usage: workspaces created before Nov 30 get doubled usage until Dec 30.",
    "author": "ShuaiMilo",
    "url": "https://x.com/ShuaiMilo/status/2126711270330269951",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 30",
+   "offer": "Nodaroo shut down. The acquisition takes only digital assets; balances and past payments are not included. Download data before Dec 30; the service stops on Dec 31. From the Dec 7 noon roundup.",
+   "author": "fanfankp",
+   "url": "https://x.com/fanfankp/status/2129851272794681691",
    "status": "live"
   },
   {
@@ -415,6 +471,20 @@
    "status": "live"
   },
   {
+   "deadline": "Dec 31",
+   "offer": "ChatGPT Business: first month free for 5 seats with promo code team-1-month-free (5 seats, 19,250 yen waived). Until Dec 31 each seat gets double usage and fast mode. After the first month, 3,850 yen per seat per month. The post says a Japan IP and a U card can open it, seats can be reduced before renewal, and checkout may be declined depending on the account and card. From the Dec 7 noon roundup.",
+   "author": "fanfankp",
+   "url": "https://x.com/fanfankp/status/2129851272794681691",
+   "status": "live"
+  },
+  {
+   "deadline": "Dec 31",
+   "offer": "AWS Quick Plus: 12 months free (stated value $240) and 10 team seats; China-based Amazon sellers are stated as eligible; deadline 2026-12-31.",
+   "author": "yedabinbinah",
+   "url": "https://x.com/yedabinbinah/status/2130147703829221477",
+   "status": "live"
+  },
+  {
    "deadline": "Jan 5, 2027",
    "offer": "Grok campus ambassador programme for enrolled university students: applications open Dec 14 to Jan 5 (interest form open now); about 5 hours a week teaching Grok, Grok Bot and Grok Build; selected ambassadors get one year of X Ultra (stated $2,400), merchandise, reimbursed travel to one listed hackathon, early features, private Slack and monthly AMA; unverified.",
    "author": "gaoyy9",
@@ -433,6 +503,13 @@
    "offer": "Kiro: 11,500 credits via first Pro upgrade (1,000 included, 500 first-upgrade, 10,000 bonus issued by Kiro on Dec 2); bonus credits valid to 2027-01-31; upgrade needs a card, cancel before billing per the post. The post says it is unconfirmed whether trial accounts receive the 10,000.",
    "author": "jackluos3lpo",
    "url": "https://x.com/jackluos3lpo/status/2127444552713961585",
+   "status": "live"
+  },
+  {
+   "deadline": "Jan 31, 2027",
+   "offer": "Doubao teacher benefits: free 6-month premium (Seedance video and Seedream image generation; listed price 1,000; 68 yuan monthly quota plus a creation pack). Opens Dec 8 and runs to the end of January; claim in the app after verification.",
+   "author": "jackluos3lpo",
+   "url": "https://x.com/jackluos3lpo/status/2129980769229812217",
    "status": "live"
   },
   {
@@ -455,37 +532,27 @@
    "author": "ShuaiMilo",
    "url": "https://x.com/ShuaiMilo/status/2127075087501471868",
    "status": "live"
-  },
-  {
-   "deadline": "Dec 11, 02:00",
-   "offer": "MLH: one free month of Grok membership (X Premium for one month, including Grok, Grok Bot and Cursor Pro). Phone verification required; MLH and GitHub accounts must meet activity, check-in and participation-history conditions. The event runs until 02:00 on Dec 11; the redemption code must be used before 01:00 on Dec 17. It renews at $30/month unless cancelled. From the Dec 7 morning roundup; the post does not name a time zone.",
-   "author": "fanfankp",
-   "url": "https://x.com/fanfankp/status/2129738038142026118",
-   "status": "live"
-  },
-  {
-   "deadline": "Dec 11",
-   "offer": "Zhipu v1 legacy plan expires Dec 11 (no weekly limit, resets daily). Renewing to v2 Pro adds a weekly limit: 6kw tokens per 5 hours and 300M per week, with 3x consumption at peak; annual price about 1,500 yuan. From the Dec 7 morning roundup.",
-   "author": "fanfankp",
-   "url": "https://x.com/fanfankp/status/2129738038142026118",
-   "status": "live"
-  },
-  {
-   "deadline": "Dec 30",
-   "offer": "Nodaroo shut down. The acquisition takes only digital assets; balances and past payments are not included. Download data before Dec 30; the service stops on Dec 31. From the Dec 7 noon roundup.",
-   "author": "fanfankp",
-   "url": "https://x.com/fanfankp/status/2129851272794681691",
-   "status": "live"
-  },
-  {
-   "deadline": "Dec 31",
-   "offer": "ChatGPT Business: first month free for 5 seats with promo code team-1-month-free (5 seats, 19,250 yen waived). Until Dec 31 each seat gets double usage and fast mode. After the first month, 3,850 yen per seat per month. The post says a Japan IP and a U card can open it, seats can be reduced before renewal, and checkout may be declined depending on the account and card. From the Dec 7 noon roundup.",
-   "author": "fanfankp",
-   "url": "https://x.com/fanfankp/status/2129851272794681691",
-   "status": "live"
   }
  ],
  "recent_no_deadline": [
+  {
+   "deadline": "Dec 8",
+   "offer": "Holafly Always On: buy the cheapest 1-day eSIM (under $4); if the eSIM is kept after expiry, 1 GB refreshes every 30 days, stated as 12 GB over a year, 151+ countries. No end date stated.",
+   "author": "jackluos3lpo",
+   "url": "https://x.com/jackluos3lpo/status/2130107795345420342"
+  },
+  {
+   "deadline": "Dec 7",
+   "offer": "Google 5 Days of AI: free course on evals for AI agents. No end date stated.",
+   "author": "Saboo_Shubham_",
+   "url": "https://x.com/Saboo_Shubham_/status/2130018461829242930"
+  },
+  {
+   "deadline": "Dec 7",
+   "offer": "List of companies offering free startup credits and AI tools (Devin, Grok, Qoder, Claude for OSS, cloud providers and startup programs). One listed item, Kimi for Science, states a Dec 8 deadline, which has passed.",
+   "author": "nex_ify",
+   "url": "https://x.com/nex_ify/status/2129950509200986403"
+  },
   {
    "deadline": "Dec 7",
    "offer": "Free Social API: an agent can read Reddit, TikTok and YouTube for free; open source, no subscription. No end date stated.",

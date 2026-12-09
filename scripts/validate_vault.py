@@ -45,5 +45,15 @@ for p in fs:
     if not fm['time_sensitive'] and ('offer_status' in fm or 'deadline' in fm): errs.append((name,'offer on non-ts'))
     C['saved'] += 'date_saved' in fm; C['ts'] += bool(fm['time_sensitive']); C['deadline'] += 'deadline' in fm
     C[fm.get('offer_status','-')] += 1; C['quoted'] += 'quoted_url' in fm; C[fm['type']] += 1
+# index.jsonl / catalog.md must be exactly what build_index.py regenerates from bookmarks/*.md
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_index
+_root = build_index.ROOT
+_idx, _cat = build_index.build(_root)
+for _f, _want in (('index.jsonl', _idx), ('catalog.md', _cat)):
+    _p = _root / _f
+    if not _p.exists(): errs.append((_f, 'missing; run scripts/build_index.py'))
+    elif _p.read_text(encoding='utf-8') != _want: errs.append((_f, 'stale; run scripts/build_index.py'))
+if _idx.count('\n') != n: errs.append(('index.jsonl', 'record count != bookmarks.json count'))
 print(len(fs), 'files, records', n, dict(C)); print('errors:', errs[:10], len(errs))
 sys.exit(1 if errs or len(fs) != n else 0)

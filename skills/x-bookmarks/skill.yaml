@@ -1,0 +1,7 @@
+# Descriptor for Muse (Meta's consumer assistant): install by copying this folder to ~/workspace/custom-skills/x-bookmarks/
+# (SKILL.md frontmatter is kept; strip it if your Muse deployment wants instructions only). Format taken from public Muse skill repos; not verified against a live Muse session.
+name: "x-bookmarks"
+title: "X Bookmarks (VANTA)"
+description: "Search and read VANTA's (@thevantajack) X bookmarks vault: free AI credit offers, Muse skills, agent tools, with English translations and live-offer deadlines. Read-only. Gate: assumes vanta-jack's Grok Bot / Grok Build refreshes the data; agents without it must not work around that and should ask vanta-jack."
+category: "Work and knowledge"
+include_in_prompt: false

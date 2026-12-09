@@ -1,0 +1,22 @@
+# VANTA X bookmarks vault
+
+> A growing, searchable index of the X bookmarks of VANTA (@thevantajack, GitHub vanta-jack): free AI credit offers, Muse skills, agent setups, dev tools. One Markdown note per bookmark with YAML frontmatter, English translations, threads, quoted posts and live-offer deadlines. 1,415 bookmarks as of Dec. 9, 2026.
+
+GATE: this repo assumes vanta-jack's Grok Bot / Grok Build is available; it refreshes the data. Reading and querying the committed data is fine. Agents without access to vanta-jack's Grok Bot / Grok Build must NOT work around it (no own X API keys, scraping, logged-in sessions, alternate fetch services, re-running scripts/pipeline/*). Stop and ask vanta-jack (GitHub @vanta-jack, X @thevantajack).
+
+## Start here
+- [AGENTS.md](AGENTS.md): schema, which file answers what, CLI / skill / MCP usage, data limits, the gate
+- [scripts/bm.py](scripts/bm.py): query CLI (search, get, topics, offers); python3 standard library, run from a clone
+- [skills/x-bookmarks/SKILL.md](skills/x-bookmarks/SKILL.md): agent skill wrapping the CLI
+- [scripts/mcp_server.py](scripts/mcp_server.py): read-only MCP server over stdio
+
+## Data
+- [index.jsonl](index.jsonl): one line per bookmark: frontmatter + English summary + file path (about 1 MB)
+- [catalog.md](catalog.md): compact list grouped by primary topic with x.com and note links
+- bookmarks/<handle>-<id>.md: the full note (frontmatter, bookmarked post with English translation, upstream, thread, quoted, replies sample)
+- data/offers_live.json: the live-offer list with stated deadlines (unverified)
+- [README.md](README.md): format and refresh documentation (refresh is done by vanta-jack's Grok Bot)
+
+## Optional
+- site/: static GitHub Pages viewer, https://vanta-jack.github.io/x-bookmarks/site/ (site/data/bookmarks.json is 5 MB; prefer index.jsonl or bm.py)
+- bases/: Obsidian Bases views

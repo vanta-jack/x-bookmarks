@@ -2,7 +2,7 @@
 """Validate bookmarks/*.md frontmatter against the schema and data/bookmarks.json."""
 import glob, json, os, re, sys, yaml, datetime, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ALLOWED = {'id','url','author_handle','topics','date_posted','date_saved','links','type','quoted_url','quoted_author_handle','time_sensitive','deadline','offer_status','language','english_translated','is_reply','upstream_url','upstream_count_included','thread_count_included','reply_count_included'}
+ALLOWED = {'id','url','author_handle','topics','date_posted','date_saved','links','type','quoted_url','quoted_author_handle','time_sensitive','deadline','offer_status','language','english_translated','is_reply','upstream_url','upstream_count_included','thread_count_included','reply_count_included','thread_status'}
 REQ = {'id','url','author_handle','topics','date_posted','links','type','time_sensitive','language','english_translated'}
 n = len(json.load(open(os.path.join(ROOT,'data/bookmarks.json')))['bookmarks'])
 fs = glob.glob(os.path.join(ROOT,'bookmarks','*.md')); errs = []
@@ -35,6 +35,7 @@ for p in fs:
     if fm.get('upstream_count_included', 0) and '\n## Upstream\n' not in body: errs.append((name, 'upstream count without section'))
     if fm.get('thread_count_included', 0) and '\n## Thread\n' not in body: errs.append((name, 'thread count without section'))
     if fm.get('reply_count_included', 0) and '\n## Replies\n' not in body: errs.append((name, 'reply count without section'))
+    if fm.get('thread_status') not in ('pending','complete'): errs.append((name, 'thread_status missing or not pending/complete'))
     if '\n## Bookmarked post\n' not in body: errs.append((name, 'missing Bookmarked post section'))
     for k in ('is_reply', 'upstream_count_included', 'thread_count_included', 'reply_count_included'): C['has:' + k] += k in fm
     C['with_upstream'] += bool(fm.get('upstream_count_included')); C['with_thread'] += bool(fm.get('thread_count_included')); C['with_replies'] += bool(fm.get('reply_count_included')); C['is_reply'] += fm.get('is_reply') is True

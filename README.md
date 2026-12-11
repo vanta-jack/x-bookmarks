@@ -70,6 +70,7 @@ Exactly these keys, nothing else. Frontmatter dates are ISO (`YYYY-MM-DD`); ever
 | `time_sensitive` | boolean | classifier flag for offers/promos/deadlines |
 | `deadline` | date | only when a date is stated in the post or its quote. With several dates: the nearest one not yet passed, else the latest. Dates are as stated in the posts and unverified |
 | `offer_status` | `live` / `expired` | only when `time_sensitive` is true. `expired` = deadline before today; `live` = deadline today or later, or no deadline stated |
+| `thread_status` | `pending` / `complete` | `pending` = waiting for thread inclusion (conversation context not yet fetched, mdfromx returned only the post); `complete` = v3 conversation context fetched. Set by `scripts/pipeline/tag_thread_status.py`; becomes `complete` once a later context fetch succeeds |
 
 Body: `# @handle — Dec. 8, 2026`, `[Post on X](url)`, then these sections in order (a section appears only when it has content; `## Bookmarked post` is always present):
 

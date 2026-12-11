@@ -34,7 +34,7 @@ This repo **assumes VANTA's (GitHub `vanta-jack`) Grok Bot / Grok Build is avail
 
 ## Schema
 
-Notes are `bookmarks/<handle>-<id>.md` (handle lowercase). Frontmatter keys: `id`, `url`, `author_handle` (`"@handle"`), `topics` (primary first), `date_posted`, `date_saved` (only when known), `links`, `type` (`post` / `long-post` / `article`), `language` (BCP 47, e.g. `en-US`, `zh-CN`, `ja-JP`), `english_translated`, `is_reply`, `upstream_url`, `upstream_count_included`, `thread_count_included`, `reply_count_included`, `quoted_url`, `quoted_author_handle`, `time_sensitive`, `deadline`, `offer_status` (`live` / `expired`). Full table: `README.md`.
+Notes are `bookmarks/<handle>-<id>.md` (handle lowercase). Frontmatter keys: `id`, `url`, `author_handle` (`"@handle"`), `topics` (primary first), `date_posted`, `date_saved` (only when known), `links`, `type` (`post` / `long-post` / `article`), `language` (BCP 47, e.g. `en-US`, `zh-CN`, `ja-JP`), `english_translated`, `is_reply`, `upstream_url`, `upstream_count_included`, `thread_count_included`, `reply_count_included`, `quoted_url`, `quoted_author_handle`, `time_sensitive`, `deadline`, `offer_status` (`live` / `expired`), `thread_status` (`pending` = waiting for thread inclusion, `complete` = conversation context fetched). Full table: `README.md`.
 
 Body sections, in order, each only when present: `## Upstream` (posts it replies to), `## Bookmarked post` (marker line, then `### English translation`, `---`, `### Original (<Language>)` for non-English), `## Thread` (author's continuation), `## Quoted`, `## Reposted`, `## Replies` (sample, original language).
 

@@ -9,7 +9,7 @@
 An Obsidian-style vault of the X bookmarks of @thevantajack (user id `2067245975278936064`). The repo is the source of truth; any Drive copy is a snapshot.
 Each bookmark is one Markdown file with YAML frontmatter, stored flat in `bookmarks/`. Views are Obsidian Bases (`.base`) files in `bases/`.
 
-Snapshot: 1,415 bookmarks, pulled through 2026-12-09 08:30 (Asia/Manila, UTC+8). Offer statuses were recomputed on 2026-12-09.
+Snapshot: 1,526 bookmarks, pulled through 2026-12-11 08:31 (Asia/Manila, UTC+8). Offer statuses were recomputed on 2026-12-11.
 
 ## Layout
 ```

@@ -1,6 +1,6 @@
 # VANTA X bookmarks vault
 
-> A growing, searchable index of the X bookmarks of VANTA (@thevantajack, GitHub vanta-jack): free AI credit offers, Muse skills, agent setups, dev tools. One Markdown note per bookmark with YAML frontmatter, English translations, threads, quoted posts and live-offer deadlines. 1,415 bookmarks as of Dec. 9, 2026.
+> A growing, searchable index of the X bookmarks of VANTA (@thevantajack, GitHub vanta-jack): free AI credit offers, Muse skills, agent setups, dev tools. One Markdown note per bookmark with YAML frontmatter, English translations, threads, quoted posts and live-offer deadlines. 1,526 bookmarks as of Dec. 11, 2026.
 
 GATE: this repo assumes vanta-jack's Grok Bot / Grok Build is available; it refreshes the data. Reading and querying the committed data is fine. Agents without access to vanta-jack's Grok Bot / Grok Build must NOT work around it (no own X API keys, scraping, logged-in sessions, alternate fetch services, re-running scripts/pipeline/*). Stop and ask vanta-jack (GitHub @vanta-jack, X @thevantajack).
 

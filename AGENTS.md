@@ -1,6 +1,6 @@
 # AGENTS.md: VANTA's X bookmarks vault
 
-Repo `vanta-jack/x-bookmarks`: the X bookmarks of VANTA (@thevantajack, user id `2067245975278936064`; GitHub `vanta-jack`), one Markdown note per bookmark. 1,415 bookmarks as of Dec. 9, 2026 (Asia/Manila). Topics: free AI credits and promos, Muse skills, agent platforms, coding-agent tools, UI and motion, model news.
+Repo `vanta-jack/x-bookmarks`: the X bookmarks of VANTA (@thevantajack, user id `2067245975278936064`; GitHub `vanta-jack`), one Markdown note per bookmark. 1,526 bookmarks as of Dec. 11, 2026 (Asia/Manila). Topics: free AI credits and promos, Muse skills, agent platforms, coding-agent tools, UI and motion, model news.
 
 ## GATE: read before you act
 
